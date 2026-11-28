@@ -16,11 +16,19 @@ Le pic est estimé avec le même modèle sinusoïdal et la même tendance que le
 
 Ces seuils reflètent les cycles observés et ne garantissent ni un rebond ni une vente au sommet. La cible est exprimée en unités et n'entraîne pas de rééquilibrage lié aux variations de la valeur du portefeuille.
 
-## B : conserver une position de fond
+## B : acheter en zone basse et vendre en zone haute
 
-B est conservé **sans nouvel achat ni vente** pour le moment. Le signal reste à zéro quelle que soit sa part dans le portefeuille : il n'y a plus de rééquilibrage vers 20 %.
+B suit des seuils dynamiques issus du même ajustement sinusoïdal avec tendance linéaire que le graphique, sur les **240 derniers ticks observés au maximum**, avec au moins **160 observations**. La période du cycle est estimée à partir de ces prix.
 
-Si B baisse, la position détenue perd de la valeur. Aucun filtre de tendance ou stop automatique n'est appliqué : cette règle ne vend pas même si B dépasse 20 % du portefeuille ou si son prix baisse fortement.
+La tendance centrale est le niveau de la composante linéaire au tick courant. L'amplitude est la distance entre cette tendance et les extrêmes de la composante sinusoïdale. Les seuils sont recalculés à chaque nouveau tick :
+
+- **Seuil haut = tendance centrale + 0,60 × amplitude.** À partir de ce seuil, la cible est zéro unité : vendre progressivement toute la position, sans attendre le tick exact du sommet.
+- **Seuil bas = tendance centrale − 0,60 × amplitude.** À ce seuil ou en dessous, acheter progressivement jusqu'à **1 000 unités maximum**, selon le cash disponible. Aucun achat n'est demandé si ce plafond est déjà atteint.
+- **Entre les deux seuils : conserver la position.** Il n'y a pas de rééquilibrage vers un pourcentage du portefeuille.
+
+Le coefficient 0,60 est un choix de stratégie : il crée des zones suffisamment larges pour répartir les ordres, limités à 100 unités par produit et par tick. Si le cycle n'est pas estimable ou son amplitude est négligeable, B est conservé sans achat ni vente.
+
+Chaque décision réévalue la zone : sortir de la zone haute suspend les ventes, même si la position n'est pas encore vide. Le modèle et la cadence réelle du marché ne garantissent ni une liquidation complète avant mardi ni un achat au minimum. Dans le graphique de B, les seuils suivent la tendance du modèle actuel sur sa fenêtre d'ajustement ; ils ne constituent pas un historique des seuils utilisés par l'algorithme aux dates passées.
 
 ## C : réduire la position
 

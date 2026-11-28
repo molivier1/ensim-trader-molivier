@@ -3,6 +3,10 @@
   "a_exit_price": 5.4,
   "a_target_units": 1000,
   "a_peak_timing": true,
-  "b_mode": "hold",
+  "b_mode": "cycle",
+  "b_target_units": 1000,
+  "b_threshold_fraction": 0.6,
+  "b_cycle_window": 240,
+  "b_cycle_min_observations": 160,
   "reserve": 50
 }

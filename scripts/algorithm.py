@@ -15,6 +15,8 @@ MIN_MONEY_RESERVE = 50
 A_ENTRY_PRICE = 4.40
 A_EXIT_PRICE = 5.40
 A_TARGET_UNITS = 1000
+B_TARGET_UNITS = 1000
+B_THRESHOLD_FRACTION = 0.60
 CYCLE_WINDOW = 240
 CYCLE_MIN_OBSERVATIONS = 160
 POST_PEAK_TICKS = 5
@@ -48,8 +50,8 @@ def solve_system(matrix, vector):
                 rows[row][j] -= factor * rows[column][j]
     return [row[4] for row in rows]
 
-def estimate_peak_timing(prices):
-    """Fit the dashboard's sinusoid plus linear trend; return peak distances."""
+def fit_cycle(prices):
+    """Fit a sinusoid plus linear trend to the latest observed ticks."""
     recent = prices[-CYCLE_WINDOW:]
     n = len(recent)
     if n < CYCLE_MIN_OBSERVATIONS:
@@ -79,6 +81,29 @@ def estimate_peak_timing(prices):
     _, period, c = best
     if math.hypot(c[2], c[3]) < max(abs(sum(recent) / n) * 0.0001, 1e-8):
         return None
+    return {"period": period, "coefficients": c, "observations": n}
+
+
+def estimate_b_thresholds(prices):
+    cycle = fit_cycle(prices)
+    if cycle is None:
+        return None
+    c = cycle["coefficients"]
+    center = c[0] + c[1]
+    amplitude = math.hypot(c[2], c[3])
+    return {"low": center - B_THRESHOLD_FRACTION * amplitude,
+            "high": center + B_THRESHOLD_FRACTION * amplitude,
+            "center": center, "amplitude": amplitude,
+            "slope": c[1] / (cycle["observations"] - 1),
+            "period": cycle["period"], "observations": cycle["observations"]}
+
+
+def estimate_peak_timing(prices):
+    """Use the original peak timing rule for A, without changing its fit."""
+    cycle = fit_cycle(prices)
+    if cycle is None:
+        return None
+    period, c, n = cycle["period"], cycle["coefficients"], cycle["observations"]
     def model(offset):
         i = n - 1 + offset
         angle = 2 * math.pi * i / period
@@ -126,7 +151,21 @@ def compute_signal(product, prices, owned_units, portfolio_value):
             if not allowed:
                 return 0.0, reason
     elif product == "B":
-        return 0.0, "B : conserver la position, sans achat ni vente."
+        thresholds = estimate_b_thresholds(prices)
+        if thresholds is None:
+            return 0.0, "B : cycle non estimable, conserver en attendant."
+        if price >= thresholds["high"]:
+            if owned_units <= 0:
+                return 0.0, "B : zone haute, aucune unité à vendre."
+            target = 0.0
+            reason = f"B : zone haute (seuil {thresholds['high']:.4f}), vendre progressivement toute la position."
+        elif price <= thresholds["low"]:
+            if owned_units >= B_TARGET_UNITS:
+                return 0.0, "B : zone basse, plafond de 1 000 unités déjà atteint."
+            target = float(B_TARGET_UNITS)
+            reason = f"B : zone basse (seuil {thresholds['low']:.4f}), acheter jusqu’à 1 000 unités."
+        else:
+            return 0.0, "B : entre les seuils dynamiques, conserver la position."
     elif product == "C":
         target = 0.0
         reason = "C : réduire progressivement la position, sans nouvel achat."
@@ -173,7 +212,10 @@ def save_dashboard_data(market, holdings, decision, reasons):
         temporary.replace(path)
 
     write_json("strategy.json", {"a_entry_price": A_ENTRY_PRICE, "a_exit_price": A_EXIT_PRICE,
-               "a_target_units": A_TARGET_UNITS, "a_peak_timing": True, "b_mode": "hold",
+               "a_target_units": A_TARGET_UNITS, "a_peak_timing": True,
+               "b_mode": "cycle", "b_target_units": B_TARGET_UNITS,
+               "b_threshold_fraction": B_THRESHOLD_FRACTION,
+               "b_cycle_window": CYCLE_WINDOW, "b_cycle_min_observations": CYCLE_MIN_OBSERVATIONS,
                "reserve": MIN_MONEY_RESERVE})
     decisions = read_records("decision_log.json", "decisions")
     entry = {"updated_at": decision["updated_at"],

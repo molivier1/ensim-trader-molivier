@@ -17,6 +17,8 @@ A_EXIT_PRICE = 5.40
 A_TARGET_UNITS = 1000
 B_TARGET_UNITS = 1000
 B_THRESHOLD_FRACTION = 0.60
+C_TARGET_UNITS = 500
+C_THRESHOLD_FRACTION = 0.60
 CYCLE_WINDOW = 240
 CYCLE_MIN_OBSERVATIONS = 160
 POST_PEAK_TICKS = 5
@@ -84,18 +86,26 @@ def fit_cycle(prices):
     return {"period": period, "coefficients": c, "observations": n}
 
 
-def estimate_b_thresholds(prices):
+def estimate_cycle_thresholds(prices, threshold_fraction):
     cycle = fit_cycle(prices)
     if cycle is None:
         return None
     c = cycle["coefficients"]
     center = c[0] + c[1]
     amplitude = math.hypot(c[2], c[3])
-    return {"low": center - B_THRESHOLD_FRACTION * amplitude,
-            "high": center + B_THRESHOLD_FRACTION * amplitude,
+    return {"low": center - threshold_fraction * amplitude,
+            "high": center + threshold_fraction * amplitude,
             "center": center, "amplitude": amplitude,
             "slope": c[1] / (cycle["observations"] - 1),
             "period": cycle["period"], "observations": cycle["observations"]}
+
+
+def estimate_b_thresholds(prices):
+    return estimate_cycle_thresholds(prices, B_THRESHOLD_FRACTION)
+
+
+def estimate_c_thresholds(prices):
+    return estimate_cycle_thresholds(prices, C_THRESHOLD_FRACTION)
 
 
 def estimate_peak_timing(prices):
@@ -167,8 +177,21 @@ def compute_signal(product, prices, owned_units, portfolio_value):
         else:
             return 0.0, "B : entre les seuils dynamiques, conserver la position."
     elif product == "C":
-        target = 0.0
-        reason = "C : réduire progressivement la position, sans nouvel achat."
+        thresholds = estimate_c_thresholds(prices)
+        if thresholds is None:
+            return 0.0, "C : cycle non estimable, conserver en attendant."
+        if price >= thresholds["high"]:
+            if owned_units <= 0:
+                return 0.0, "C : zone haute, aucune unité à vendre."
+            target = 0.0
+            reason = f"C : zone haute (seuil {thresholds['high']:.4f}), vendre progressivement toute la position."
+        elif price <= thresholds["low"]:
+            if owned_units >= C_TARGET_UNITS:
+                return 0.0, "C : zone basse, plafond de 500 unités déjà atteint."
+            target = float(C_TARGET_UNITS)
+            reason = f"C : zone basse (seuil {thresholds['low']:.4f}), acheter jusqu’à 500 unités."
+        else:
+            return 0.0, "C : entre les seuils dynamiques, conserver la position."
     else:
         return 0.0, "Produit sans stratégie définie : conserver."
     return round_signal((target - owned_units) / 100), reason
@@ -216,6 +239,9 @@ def save_dashboard_data(market, holdings, decision, reasons):
                "b_mode": "cycle", "b_target_units": B_TARGET_UNITS,
                "b_threshold_fraction": B_THRESHOLD_FRACTION,
                "b_cycle_window": CYCLE_WINDOW, "b_cycle_min_observations": CYCLE_MIN_OBSERVATIONS,
+               "c_mode": "cycle", "c_target_units": C_TARGET_UNITS,
+               "c_threshold_fraction": C_THRESHOLD_FRACTION,
+               "c_cycle_window": CYCLE_WINDOW, "c_cycle_min_observations": CYCLE_MIN_OBSERVATIONS,
                "reserve": MIN_MONEY_RESERVE})
     decisions = read_records("decision_log.json", "decisions")
     entry = {"updated_at": decision["updated_at"],

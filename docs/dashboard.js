@@ -214,16 +214,26 @@ function cycleProjection(prices, horizon = 20, fitted = null) {
   return { period: fit.period, values: Array.from({ length: horizon }, (_, i) => Math.max(0.01, fit.current + fit.predict(n + i) - anchor)) };
 }
 
-function bCycleThresholds(prices) {
+function validCycleConfig(product) {
+  const config = state.config, prefix = product.toLowerCase();
+  return config?.[`${prefix}_mode`] === "cycle"
+    && Number.isInteger(config[`${prefix}_target_units`]) && config[`${prefix}_target_units`] > 0
+    && Number.isFinite(config[`${prefix}_threshold_fraction`]) && config[`${prefix}_threshold_fraction`] > 0 && config[`${prefix}_threshold_fraction`] < 1
+    && Number.isInteger(config[`${prefix}_cycle_window`]) && Number.isInteger(config[`${prefix}_cycle_min_observations`])
+    && config[`${prefix}_cycle_min_observations`] >= 160 && config[`${prefix}_cycle_window`] >= config[`${prefix}_cycle_min_observations`];
+}
+
+function cycleThresholds(prices, product) {
   const config = state.config;
-  if (config?.b_mode !== "cycle") return null;
-  const fit = fitCycle(prices, config.b_cycle_window, config.b_cycle_min_observations);
+  if (!validCycleConfig(product)) return null;
+  const prefix = product.toLowerCase(), fraction = config[`${prefix}_threshold_fraction`];
+  const fit = fitCycle(prices, config[`${prefix}_cycle_window`], config[`${prefix}_cycle_min_observations`]);
   if (!fit) return null;
   const c = fit.coefficients, center = c[0] + c[1], amplitude = Math.hypot(c[2], c[3]);
   const mean = prices.slice(-fit.observations).reduce((sum, price) => sum + price, 0) / fit.observations;
   if (amplitude < Math.max(Math.abs(mean) * 0.0001, 1e-8)) return null;
-  return { low: center - config.b_threshold_fraction * amplitude,
-    high: center + config.b_threshold_fraction * amplitude,
+  return { low: center - fraction * amplitude,
+    high: center + fraction * amplitude,
     slope: c[1] / (fit.observations - 1), observations: fit.observations, fit };
 }
 
@@ -235,7 +245,7 @@ function priceChart(points, projection, series, title, thresholdModel = null) {
   const future = projection ? projection.values.map((forecast, i) => ({
     forecast, futureTick: i + 1, tick: historic.at(-1).tick + i + 1, tickIndex: historic.length + i,
     ...(selectedProduct === "A" && fixedThresholds ? { low: state.config.a_entry_price, high: state.config.a_exit_price } : {}),
-    ...(selectedProduct === "B" && thresholdModel ? {
+    ...(thresholdModel ? {
       low: thresholdModel.low + thresholdModel.slope * (i + 1),
       high: thresholdModel.high + thresholdModel.slope * (i + 1),
     } : {}),
@@ -383,22 +393,23 @@ function addPriceTooltip(svg, points, x, y, { left, right, top, bottom }) {
   });
 }
 
-function indicator(rows, product, index = rows.length - 1, bModel = null) {
+function indicator(rows, product, index = rows.length - 1, thresholdModels = {}) {
   const price = rows[index]?.[product];
   if (!state.config) return { price, low: null, high: null, zone: "Configuration indisponible" };
-  if (product === "B") {
-    if (state.config.b_mode === "hold") return { price, low: null, high: null, zone: "Conserver sans achat ni vente" };
-    if (state.config.b_mode === "cycle") {
-      if (!bModel || index < rows.length - bModel.observations) return { price, low: null, high: null, zone: "Cycle non estimable : conserver" };
+  if (product === "B" || product === "C") {
+    const prefix = product.toLowerCase(), model = thresholdModels[product];
+    if (state.config[`${prefix}_mode`] === "cycle") {
+      if (!model || index < rows.length - model.observations) return { price, low: null, high: null, zone: "Cycle non estimable : conserver" };
       const offset = index - (rows.length - 1);
-      const low = bModel.low + bModel.slope * offset, high = bModel.high + bModel.slope * offset;
+      const low = model.low + model.slope * offset, high = model.high + model.slope * offset;
       const zone = price >= high ? "Zone haute : vendre toute la position" : price <= low
-        ? `Zone basse : viser ${number(state.config.b_target_units)} unités au maximum` : "Entre les seuils : conserver";
+        ? `Zone basse : viser ${number(state.config[`${prefix}_target_units`])} unités au maximum` : "Entre les seuils : conserver";
       return { price, low, high, zone };
     }
+    if (product === "C") return { price, low: null, high: null, zone: "Réduire la position sans acheter" };
+    if (state.config.b_mode === "hold") return { price, low: null, high: null, zone: "Conserver sans achat ni vente" };
     return { price, low: null, high: null, zone: `Cible : ${number(state.config.b_target_weight * 100)} % du portefeuille` };
   }
-  if (product === "C") return { price, low: null, high: null, zone: "Réduire la position sans acheter" };
   if (product !== "A") return { price, low: null, high: null, zone: "Aucune stratégie définie" };
   let low = state.config.a_entry_price, high = state.config.a_exit_price;
   if (!Number.isFinite(low) || !Number.isFinite(high)) {
@@ -427,7 +438,9 @@ function renderPrices() {
     return;
   }
   if (!market.products.includes(selectedProduct)) selectedProduct = market.products[0];
-  const bModel = bCycleThresholds(market.history.map(row => row.B));
+  const thresholdModels = Object.fromEntries(["B", "C"].map(product =>
+    [product, cycleThresholds(market.history.map(row => row[product]), product)]));
+  const selectedModel = thresholdModels[selectedProduct] ?? null;
   $("products").replaceChildren();
   market.products.forEach(product => {
     const button = element("button", product);
@@ -435,27 +448,27 @@ function renderPrices() {
     button.setAttribute("aria-pressed", String(product === selectedProduct));
     button.addEventListener("click", () => { selectedProduct = product; renderPrices(); });
     $("products").append(button);
-    const item = indicator(market.history, product, market.history.length - 1, bModel);
+    const item = indicator(market.history, product, market.history.length - 1, thresholdModels);
     tableRow($("indicators"), [product, number(item.price), number(item.low), number(item.high), item.zone]);
   });
   const points = market.history.map((row, index) => {
-    const item = indicator(market.history, selectedProduct, index, bModel);
+    const item = indicator(market.history, selectedProduct, index, thresholdModels);
     return { tick: Number.isInteger(row.t) ? row.t : index + 1, timestamp: row.timestamp, price: item.price, low: item.low, high: item.high };
   });
   const count = Number($("period").value);
   const series = [{ key: "price", label: "Prix " + selectedProduct, color: "#315c86" }];
   if (selectedProduct === "A") series.push({ key: "low", label: "Seuil bas A", color: "#657a65", dashed: true }, { key: "high", label: "Seuil haut A", color: "#b77b32", dashed: true });
-  if (selectedProduct === "B" && bModel) series.push({ key: "low", label: "Seuil bas B (modèle actuel)", color: "#657a65", dashed: true }, { key: "high", label: "Seuil haut B (modèle actuel)", color: "#b77b32", dashed: true });
+  if (selectedModel) series.push({ key: "low", label: `Seuil bas ${selectedProduct} (modèle actuel)`, color: "#657a65", dashed: true }, { key: "high", label: `Seuil haut ${selectedProduct} (modèle actuel)`, color: "#b77b32", dashed: true });
   const requestedHorizon = Number($("projection-horizon").value);
   const horizon = Number.isFinite(requestedHorizon) && requestedHorizon >= 1 ? Math.min(200, Math.floor(requestedHorizon)) : 20;
   $("projection-horizon").value = String(horizon);
-  const projection = cycleProjection(market.history.map(row => row[selectedProduct]), horizon, selectedProduct === "B" ? bModel?.fit : null);
-  priceChart(count ? points.slice(-count) : points, projection, series, "Prix observés et cycle estimé du produit " + selectedProduct, selectedProduct === "B" ? bModel : null);
+  const projection = cycleProjection(market.history.map(row => row[selectedProduct]), horizon, selectedModel?.fit);
+  priceChart(count ? points.slice(-count) : points, projection, series, "Prix observés et cycle estimé du produit " + selectedProduct, selectedModel);
   legend("price-legend", projection ? [...series, { key: "forecast", label: `Estimation (+${projection.values.length} ticks)`, color: "#a45e35", dashed: true }] : series);
   $("projection-note").textContent = projection
     ? `Après la ligne verticale : estimation sur ${projection.values.length} ticks, issue d’une sinusoïde et d’une tendance ajustées aux 240 derniers prix au maximum (cycle estimé : ${projection.period} ticks). Les ticks sont régulièrement espacés sur le graphique, sans estimer leur heure réelle. L’évolution et les sommets futurs restent incertains.`
     : "La projection nécessite au moins 160 observations. Les ticks sont régulièrement espacés sur le graphique.";
-  if (selectedProduct === "B" && bModel) $("projection-note").textContent += ` Les seuils B suivent la tendance du modèle actuel, à ±${number(state.config.b_threshold_fraction * 100)} % de son amplitude. Ils sont représentés sur les ${bModel.observations} derniers ticks utilisés pour l’ajustement ; leur prolongement futur est estimé.`;
+  if (selectedModel) $("projection-note").textContent += ` Les seuils ${selectedProduct} suivent la tendance du modèle actuel, à ±${number(state.config[`${selectedProduct.toLowerCase()}_threshold_fraction`] * 100)} % de son amplitude. Ils sont représentés sur les ${selectedModel.observations} derniers ticks utilisés pour l’ajustement ; leur prolongement futur est estimé.`;
   $("market-time").textContent = `Dernier prix : ${date(market.history.at(-1)?.timestamp)} (heure de Paris). ${market.history.length} observations. La zone de prix seule ne détermine pas la quantité à demander : celle-ci dépend du portefeuille.`;
 }
 
@@ -590,11 +603,9 @@ async function refresh() {
   if (!Array.isArray(state.decisions?.decisions) || state.decisions.decisions.some(row => !row || !row.signals || Object.values(row.signals).some(value => !Number.isFinite(value)))) { state.decisions = null; messages.push("Journal des décisions indisponible."); }
   const fixedThresholds = Number.isFinite(state.config?.a_entry_price) && Number.isFinite(state.config?.a_exit_price) && state.config.a_entry_price > 0 && state.config.a_entry_price < state.config.a_exit_price;
   const rollingThresholds = Number.isInteger(state.config?.window) && state.config.window >= 2 && Number.isFinite(state.config.entry_quantile) && Number.isFinite(state.config.exit_quantile) && state.config.entry_quantile >= 0 && state.config.exit_quantile <= 1 && state.config.entry_quantile < state.config.exit_quantile;
-  const cycleB = state.config?.b_mode === "cycle" && Number.isInteger(state.config.b_target_units) && state.config.b_target_units > 0
-    && Number.isFinite(state.config.b_threshold_fraction) && state.config.b_threshold_fraction > 0 && state.config.b_threshold_fraction < 1
-    && Number.isInteger(state.config.b_cycle_window) && Number.isInteger(state.config.b_cycle_min_observations)
-    && state.config.b_cycle_min_observations >= 160 && state.config.b_cycle_window >= state.config.b_cycle_min_observations;
-  if (!(fixedThresholds || rollingThresholds) || !(Number.isFinite(state.config?.a_target_units) || Number.isFinite(state.config?.a_target_weight)) || !(state.config?.b_mode === "hold" || cycleB || Number.isFinite(state.config?.b_target_weight))) { state.config = null; messages.push("Configuration des indicateurs indisponible."); }
+  const validB = state.config?.b_mode === "hold" || validCycleConfig("B") || Number.isFinite(state.config?.b_target_weight);
+  const validC = state.config?.c_mode === undefined || state.config.c_mode === "sell" || validCycleConfig("C");
+  if (!(fixedThresholds || rollingThresholds) || !(Number.isFinite(state.config?.a_target_units) || Number.isFinite(state.config?.a_target_weight)) || !validB || !validC) { state.config = null; messages.push("Configuration des indicateurs indisponible."); }
   if (location.protocol === "file:") messages.push("Pour charger les fichiers de suivi, ouvrir cette page via un serveur local ou GitHub Pages.");
   $("status").textContent = messages.length ? messages.join("\n") : "Flux chargés. Les projections sont des estimations ; les autres valeurs proviennent des données disponibles.";
   $("status").classList.toggle("warning", messages.length > 0);

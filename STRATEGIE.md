@@ -30,9 +30,15 @@ Le coefficient 0,60 est un choix de stratégie : il crée des zones suffisamment
 
 Chaque décision réévalue la zone : sortir de la zone haute suspend les ventes, même si la position n'est pas encore vide. Le modèle et la cadence réelle du marché ne garantissent ni une liquidation complète avant mardi ni un achat au minimum. Dans le graphique de B, les seuils suivent la tendance du modèle actuel sur sa fenêtre d'ajustement ; ils ne constituent pas un historique des seuils utilisés par l'algorithme aux dates passées.
 
-## C : réduire la position
+## C : exploiter les cycles avec une position limitée à 500 unités
 
-La tendance historique de C est baissière. La stratégie ne fait aucun nouvel achat et demande la vente progressive de toute la position, sans attendre un éventuel rebond.
+C utilise la même logique de seuils dynamiques que B, ajustée indépendamment sur ses propres prix : **tendance centrale ± 0,60 × amplitude**, avec les **240 derniers ticks au maximum** et au moins **160 observations**. Le cycle et la tendance de C sont estimés séparément de ceux de B ; une tendance baissière fait aussi descendre les seuils.
+
+- **En zone haute :** viser zéro unité et vendre progressivement toute la position, sans attendre le sommet exact.
+- **En zone basse :** acheter progressivement jusqu'à **500 unités maximum**, selon le cash disponible. Aucun achat n'est demandé si ce plafond est déjà atteint.
+- **Entre les seuils :** conserver la position. Sans cycle estimable ou avec une amplitude négligeable, aucun achat ni vente n'est demandé.
+
+Le plafond plus bas tient compte des cycles plus courts de C : une position de 500 unités représente cinq ordres de 100 unités. Les zones sont réévaluées à chaque tick ; leur durée et la cadence du marché ne garantissent pas une entrée ou une sortie complète sur un cycle. Les seuils affichés correspondent au modèle actuel, comme pour B.
 
 ## Exécution et réserve
 

@@ -60,6 +60,19 @@ tr.ranking-baseline { background: #f0f1f2; }
 .journal-controls label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .journal-pagination { justify-content: flex-end; margin-bottom: 0; }
 .journal-pagination button:disabled { cursor: default; }
+.decision-table { table-layout: fixed; }
+.decision-table thead th { text-align: center; }
+.decision-table thead tr:first-child th { font-weight: 650; }
+.decision-table thead tr:last-child th { border-bottom: 2px solid #bfc9d1; }
+.decision-table td, .decision-table tbody th { padding: 10px 8px; vertical-align: top; line-height: 1.45; }
+.decision-table .decision-group-start { border-left: 2px solid #dce1e5; }
+.decision-table .decision-date { white-space: nowrap; }
+.decision-table thead .decision-date { vertical-align: middle; border-bottom: 2px solid #bfc9d1; }
+.decision-table tbody .decision-date { background: white; color: #24313d; font-weight: 400; }
+.decision-table tbody tr:last-child th { border-bottom: 0; }
+.decision-table time span { display: block; }
+.decision-table .decision-demand { text-align: center; font-weight: 600; white-space: nowrap; }
+.decision-table .decision-reason { overflow-wrap: anywhere; }
 .two-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 footer { font-size: .78rem; margin-top: 10px; }
 a { color: #285c8a; text-underline-offset: 3px; }

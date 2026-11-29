@@ -41,6 +41,7 @@ let state = {};
 let selectedProduct = "A";
 let decisionPage = 1;
 const DECISIONS_PER_PAGE = 15;
+const DECISION_PRODUCTS = ["A", "B", "C"];
 const chartViews = Object.fromEntries(["price-chart", "performance-chart", "risk-chart"].map(id => [id, { span: 1, end: 1 }]));
 
 function chartControls(id, start, end, total) {
@@ -558,32 +559,75 @@ function renderDecisions() {
   const entries = state.decisions?.decisions ?? [];
   const productSelect = $("decision-product");
   const selected = productSelect.value;
-  const rows = entries.flatMap(entry => Object.entries(entry.signals).map(([product, signal]) => ({
-    timestamp: entry.updated_at, product, signal, reason: entry.reasons?.[product] ?? "Raison non disponible",
-  })));
-  const products = [...new Set(rows.map(row => row.product))].sort((a, b) => a.localeCompare(b, "fr"));
-  const options = [Object.assign(element("option", "Tous les produits"), { value: "" }),
-    ...products.map(product => Object.assign(element("option", product), { value: product }))];
+  const options = [Object.assign(element("option", "A, B et C"), { value: "" }),
+    ...DECISION_PRODUCTS.map(product => Object.assign(element("option", product), { value: product }))];
   productSelect.replaceChildren(...options);
-  productSelect.value = products.includes(selected) ? selected : "";
+  productSelect.value = DECISION_PRODUCTS.includes(selected) ? selected : "";
+  const products = productSelect.value ? [productSelect.value] : DECISION_PRODUCTS;
 
-  const filtered = rows.filter(row => !productSelect.value || row.product === productSelect.value);
+  const table = $("decision-table"), head = $("decision-head");
+  table.querySelectorAll("colgroup").forEach(group => group.remove());
+  table.style.minWidth = products.length === 1 ? "0" : 128 + 250 * products.length + "px";
+  const dateColumns = element("colgroup"), dateColumn = element("col");
+  dateColumn.style.width = "128px";
+  dateColumns.append(dateColumn);
+  table.insertBefore(dateColumns, head);
+  const groups = element("tr"), labels = element("tr");
+  const dateHeader = element("th", "Date de calcul", "decision-date");
+  dateHeader.rowSpan = 2;
+  dateHeader.scope = "col";
+  groups.append(dateHeader);
+  products.forEach(product => {
+    const columns = element("colgroup"), demandColumn = element("col");
+    demandColumn.style.width = "72px";
+    columns.append(demandColumn, element("col"));
+    table.insertBefore(columns, head);
+    const group = element("th", product, "decision-group-start");
+    group.colSpan = 2;
+    group.scope = "colgroup";
+    groups.append(group);
+    ["Demande", "Raison"].forEach((label, index) => {
+      const header = element("th", label, index === 0 ? "decision-group-start" : "decision-reason");
+      header.scope = "col";
+      labels.append(header);
+    });
+  });
+  head.replaceChildren(groups, labels);
+
+  const filtered = entries.filter(entry => products.some(product => Number.isFinite(entry.signals[product])));
   filtered.sort((a, b) => {
-    const byDate = (Date.parse(b.timestamp) || 0) - (Date.parse(a.timestamp) || 0);
-    return $("decision-sort").value === "product" ? a.product.localeCompare(b.product, "fr") || byDate : byDate;
+    const byDate = (Date.parse(b.updated_at) || 0) - (Date.parse(a.updated_at) || 0);
+    return $("decision-sort").value === "date-asc" ? -byDate : byDate;
   });
   const pages = Math.max(1, Math.ceil(filtered.length / DECISIONS_PER_PAGE));
   decisionPage = Math.min(Math.max(1, decisionPage), pages);
   $("decision-prev").disabled = decisionPage <= 1;
   $("decision-next").disabled = decisionPage >= pages;
-  $("decision-page").textContent = `${filtered.length} décision${filtered.length === 1 ? "" : "s"} · Page ${decisionPage} / ${pages}`;
+  $("decision-page").textContent = `${filtered.length} calcul${filtered.length === 1 ? "" : "s"} · Page ${decisionPage} / ${pages}`;
   $("decisions").replaceChildren();
   if (!filtered.length) {
-    emptyTable("decisions", 5, entries.length ? "Aucune décision pour ce produit." : "Aucune décision enregistrée.");
+    emptyTable("decisions", 1 + 2 * products.length, entries.length ? "Aucune décision pour ce produit." : "Aucune décision enregistrée.");
     return;
   }
-  filtered.slice((decisionPage - 1) * DECISIONS_PER_PAGE, decisionPage * DECISIONS_PER_PAGE).forEach(row => {
-    tableRow($("decisions"), [date(row.timestamp), row.product, number(row.signal), (row.signal > 0 ? "+" : "") + number(row.signal * 100), row.reason]);
+  filtered.slice((decisionPage - 1) * DECISIONS_PER_PAGE, decisionPage * DECISIONS_PER_PAGE).forEach(entry => {
+    const row = element("tr"), dateCell = element("th", undefined, "decision-date");
+    dateCell.scope = "row";
+    const parsed = new Date(entry.updated_at), timestamp = element("time");
+    if (Number.isFinite(parsed.getTime())) {
+      timestamp.dateTime = parsed.toISOString();
+      timestamp.append(element("span", parsed.toLocaleDateString("fr-FR", { timeZone: "Europe/Paris", day: "2-digit", month: "2-digit", year: "numeric" })),
+        element("span", parsed.toLocaleTimeString("fr-FR", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", second: "2-digit" }), "muted"));
+    } else timestamp.textContent = "—";
+    dateCell.append(timestamp);
+    row.append(dateCell);
+    products.forEach(product => {
+      const signal = entry.signals[product], available = Number.isFinite(signal);
+      const demand = element("td", available ? number(signal === 0 ? 0 : signal) : "—", "decision-demand decision-group-start");
+      if (available) demand.title = `Quantité demandée : ${signal > 0 ? "+" : ""}${number(signal * 100)} unités`;
+      const reason = available ? entry.reasons?.[product] ?? "Raison non disponible" : "—";
+      row.append(demand, element("td", reason, "decision-reason"));
+    });
+    $("decisions").append(row);
   });
 }
 

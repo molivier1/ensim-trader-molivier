@@ -45,12 +45,12 @@
       <section class="panel" aria-labelledby="holdings-title"><h2 id="holdings-title">Répartition du portefeuille</h2><div class="table-wrap"><table><thead><tr><th>Produit</th><th>Quantité</th><th>Valeur</th><th>Part</th></tr></thead><tbody id="holdings"></tbody></table></div><p class="footnote">A est vendu près du pic estimé et racheté en zone basse jusqu’à 1 000 unités ; B et C visent zéro unité en zone haute, et respectivement jusqu’à 1 000 et 500 unités en zone basse.</p></section>
     </div>
     <section class="panel" aria-labelledby="decisions-title">
-      <h2 id="decisions-title">Journal des décisions produites</h2><p class="muted">Toutes les demandes enregistrées par l’algorithme. Leur exécution effective par le marché n’est pas confirmée ici.</p>
+      <h2 id="decisions-title">Journal des décisions produites</h2><p class="muted">Une ligne par date de calcul, avec les demandes et les raisons de chaque produit. Leur exécution effective par le marché n’est pas confirmée ici.</p>
       <div class="journal-controls">
-        <label for="decision-product">Produit <select id="decision-product"><option value="">Tous les produits</option></select></label>
-        <label for="decision-sort">Trier par <select id="decision-sort"><option value="date">Date, plus récente d’abord</option><option value="product">Produit, puis date</option></select></label>
+        <label for="decision-product">Produits affichés <select id="decision-product"><option value="">A, B et C</option></select></label>
+        <label for="decision-sort">Trier par <select id="decision-sort"><option value="date-desc">Date, plus récente d’abord</option><option value="date-asc">Date, plus ancienne d’abord</option></select></label>
       </div>
-      <div class="table-wrap"><table><thead><tr><th>Date de calcul</th><th>Produit</th><th>Demande</th><th>Quantité demandée</th><th>Raison</th></tr></thead><tbody id="decisions"></tbody></table></div>
+      <div class="table-wrap"><table id="decision-table" class="decision-table"><caption class="sr-only">Demandes et raisons par produit pour chaque date de calcul</caption><thead id="decision-head"></thead><tbody id="decisions"></tbody></table></div>
       <nav class="journal-pagination" aria-label="Pages du journal des décisions"><button id="decision-prev" type="button">Précédent</button><span id="decision-page" aria-live="polite"></span><button id="decision-next" type="button">Suivant</button></nav>
     </section>
     <footer><p>Données publiques de l’organisateur. Actualisation automatique toutes les 5 minutes, tant que cette page est ouverte.</p><p><a id="market-source" target="_blank" rel="noopener">Prix du marché</a> · <a id="holdings-source" target="_blank" rel="noopener">Portefeuille</a> · <a id="ranking-source" target="_blank" rel="noopener">Classement officiel</a></p><p>Le suivi historique commence avec les enregistrements de ton algorithme. Aucune donnée de portefeuille n’est simulée dans ce dashboard.</p></footer>

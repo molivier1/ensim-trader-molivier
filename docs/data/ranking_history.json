@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-11-29T01:53:05Z",
-  "latest_timestamp": "2026-11-28T21:58:52Z",
+  "generated_at": "2026-11-29T03:11:59Z",
+  "latest_timestamp": "2026-11-29T02:53:57Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -45,13 +45,13 @@
       "baseline": false
     },
     {
-      "id": "eric-lefebvre",
-      "name": "Eric Lefebvre",
+      "id": "mayahamdy",
+      "name": "Maya Hamdy",
       "baseline": false
     },
     {
-      "id": "mayahamdy",
-      "name": "Maya Hamdy",
+      "id": "eric-lefebvre",
+      "name": "Eric Lefebvre",
       "baseline": false
     },
     {
@@ -60,13 +60,13 @@
       "baseline": false
     },
     {
-      "id": "clement",
-      "name": "Clement Moquereau",
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
       "baseline": false
     },
     {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
+      "id": "clement",
+      "name": "Clement Moquereau",
       "baseline": false
     },
     {
@@ -75,23 +75,23 @@
       "baseline": false
     },
     {
-      "id": "paul_transon",
-      "name": "Paul Transon",
-      "baseline": false
-    },
-    {
       "id": "random_buyer",
       "name": "random_buyer",
       "baseline": true
     },
     {
-      "id": "lodesthard",
-      "name": "Gabriel Brault",
+      "id": "paul_transon",
+      "name": "Paul Transon",
       "baseline": false
     },
     {
       "id": "warren",
       "name": "Warren Samir Betchem Ngon",
+      "baseline": false
+    },
+    {
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
       "baseline": false
     },
     {
@@ -4843,6 +4843,32 @@
       },
       "tick": 391,
       "commit": "f9e7490299453d3d6b6f2ef3c1a0d6e7eed07184"
+    },
+    {
+      "timestamp": "2026-11-29T02:53:57Z",
+      "values": {
+        "taharachedi": 22198.18,
+        "gaspard": 21500.65,
+        "salmazaime": 20620.15,
+        "joel": 20505.71,
+        "molivier": 20453.3,
+        "ismail_achibat": 20229.08,
+        "random_trader": 20204.07,
+        "e2606220": 20077.62,
+        "mayahamdy": 19982.49,
+        "eric-lefebvre": 19978.99,
+        "hendzormati": 19954.79,
+        "aziz": 19952.42,
+        "clement": 19945.49,
+        "franck": 19932.33,
+        "random_buyer": 19894.41,
+        "paul_transon": 19883.0,
+        "warren": 19878.56,
+        "lodesthard": 19831.2,
+        "tester": 18903.02,
+        "random_seller": 18005.8
+      },
+      "tick": 392
     }
   ]
 }

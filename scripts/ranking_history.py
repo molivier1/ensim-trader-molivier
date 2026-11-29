@@ -14,6 +14,8 @@ import requests
 SOURCE_REPOSITORY = "https://github.com/exofri/ensim-trade-center"
 SOURCE_PATH = "docs/data/leaderboard.json"
 SOURCE_URL = "https://raw.githubusercontent.com/exofri/ensim-trade-center/refs/heads/main/" + SOURCE_PATH
+MARKET_PATH = "docs/data/market.json"
+MARKET_URL = "https://raw.githubusercontent.com/exofri/ensim-trade-center/refs/heads/main/" + MARKET_PATH
 DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / "docs/data/ranking_history.json"
 
 
@@ -43,20 +45,62 @@ def parse_ranking(ranking):
     return timestamp, participants, values
 
 
-def merge_ranking(previous, ranking, commit=None):
+def market_ticks(market):
+    """Match real market timestamps to their official tick numbers."""
+    if not isinstance(market, dict) or not isinstance(market.get("history"), list):
+        raise ValueError("Invalid market history")
+    result = {}
+    for row in market["history"]:
+        if not isinstance(row, dict):
+            continue
+        tick, timestamp = row.get("t"), row.get("timestamp")
+        if isinstance(tick, int) and not isinstance(tick, bool) and tick >= 0 and isinstance(timestamp, str):
+            timestamp_key(timestamp)
+            result[timestamp] = tick
+    latest = market["history"][-1] if market["history"] else {}
+    generated_at = market.get("generated_at")
+    if isinstance(latest, dict) and isinstance(latest.get("t"), int) and not isinstance(latest["t"], bool) and latest["t"] >= 0 and isinstance(generated_at, str):
+        timestamp_key(generated_at)
+        result[generated_at] = latest["t"]
+    return result
+
+
+def market_tick_times(market):
+    return {row["t"]: row["timestamp"] for row in market["history"]
+            if isinstance(row, dict) and isinstance(row.get("t"), int) and not isinstance(row["t"], bool)
+            and row["t"] >= 0 and isinstance(row.get("timestamp"), str)}
+
+
+def merge_ranking(previous, ranking, commit=None, ticks=None, tick_times=None):
     """Keep real observations for currently listed accounts, without filling gaps."""
     timestamp, participants, values = parse_ranking(ranking)
     if previous.get("latest_timestamp") and timestamp_key(timestamp) < timestamp_key(previous["latest_timestamp"]):
         return previous
     active = set(values)
+    ticks = ticks or {}
+    tick_times = tick_times or {}
+
+    def stamp_tick(row, tick):
+        if isinstance(tick, int) and not isinstance(tick, bool) and tick >= 0:
+            row["tick"] = tick
+            if tick in tick_times:
+                if tick_times[tick] != row["timestamp"]:
+                    row["tick_timestamp"] = tick_times[tick]
+                else:
+                    row.pop("tick_timestamp", None)
     snapshots = {}
     for row in previous.get("snapshots", []):
         timestamp_key(row["timestamp"])
         observed = {key: value for key, value in row["values"].items() if key in active and valid_value(value)}
         if observed:
             snapshots[row["timestamp"]] = {**row, "values": observed}
+            stamp_tick(snapshots[row["timestamp"]], ticks.get(row["timestamp"], row.get("tick")))
     existing = snapshots.get(timestamp, {})
     current = {"timestamp": timestamp, "values": values}
+    tick = ticks.get(timestamp, existing.get("tick"))
+    stamp_tick(current, tick)
+    if "tick_timestamp" not in current and tick not in tick_times and existing.get("tick") == tick and existing.get("tick_timestamp"):
+        current["tick_timestamp"] = existing["tick_timestamp"]
     if commit:
         current["commit"] = commit
     elif existing.get("commit") and existing.get("values") == values:
@@ -101,7 +145,14 @@ def rebuild_from_repository(repository):
         values = {key: value for key, value in values.items() if key in active}
         if values:
             snapshots[timestamp] = {"timestamp": timestamp, "values": values, "commit": commit}
-    return merge_ranking({"snapshots": list(snapshots.values())}, current)
+    market = json.loads(subprocess.check_output(git_command(repository, "show", "HEAD:" + MARKET_PATH)))
+    ticks, tick_times = market_ticks(market), market_tick_times(market)
+    for row in snapshots.values():
+        if row["timestamp"] not in ticks:
+            original_market = json.loads(subprocess.check_output(git_command(repository, "show", row["commit"] + ":" + MARKET_PATH)))
+            ticks.update(market_ticks(original_market))
+            tick_times.update(market_tick_times(original_market))
+    return merge_ranking({"snapshots": list(snapshots.values())}, current, ticks=ticks, tick_times=tick_times)
 
 
 def write_history(path, data):
@@ -121,8 +172,17 @@ def main():
     else:
         response = requests.get(SOURCE_URL, timeout=(10, 20))
         response.raise_for_status()
+        try:
+            market_response = requests.get(MARKET_URL, timeout=(10, 20))
+            market_response.raise_for_status()
+            market = market_response.json()
+            ticks, tick_times = market_ticks(market), market_tick_times(market)
+        except (requests.RequestException, ValueError, TypeError, KeyError) as error:
+            print(f"Tick numbers unavailable; official portfolio values still recorded: {error}")
+            ticks = {}
+            tick_times = {}
         previous = json.loads(args.output.read_text(encoding="utf-8")) if args.output.exists() else {}
-        data = merge_ranking(previous, response.json())
+        data = merge_ranking(previous, response.json(), ticks=ticks, tick_times=tick_times)
     write_history(args.output, data)
     print(f"Official ranking history: {len(data['snapshots'])} dates, {len(data['participants'])} current participants.")
     print(f"Coverage: {data['snapshots'][0]['timestamp']} to {data['latest_timestamp']}")

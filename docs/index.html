@@ -16,9 +16,9 @@
     <div id="status" class="notice" role="status">Chargement des flux officiels…</div>
     <section class="metrics" aria-label="Indicateurs du portefeuille">
       <article class="metric"><h2>Valeur du portefeuille</h2><p id="portfolio-value">—</p><small>Cash + produits aux derniers prix</small></article>
-      <article class="metric"><h2>Rendement du suivi</h2><p id="return">—</p><small>Depuis la première observation enregistrée</small></article>
       <article class="metric"><h2>Cash disponible</h2><p id="cash">—</p><small>Réserve prévue par la stratégie : 50</small></article>
-      <article class="metric"><h2>Baisse maximale</h2><p id="max-drawdown">—</p><small>Perte maximale depuis un sommet observé</small></article>
+      <article class="metric"><h2>Total des actifs</h2><p id="assets-value">—</p><small>Valeur des produits détenus, hors cash</small></article>
+      <article class="metric"><h2>Rendement du suivi</h2><p id="return">—</p><small>Depuis la première observation enregistrée</small></article>
     </section>
     <section class="panel" aria-labelledby="prices-title">
       <div class="section-heading"><h2 id="prices-title">Prix et indicateurs</h2><div class="controls"><div id="products" class="tabs" aria-label="Produit affiché"></div><label>Période <select id="period"><option value="60">60 dernières observations</option><option value="0">Tout l’historique</option></select></label><label>Projection <input id="projection-horizon" type="number" min="1" max="200" step="1" value="20"> ticks</label></div></div>
@@ -31,7 +31,7 @@
       <p id="market-time" class="footnote"></p>
     </section>
     <section class="panel" aria-labelledby="performance-title">
-      <h2 id="performance-title">Évolution des portefeuilles</h2>
+      <div class="section-heading"><h2 id="performance-title">Évolution des portefeuilles</h2><div class="controls"><label>Période <select id="performance-period"><option value="7">7 derniers jours</option><option value="0">Tout l’historique</option></select></label></div></div>
       <p class="muted">Valeur réelle des portefeuilles : cash et produits valorisés aux prix du marché. Coche les participants ou les baselines dans le classement pour comparer leurs courbes.</p>
       <div id="performance-chart" class="chart"></div>
       <div class="chart-nav" role="group" aria-label="Navigation du graphique de performance"><button id="performance-chart-prev" type="button" aria-label="Performance : période précédente">←</button><button id="performance-chart-out" type="button" aria-label="Performance : dézoomer">−</button><span id="performance-chart-view" aria-live="polite"></span><button id="performance-chart-in" type="button" aria-label="Performance : zoomer">+</button><button id="performance-chart-next" type="button" aria-label="Performance : période suivante">→</button><button id="performance-chart-reset" type="button">Vue complète</button></div>
@@ -40,12 +40,9 @@
       <h2>Classement officiel complet</h2>
       <div class="table-wrap"><table><caption class="sr-only">Classement officiel et sélection des portefeuilles affichés dans le graphique</caption><thead><tr><th class="comparison-select" scope="col">Graphique</th><th scope="col">Rang</th><th scope="col">Participant</th><th scope="col">Valeur officielle</th><th scope="col">Type</th></tr></thead><tbody id="comparison"></tbody></table></div>
     </section>
-    <div class="two-columns">
-      <section class="panel" aria-labelledby="risk-title"><h2 id="risk-title">Risque : baisse depuis un sommet</h2><p class="muted">0 % correspond à un sommet. Une valeur plus élevée indique une perte plus importante depuis ce sommet.</p><div id="risk-chart" class="chart compact"></div><div class="chart-nav" role="group" aria-label="Navigation du graphique de risque"><button id="risk-chart-prev" type="button" aria-label="Risque : période précédente">←</button><button id="risk-chart-out" type="button" aria-label="Risque : dézoomer">−</button><span id="risk-chart-view" aria-live="polite"></span><button id="risk-chart-in" type="button" aria-label="Risque : zoomer">+</button><button id="risk-chart-next" type="button" aria-label="Risque : période suivante">→</button><button id="risk-chart-reset" type="button">Vue complète</button></div><p id="risk-note" class="footnote"></p></section>
-      <section class="panel" aria-labelledby="holdings-title"><h2 id="holdings-title">Répartition du portefeuille</h2><div class="table-wrap"><table><thead><tr><th>Produit</th><th>Quantité</th><th>Valeur</th><th>Part</th></tr></thead><tbody id="holdings"></tbody></table></div><p class="footnote">A est vendu près du pic estimé et racheté en zone basse jusqu’à 1 000 unités ; B et C visent zéro unité en zone haute, et respectivement jusqu’à 1 000 et 500 unités en zone basse.</p></section>
-    </div>
+    <section class="panel" aria-labelledby="holdings-title"><h2 id="holdings-title">Répartition du portefeuille</h2><div class="table-wrap"><table><thead><tr><th>Produit</th><th>Quantité</th><th>Valeur</th><th>Part</th></tr></thead><tbody id="holdings"></tbody></table></div><p class="footnote">A est vendu près du pic estimé et racheté en zone basse jusqu’à 1 000 unités ; B et C visent zéro unité en zone haute, et respectivement jusqu’à 1 000 et 500 unités en zone basse.</p></section>
     <section class="panel" aria-labelledby="decisions-title">
-      <h2 id="decisions-title">Journal des décisions produites</h2><p class="muted">Une ligne par date de calcul, avec les demandes et les raisons de chaque produit. Leur exécution effective par le marché n’est pas confirmée ici.</p>
+      <h2 id="decisions-title">Journal des décisions produites</h2><p class="muted">Une ligne par date de calcul. Les demandes sont exprimées en unités : positives pour un achat, négatives pour une vente. Leur exécution effective par le marché n’est pas confirmée ici.</p>
       <div class="journal-controls">
         <label for="decision-product">Produits affichés <select id="decision-product"><option value="">A, B et C</option></select></label>
         <label for="decision-sort">Trier par <select id="decision-sort"><option value="date-desc">Date, plus récente d’abord</option><option value="date-asc">Date, plus ancienne d’abord</option></select></label>

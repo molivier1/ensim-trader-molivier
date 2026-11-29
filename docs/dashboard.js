@@ -45,7 +45,7 @@ const DECISIONS_PER_PAGE = 15;
 const DECISION_PRODUCTS = ["A", "B", "C"];
 const PERFORMANCE_SELECTION_KEY = "ensim-performance-participants";
 let selectedParticipants = loadPerformanceSelection();
-const chartViews = Object.fromEntries(["price-chart", "performance-chart", "risk-chart"].map(id => [id, { span: 1, end: 1 }]));
+const chartViews = Object.fromEntries(["price-chart", "performance-chart"].map(id => [id, { span: 1, end: 1 }]));
 
 function loadPerformanceSelection() {
   try {
@@ -102,7 +102,7 @@ function changeChartView(id, action) {
   if (action === "next") view.end += view.span / 2;
   if (action === "reset") { view.span = 1; view.end = 1; }
   view.end = Math.min(1, Math.max(view.span, view.end));
-  if (id === "price-chart") renderPrices(); else renderPortfolio();
+  if (id === "price-chart") renderPrices(); else renderPerformance();
 }
 
 function element(tag, text, className) {
@@ -153,18 +153,18 @@ function chart(id, points, series, title, unit = "") {
   const all = points.filter(point => Number.isFinite(Date.parse(point.timestamp)));
   const { visible: valid } = visiblePoints(id, all);
   const values = valid.flatMap(point => series.map(s => point[s.key])).filter(Number.isFinite);
-  if (!values.length || valid.length < 2) {
-    emptyChart(id, "Au moins deux observations sont nécessaires pour afficher une courbe.");
+  if (!values.length || !valid.length) {
+    emptyChart(id, "Aucune observation disponible sur cette période.");
     return;
   }
-  const width = Math.max(300, Math.min(id === "risk-chart" ? 500 : 1000, $(id).clientWidth));
-  const height = id === "risk-chart" ? 215 : 275;
+  const width = Math.max(300, Math.min(1000, $(id).clientWidth));
+  const height = 275;
   const left = 65, right = width - 20, top = 14, bottom = height - 35;
   const start = Date.parse(valid[0].timestamp), end = Date.parse(valid.at(-1).timestamp);
   let low = Math.min(...values), high = Math.max(...values);
   const padding = (high - low || Math.abs(high) || 1) * 0.1;
   low -= padding; high += padding;
-  const x = timestamp => left + (Date.parse(timestamp) - start) / (end - start || 1) * (right - left);
+  const x = timestamp => end === start ? (left + right) / 2 : left + (Date.parse(timestamp) - start) / (end - start) * (right - left);
   const y = value => bottom - (value - low) / (high - low) * (bottom - top);
   const svg = svgNode("svg", { viewBox: `0 0 ${width} ${height}`, role: "img", "aria-label": title });
   svg.append(svgNode("title", {}, title));
@@ -173,7 +173,7 @@ function chart(id, points, series, title, unit = "") {
     svg.append(svgNode("line", { x1: left, x2: right, y1: y(value), y2: y(value), stroke: "#e4e9ed" }));
     svg.append(svgNode("text", { x: left - 9, y: y(value) + 4, "text-anchor": "end", fill: "#596774", "font-size": 11 }, axisNumber(value, (high - low) / 4) + unit));
   }
-  const dateLabels = valid.length === 2 ? [[valid[0].timestamp, "start"], [valid[1].timestamp, "end"]] : [[valid[0].timestamp, "start"], [valid[Math.floor(valid.length / 2)].timestamp, "middle"], [valid.at(-1).timestamp, "end"]];
+  const dateLabels = valid.length === 1 ? [[valid[0].timestamp, "middle"]] : valid.length === 2 ? [[valid[0].timestamp, "start"], [valid[1].timestamp, "end"]] : [[valid[0].timestamp, "start"], [valid[Math.floor(valid.length / 2)].timestamp, "middle"], [valid.at(-1).timestamp, "end"]];
   dateLabels.forEach(([timestamp, anchor]) => svg.append(svgNode("text", { x: x(timestamp), y: height - 10, "text-anchor": anchor, fill: "#596774", "font-size": 11 }, axisDate(timestamp, end - start))));
   series.forEach(item => {
     let path = "", active = false;
@@ -189,6 +189,7 @@ function chart(id, points, series, title, unit = "") {
     if (Number.isFinite(last[item.key])) svg.append(svgNode("circle", { cx: x(last.timestamp), cy: y(last[item.key]), r: 3, fill: item.color }));
   });
   $(id).replaceChildren(svg);
+  if (id === "performance-chart") addPerformanceTooltip(svg, valid, series, x, y, { left, right, top, bottom });
 }
 
 // Solve a four-variable least-squares system with partial pivoting.
@@ -440,6 +441,104 @@ function addPriceTooltip(svg, points, x, y, { left, right, top, bottom }) {
   });
 }
 
+function addPerformanceTooltip(svg, points, series, x, y, { left, right, top, bottom }) {
+  const container = $("performance-chart"), candidates = [];
+  points.forEach((point, pointIndex) => series.forEach(item => {
+    const value = point[item.key];
+    if (Number.isFinite(value)) candidates.push({ point, pointIndex, item, value, x: x(point.timestamp), y: y(value) });
+  }));
+  if (!candidates.length) return;
+  const timestampFormat = new Intl.DateTimeFormat("fr-FR", {
+    timeZone: "Europe/Paris", day: "2-digit", month: "2-digit", year: "numeric",
+    hour: "2-digit", minute: "2-digit", second: "2-digit",
+  });
+  const tooltip = element("div", undefined, "chart-tooltip");
+  tooltip.id = "performance-chart-tooltip";
+  tooltip.setAttribute("role", "tooltip");
+  tooltip.hidden = true;
+  const name = element("strong"), tick = element("div");
+  const timestamp = element("div", undefined, "chart-tooltip-date"), amount = element("strong");
+  tooltip.append(name, tick, timestamp, amount);
+  container.append(tooltip);
+  const marker = svgNode("g", { visibility: "hidden", "pointer-events": "none", "aria-hidden": "true" });
+  const guide = svgNode("line", { y1: top, y2: bottom, stroke: "#687987", "stroke-dasharray": "3 3" });
+  const dot = svgNode("circle", { r: 4, fill: "white", "stroke-width": 2 });
+  marker.append(guide, dot);
+  const target = svgNode("rect", {
+    x: left, y: top, width: right - left, height: bottom - top, fill: "transparent",
+    class: "chart-hover-target", tabindex: 0,
+    "aria-label": "Explorer les portefeuilles : flèches gauche et droite pour les dates, haut et bas pour les participants",
+    "aria-describedby": tooltip.id,
+  });
+  svg.append(target, marker);
+  let selected = Math.max(0, candidates.findIndex(candidate => candidate.pointIndex === points.length - 1));
+
+  function hide() {
+    tooltip.hidden = true;
+    marker.setAttribute("visibility", "hidden");
+  }
+
+  function show(index) {
+    selected = index;
+    const candidate = candidates[selected], matrix = svg.getScreenCTM();
+    if (!candidate || !matrix) { hide(); return; }
+    name.textContent = candidate.item.label;
+    tick.textContent = Number.isInteger(candidate.point.tick) ? `Tick n°${candidate.point.tick}` : "Tick non disponible";
+    timestamp.textContent = timestampFormat.format(new Date(candidate.point.timestamp));
+    amount.textContent = `Portefeuille : ${candidate.value.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+    tooltip.style.borderLeft = `3px solid ${candidate.item.color}`;
+    guide.setAttribute("x1", candidate.x);
+    guide.setAttribute("x2", candidate.x);
+    dot.setAttribute("cx", candidate.x);
+    dot.setAttribute("cy", candidate.y);
+    dot.setAttribute("stroke", candidate.item.color);
+    marker.setAttribute("visibility", "visible");
+    tooltip.hidden = false;
+    const position = svg.createSVGPoint();
+    position.x = candidate.x;
+    position.y = candidate.y;
+    const screen = position.matrixTransform(matrix), bounds = container.getBoundingClientRect();
+    const pointX = screen.x - bounds.left, pointY = screen.y - bounds.top;
+    const tooltipWidth = tooltip.offsetWidth, tooltipHeight = tooltip.offsetHeight;
+    const preferredLeft = pointX + 12 + tooltipWidth <= bounds.width - 8 ? pointX + 12 : pointX - tooltipWidth - 12;
+    tooltip.style.left = Math.max(8, Math.min(preferredLeft, bounds.width - tooltipWidth - 8)) + "px";
+    tooltip.style.top = Math.max(8, Math.min(pointY - tooltipHeight - 12, bounds.height - tooltipHeight - 8)) + "px";
+  }
+
+  function pointAtPointer(event) {
+    const matrix = svg.getScreenCTM();
+    if (!matrix) return;
+    const pointer = svg.createSVGPoint();
+    pointer.x = event.clientX;
+    pointer.y = event.clientY;
+    const position = pointer.matrixTransform(matrix.inverse());
+    let nearest = 0, distance = Infinity;
+    candidates.forEach((candidate, index) => {
+      const squared = (candidate.x - position.x) ** 2 + (candidate.y - position.y) ** 2;
+      if (squared < distance) { distance = squared; nearest = index; }
+    });
+    show(nearest);
+  }
+  target.addEventListener("pointermove", pointAtPointer);
+  target.addEventListener("pointerdown", pointAtPointer);
+  target.addEventListener("pointerleave", hide);
+  target.addEventListener("pointercancel", hide);
+  target.addEventListener("focus", () => show(selected));
+  target.addEventListener("blur", hide);
+  target.addEventListener("keydown", event => {
+    if (event.key === "Escape") { hide(); return; }
+    const horizontal = event.key === "ArrowLeft" || event.key === "ArrowRight";
+    const vertical = event.key === "ArrowUp" || event.key === "ArrowDown";
+    if (!horizontal && !vertical) return;
+    event.preventDefault();
+    const current = candidates[selected];
+    const choices = candidates.filter(candidate => horizontal ? candidate.item.key === current.item.key : candidate.pointIndex === current.pointIndex);
+    const direction = event.key === "ArrowLeft" || event.key === "ArrowUp" ? -1 : 1;
+    const next = choices[Math.max(0, Math.min(choices.length - 1, choices.indexOf(current) + direction))];
+    show(candidates.indexOf(next));
+  });
+}
+
 function indicator(rows, product, index = rows.length - 1, thresholdModels = {}) {
   const price = rows[index]?.[product];
   if (!state.config) return { price, low: null, high: null, zone: "Configuration indisponible" };
@@ -553,7 +652,10 @@ function renderRanking() {
     label.append(swatch, document.createTextNode(name));
     row.cells[2].replaceChildren(label);
     if (participant.id === "molivier") row.classList.add("ranking-self");
-    if (participant.baseline) row.classList.add("ranking-baseline");
+    if (participant.baseline) {
+      row.classList.add("ranking-baseline");
+      row.cells[4].replaceChildren(element("strong", "Référence"));
+    }
   });
 }
 
@@ -575,26 +677,37 @@ function renderPerformance() {
     return;
   }
   const timeline = new Map();
-  function record(timestamp, values = {}) {
-    const instant = Date.parse(timestamp);
+  const marketPoints = (state.market?.history ?? []).filter(row => Number.isInteger(row.t) && row.t >= 0);
+  const ticks = new Map(marketPoints.map(row => [Date.parse(row.timestamp), row.t]));
+  const tickTimes = new Map(marketPoints.map(row => [row.t, Date.parse(row.timestamp)]));
+  if (marketPoints.length && Number.isFinite(Date.parse(state.market?.generated_at))) ticks.set(Date.parse(state.market.generated_at), marketPoints.at(-1).t);
+  function record(timestamp, values = {}, tick = null) {
+    let instant = Date.parse(timestamp);
     if (!Number.isFinite(instant)) return;
+    const tickNumber = Number.isInteger(tick) && tick >= 0 ? tick : ticks.get(instant);
+    if (tickTimes.has(tickNumber)) instant = tickTimes.get(tickNumber);
     const point = timeline.get(instant) || { timestamp: new Date(instant).toISOString() };
+    if (Number.isInteger(tickNumber) && tickNumber >= 0) point.tick = tickNumber;
     series.forEach(item => {
       if (Number.isFinite(values[item.id]) && values[item.id] >= 0) point[item.key] = values[item.id];
     });
     timeline.set(instant, point);
   }
-  (state.rankingHistory?.snapshots ?? []).forEach(row => record(row.timestamp, row.values));
+  (state.rankingHistory?.snapshots ?? []).forEach(row => record(row.tick_timestamp || row.timestamp, row.values, row.tick));
   // Preserve explicit gaps if an official market tick has no recorded ranking.
-  (state.market?.history ?? []).forEach(row => record(row.timestamp));
-  record(state.ranking.generated_at, Object.fromEntries(participants.map(row => [row.id, row.total_value])));
+  (state.market?.history ?? []).forEach(row => record(row.timestamp, {}, row.t));
+  const latestRecorded = state.rankingHistory?.snapshots?.find(row => Date.parse(row.timestamp) === Date.parse(state.ranking.generated_at));
+  record(latestRecorded?.tick_timestamp || state.ranking.generated_at, Object.fromEntries(participants.map(row => [row.id, row.total_value])), latestRecorded?.tick);
   const all = [...timeline.values()].sort((a, b) => Date.parse(a.timestamp) - Date.parse(b.timestamp));
   const observed = point => series.some(item => Number.isFinite(point[item.key]));
   const start = all.findIndex(observed), end = all.findLastIndex(observed);
-  const points = start >= 0 ? all.slice(start, end + 1) : [];
+  const available = start >= 0 ? all.slice(start, end + 1) : [];
+  const days = Number($("performance-period").value);
+  const cutoff = available.length ? Date.parse(available.at(-1).timestamp) - days * 24 * 60 * 60 * 1000 : 0;
+  const points = days > 0 ? available.filter(point => Date.parse(point.timestamp) >= cutoff) : available;
   const observations = points.filter(observed);
-  if (observations.length < 2) {
-    emptyChart("performance-chart", "Deux classements enregistrés sont nécessaires pour tracer les portefeuilles sélectionnés.");
+  if (!observations.length) {
+    emptyChart("performance-chart", "Aucune valeur disponible pour les portefeuilles sélectionnés sur cette période.");
   } else {
     chart("performance-chart", points, series, "Évolution de la valeur réelle des portefeuilles sélectionnés");
   }
@@ -609,10 +722,13 @@ function renderPortfolio() {
   let currentValue = null;
   $("portfolio-value").textContent = "—";
   $("cash").textContent = number(holdings?.money);
+  $("assets-value").textContent = "—";
   $("holdings").replaceChildren();
   if (holdings && lastPrices) {
-    currentValue = holdings.money + state.market.products.reduce((sum, p) => sum + (holdings.products[p] ?? 0) * lastPrices[p], 0);
+    const assets = state.market.products.reduce((sum, p) => sum + (holdings.products[p] ?? 0) * lastPrices[p], 0);
+    currentValue = holdings.money + assets;
     $("portfolio-value").textContent = number(currentValue);
+    $("assets-value").textContent = number(assets);
     state.market.products.forEach(p => {
       const units = holdings.products[p] ?? 0, value = units * lastPrices[p];
       tableRow($("holdings"), [p, number(units), number(value), currentValue > 0 ? percent(value / currentValue * 100) : "—"]);
@@ -623,22 +739,8 @@ function renderPortfolio() {
   renderRanking();
 
   const snapshots = state.history?.snapshots ?? [];
-  $("return").textContent = "—";
-  $("max-drawdown").textContent = "—";
-  if (snapshots.length < 2) {
-    emptyChart("risk-chart", "Le risque sera calculé après au moins deux observations réelles du portefeuille.");
-    $("risk-note").textContent = "Le suivi ne reconstitue pas la période antérieure à ton inscription.";
-  } else {
-    let peak = snapshots[0].total_value;
-    const risks = snapshots.map(row => {
-      peak = Math.max(peak, row.total_value);
-      return { timestamp: row.market_timestamp, drawdown: peak > 0 ? (peak - row.total_value) / peak * 100 : 0 };
-    });
-    $("return").textContent = snapshots[0].total_value > 0 ? percent((snapshots.at(-1).total_value / snapshots[0].total_value - 1) * 100) : "—";
-    $("max-drawdown").textContent = percent(Math.max(...risks.map(row => row.drawdown)));
-    chart("risk-chart", risks, [{ key: "drawdown", label: "Baisse depuis un sommet", color: "#9a5854" }], "Baisse du portefeuille depuis son sommet observé", " %");
-    $("risk-note").textContent = `Suivi enregistré du ${date(snapshots[0].market_timestamp)} au ${date(snapshots.at(-1).market_timestamp)} : ${snapshots.length} observations. Rendement et risque portent sur ce suivi, pas sur la période entière du marché.`;
-  }
+  $("return").textContent = snapshots.length >= 2 && snapshots[0].total_value > 0
+    ? percent((snapshots.at(-1).total_value / snapshots[0].total_value - 1) * 100) : "—";
 
   renderPerformance();
 }
@@ -676,6 +778,7 @@ function renderDecisions() {
     groups.append(group);
     ["Demande", "Raison"].forEach((label, index) => {
       const header = element("th", label, index === 0 ? "decision-group-start" : "decision-reason");
+      if (index === 0) header.append(element("small", "(unités)"));
       header.scope = "col";
       labels.append(header);
     });
@@ -710,8 +813,10 @@ function renderDecisions() {
     row.append(dateCell);
     products.forEach(product => {
       const signal = entry.signals[product], available = Number.isFinite(signal);
-      const demand = element("td", available ? number(signal === 0 ? 0 : signal) : "—", "decision-demand decision-group-start");
-      if (available) demand.title = `Quantité demandée : ${signal > 0 ? "+" : ""}${number(signal * 100)} unités`;
+      const units = available ? signal * 100 : null;
+      const quantity = available ? (units > 0 ? "+" : "") + number(units === 0 ? 0 : units) : "—";
+      const demand = element("td", quantity, "decision-demand decision-group-start");
+      if (available) demand.title = `Quantité demandée : ${quantity} unités`;
       const reason = available ? entry.reasons?.[product] ?? "Raison non disponible" : "—";
       row.append(demand, element("td", reason, "decision-reason"));
     });
@@ -772,6 +877,11 @@ $("ranking-source").href = URLS.ranking;
 $("refresh").addEventListener("click", refresh);
 $("period").addEventListener("change", renderPrices);
 $("projection-horizon").addEventListener("change", renderPrices);
+$("performance-period").addEventListener("change", () => {
+  chartViews["performance-chart"].span = 1;
+  chartViews["performance-chart"].end = 1;
+  renderPerformance();
+});
 Object.keys(chartViews).forEach(id => ["in", "out", "prev", "next", "reset"].forEach(action => $(id + "-" + action).addEventListener("click", () => changeChartView(id, action))));
 $("decision-product").addEventListener("change", () => { decisionPage = 1; renderDecisions(); });
 $("decision-sort").addEventListener("change", () => { decisionPage = 1; renderDecisions(); });

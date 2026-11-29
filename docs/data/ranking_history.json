@@ -1,0 +1,4456 @@
+{
+  "source_repository": "https://github.com/exofri/ensim-trade-center",
+  "source_path": "docs/data/leaderboard.json",
+  "generated_at": "2026-11-29T01:19:00Z",
+  "latest_timestamp": "2026-11-28T21:58:52Z",
+  "participants": [
+    {
+      "id": "taharachedi",
+      "name": "Taha Rachedi",
+      "baseline": false
+    },
+    {
+      "id": "gaspard",
+      "name": "Gaspard Bourdas Rougeault",
+      "baseline": false
+    },
+    {
+      "id": "salmazaime",
+      "name": "Salma Zaime",
+      "baseline": false
+    },
+    {
+      "id": "joel",
+      "name": "Joel Tchinda Tapa",
+      "baseline": false
+    },
+    {
+      "id": "molivier",
+      "name": "Mateo Olivier",
+      "baseline": false
+    },
+    {
+      "id": "ismail_achibat",
+      "name": "Ismail Achibat",
+      "baseline": false
+    },
+    {
+      "id": "random_trader",
+      "name": "random_trader",
+      "baseline": true
+    },
+    {
+      "id": "e2606220",
+      "name": "Oumayma Brahmi",
+      "baseline": false
+    },
+    {
+      "id": "eric-lefebvre",
+      "name": "Eric Lefebvre",
+      "baseline": false
+    },
+    {
+      "id": "mayahamdy",
+      "name": "Maya Hamdy",
+      "baseline": false
+    },
+    {
+      "id": "hendzormati",
+      "name": "Hend Zormati",
+      "baseline": false
+    },
+    {
+      "id": "clement",
+      "name": "Clement Moquereau",
+      "baseline": false
+    },
+    {
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
+      "baseline": false
+    },
+    {
+      "id": "franck",
+      "name": "Franck Nana Talom",
+      "baseline": false
+    },
+    {
+      "id": "paul_transon",
+      "name": "Paul Transon",
+      "baseline": false
+    },
+    {
+      "id": "random_buyer",
+      "name": "random_buyer",
+      "baseline": true
+    },
+    {
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
+      "baseline": false
+    },
+    {
+      "id": "warren",
+      "name": "Warren Samir Betchem Ngon",
+      "baseline": false
+    },
+    {
+      "id": "tester",
+      "name": "ENSIM tester",
+      "baseline": false
+    },
+    {
+      "id": "random_seller",
+      "name": "random_seller",
+      "baseline": true
+    }
+  ],
+  "snapshots": [
+    {
+      "timestamp": "2026-09-08T13:56:14Z",
+      "values": {
+        "random_trader": 17373.92,
+        "random_buyer": 17373.92,
+        "random_seller": 17373.92
+      },
+      "commit": "b32aa73a5ea889aa7db13e97d71fd5d09ad54bf9"
+    },
+    {
+      "timestamp": "2026-09-08T13:57:34Z",
+      "values": {
+        "random_trader": 17499.42,
+        "random_buyer": 17493.2,
+        "random_seller": 17484.37
+      },
+      "commit": "999645f31e3cc36ecdafe21c4a8cd6679ad0c4b7"
+    },
+    {
+      "timestamp": "2026-09-08T14:05:06Z",
+      "values": {
+        "random_trader": 17397.98,
+        "random_seller": 17395.73,
+        "random_buyer": 17384.11
+      },
+      "commit": "88224dea0a74737ae2be3a9754451dd257aafc55"
+    },
+    {
+      "timestamp": "2026-09-08T14:37:40Z",
+      "values": {
+        "tester": 17529.84,
+        "random_trader": 17523.12,
+        "random_buyer": 17516.65,
+        "random_seller": 17505.56
+      },
+      "commit": "e14075a22e72bc453f0c2f07201f23a9b80b6ad2"
+    },
+    {
+      "timestamp": "2026-09-08T17:41:19Z",
+      "values": {
+        "tester": 17519.36,
+        "random_buyer": 17518.68,
+        "random_trader": 17513.1,
+        "random_seller": 17485.7
+      },
+      "commit": "6dd04b9630e70151fab03712eb17c98b0bb78452"
+    },
+    {
+      "timestamp": "2026-09-08T20:33:48Z",
+      "values": {
+        "random_buyer": 17508.27,
+        "tester": 17502.9,
+        "random_trader": 17497.91,
+        "random_seller": 17458.36
+      },
+      "commit": "12b60f4cf3208be6b136b01fabdc0e26a6dcb2e4"
+    },
+    {
+      "timestamp": "2026-09-08T23:06:06Z",
+      "values": {
+        "random_buyer": 17535.4,
+        "tester": 17532.36,
+        "random_trader": 17521.4,
+        "random_seller": 17478.86
+      },
+      "commit": "cb14c7e49969092f98f9aa8fc9b1fdaef36cd6f1"
+    },
+    {
+      "timestamp": "2026-09-09T02:30:33Z",
+      "values": {
+        "random_buyer": 17749.18,
+        "tester": 17736.92,
+        "random_trader": 17720.68,
+        "random_seller": 17624.57
+      },
+      "commit": "3f29840ddfac24928184e50ae170a2fb51b6aa19"
+    },
+    {
+      "timestamp": "2026-09-09T07:44:32Z",
+      "values": {
+        "random_buyer": 17835.51,
+        "tester": 17806.6,
+        "random_trader": 17786.16,
+        "random_seller": 17672.97
+      },
+      "commit": "e55bb43944d0a8c93b189e5ae5cdffc90ba6b34d"
+    },
+    {
+      "timestamp": "2026-09-09T12:37:21Z",
+      "values": {
+        "random_buyer": 18024.03,
+        "tester": 17986.78,
+        "random_trader": 17957.56,
+        "random_seller": 17785.43
+      },
+      "commit": "409761dced5c49f9baf167e5ba9ccf993528bb43"
+    },
+    {
+      "timestamp": "2026-09-09T16:57:30Z",
+      "values": {
+        "random_buyer": 18163.6,
+        "tester": 18115.85,
+        "random_trader": 18081.86,
+        "random_seller": 17848.41
+      },
+      "commit": "dc8d629c4a29b8587aa31709e030d9b2fcba969e"
+    },
+    {
+      "timestamp": "2026-09-09T19:36:35Z",
+      "values": {
+        "random_buyer": 18131.24,
+        "tester": 18087.94,
+        "random_trader": 18061.05,
+        "random_seller": 17817.57
+      },
+      "commit": "183f1e9ed0bd73cd3d8b1eb215fc2fdf190ba505"
+    },
+    {
+      "timestamp": "2026-09-09T22:09:05Z",
+      "values": {
+        "random_buyer": 18352.29,
+        "tester": 18287.71,
+        "random_trader": 18239.31,
+        "random_seller": 17922.66
+      },
+      "commit": "ae18f82de9925e680fa083186eb8f14267e74bb4"
+    },
+    {
+      "timestamp": "2026-09-10T00:44:46Z",
+      "values": {
+        "random_buyer": 18651.1,
+        "tester": 18564.15,
+        "random_trader": 18507.78,
+        "random_seller": 18037.55
+      },
+      "commit": "8bd72d6412ca5584441859ea42c8d9445cc95ccf"
+    },
+    {
+      "timestamp": "2026-09-10T05:28:58Z",
+      "values": {
+        "random_buyer": 18618.94,
+        "tester": 18531.27,
+        "random_trader": 18471.35,
+        "random_seller": 18022.23
+      },
+      "commit": "4b9b9d38722324e1c150d1a6b5bfb6b3abf156c1"
+    },
+    {
+      "timestamp": "2026-09-10T10:22:28Z",
+      "values": {
+        "random_buyer": 18559.06,
+        "tester": 18475.89,
+        "random_trader": 18422.14,
+        "random_seller": 17988.3
+      },
+      "commit": "f98bbffcddb8e4937322aab9803808564f8a7ba4"
+    },
+    {
+      "timestamp": "2026-09-10T14:43:16Z",
+      "values": {
+        "random_buyer": 18666.44,
+        "tester": 18566.9,
+        "random_trader": 18488.85,
+        "random_seller": 18028.17
+      },
+      "commit": "314a24ed8aafb3b19493de7058eac66d751cfe7b"
+    },
+    {
+      "timestamp": "2026-09-10T17:58:43Z",
+      "values": {
+        "random_buyer": 18951.84,
+        "tester": 18839.61,
+        "random_trader": 18785.2,
+        "random_seller": 18078.17
+      },
+      "commit": "d6b9df1fd486a514f53093252caf939f51155be2"
+    },
+    {
+      "timestamp": "2026-09-10T20:35:30Z",
+      "values": {
+        "random_buyer": 18992.22,
+        "tester": 18867.19,
+        "random_trader": 18765.61,
+        "random_seller": 18091.97
+      },
+      "commit": "c9b28e3f1da88c4ad1290ac2db525ba76897bc6a"
+    },
+    {
+      "timestamp": "2026-09-10T22:52:43Z",
+      "values": {
+        "random_buyer": 18882.59,
+        "tester": 18771.0,
+        "random_trader": 18697.86,
+        "random_seller": 18074.27
+      },
+      "commit": "3562aaee47b2a6d32838adc86cd086ed1d524fe8"
+    },
+    {
+      "timestamp": "2026-09-11T00:45:02Z",
+      "values": {
+        "random_buyer": 18840.6,
+        "random_trader": 18767.14,
+        "tester": 18746.93,
+        "random_seller": 18043.37
+      },
+      "commit": "8bc2d3cbc61a9d85a7d2528556c0639ec912d318"
+    },
+    {
+      "timestamp": "2026-09-11T05:30:26Z",
+      "values": {
+        "random_buyer": 18529.81,
+        "random_trader": 18469.45,
+        "tester": 18452.74,
+        "random_seller": 18030.05
+      },
+      "commit": "b26f4aa1ff80a2d303ff014c86b379a33298c061"
+    },
+    {
+      "timestamp": "2026-09-11T10:23:14Z",
+      "values": {
+        "random_seller": 18005.72,
+        "random_trader": 17919.84,
+        "random_buyer": 17890.08,
+        "tester": 17853.15
+      },
+      "commit": "1587749e9568b69fb2db52069d055fccb0c98282"
+    },
+    {
+      "timestamp": "2026-09-11T14:46:23Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17795.4,
+        "random_buyer": 17746.53,
+        "tester": 17719.64
+      },
+      "commit": "4ff483f0b05560bd44c6315f1075f37c5d785612"
+    },
+    {
+      "timestamp": "2026-09-11T18:04:18Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17637.08,
+        "random_buyer": 17527.58,
+        "tester": 17520.72
+      },
+      "commit": "ce0c2432fb6b17a5a01d2bc9ff16c73102700dc7"
+    },
+    {
+      "timestamp": "2026-09-11T21:29:31Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17218.33,
+        "tester": 17050.79,
+        "random_buyer": 17038.98
+      },
+      "commit": "d1b0f21ea751e4bccb22fbc359a0040f0977e29a"
+    },
+    {
+      "timestamp": "2026-09-11T23:45:55Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16718.81,
+        "tester": 16472.47,
+        "random_buyer": 16450.36
+      },
+      "commit": "1bc02a6eb57d7968e9d4b0ccf868fb1da22a08c8"
+    },
+    {
+      "timestamp": "2026-09-12T02:33:31Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16560.52,
+        "tester": 16276.92,
+        "random_buyer": 16231.09
+      },
+      "commit": "022a3cd9a4ebb3ec6b15f49efad249ec9cea6106"
+    },
+    {
+      "timestamp": "2026-09-12T07:33:08Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16203.64,
+        "tester": 15894.07,
+        "random_buyer": 15849.66
+      },
+      "commit": "a800303321e27fd3de226019be122242544b9302"
+    },
+    {
+      "timestamp": "2026-09-12T11:52:25Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16105.96,
+        "tester": 15752.87,
+        "random_buyer": 15695.03
+      },
+      "commit": "cafc8947279b4279989ac24b716db0c5c4c3294d"
+    },
+    {
+      "timestamp": "2026-09-12T14:47:16Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 15969.37,
+        "tester": 15614.51,
+        "random_buyer": 15550.96
+      },
+      "commit": "96f7b5ca623f3a008eac9723543cda031d560f26"
+    },
+    {
+      "timestamp": "2026-09-12T17:36:20Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 15977.11,
+        "tester": 15551.57,
+        "random_buyer": 15472.78
+      },
+      "commit": "8eba2c4d004fa6aa2a206325927541c541ce09b5"
+    },
+    {
+      "timestamp": "2026-09-12T19:59:02Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 15927.29,
+        "tester": 15500.94,
+        "random_buyer": 15428.7
+      },
+      "commit": "406158a92321f2af833fd20d1f8d5a26d0088eb8"
+    },
+    {
+      "timestamp": "2026-09-12T22:02:21Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 15946.4,
+        "tester": 15530.3,
+        "random_buyer": 15471.37
+      },
+      "commit": "79a5ad27226e1838b3da80455d48ab6296559251"
+    },
+    {
+      "timestamp": "2026-09-13T00:31:22Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16128.03,
+        "tester": 15712.2,
+        "random_buyer": 15658.12
+      },
+      "commit": "51a8ee43d66bbbc5d972e4340a2f4ca4264a1476"
+    },
+    {
+      "timestamp": "2026-09-13T05:32:49Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16000.87,
+        "tester": 15618.98,
+        "random_buyer": 15594.6
+      },
+      "commit": "a7263ec5063376993e9bc4f51711c5151624dec3"
+    },
+    {
+      "timestamp": "2026-09-13T10:53:38Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16167.7,
+        "tester": 15777.6,
+        "random_buyer": 15761.16
+      },
+      "commit": "0fa4f2d3376b824f61cf7c7620fe1744bfd2ab20"
+    },
+    {
+      "timestamp": "2026-09-13T14:45:27Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16197.74,
+        "random_buyer": 15806.04,
+        "tester": 15803.09
+      },
+      "commit": "6171870b15f404d3b2b3c1dbc09144512fa15f49"
+    },
+    {
+      "timestamp": "2026-09-13T17:48:59Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16373.86,
+        "random_buyer": 16006.3,
+        "tester": 15990.48
+      },
+      "commit": "61584cec3d1851c4b9415fab557de0e524478f1f"
+    },
+    {
+      "timestamp": "2026-09-13T20:05:49Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16487.1,
+        "random_buyer": 16144.67,
+        "tester": 16122.33
+      },
+      "commit": "743a905ffd6c7f84aa1e343ac18c8d1e0990d5a2"
+    },
+    {
+      "timestamp": "2026-09-13T22:45:23Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16760.49,
+        "random_buyer": 16439.71,
+        "tester": 16403.03
+      },
+      "commit": "d468d5155549a4c109925ee5f731dcc5378053dd"
+    },
+    {
+      "timestamp": "2026-09-14T00:34:37Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16847.58,
+        "random_buyer": 16564.85,
+        "tester": 16524.0
+      },
+      "commit": "86830268bd5d8977074d3f29dcbd35a54d470dc1"
+    },
+    {
+      "timestamp": "2026-09-14T05:37:47Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16767.9,
+        "random_buyer": 16510.76,
+        "tester": 16463.85
+      },
+      "commit": "112907a14ab5181954fa5d9594e6f71d467b4a2e"
+    },
+    {
+      "timestamp": "2026-09-14T11:25:44Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16756.83,
+        "random_buyer": 16523.42,
+        "tester": 16473.51
+      },
+      "commit": "1b257f83297f3b14c819ce22baf877fc760ea4e0"
+    },
+    {
+      "timestamp": "2026-09-14T17:22:50Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16756.72,
+        "random_buyer": 16588.01,
+        "tester": 16529.22
+      },
+      "commit": "71f7b1dec10e9639992001eea3d1d30b8fe74e76"
+    },
+    {
+      "timestamp": "2026-09-14T21:16:16Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16757.91,
+        "random_buyer": 16552.81,
+        "tester": 16503.08
+      },
+      "commit": "1e2a6cd58bddc922e809535a6f17f657df907b22"
+    },
+    {
+      "timestamp": "2026-09-15T00:07:58Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16843.97,
+        "random_buyer": 16585.32,
+        "tester": 16549.34
+      },
+      "commit": "6de8db7057bb9463b91625704086ee0978942ad1"
+    },
+    {
+      "timestamp": "2026-09-15T05:39:04Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16843.61,
+        "random_buyer": 16545.54,
+        "tester": 16518.51
+      },
+      "commit": "e4796e172c2f49f5c39be75a5c2f073b2d667bc5"
+    },
+    {
+      "timestamp": "2026-09-15T10:48:32Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16623.81,
+        "random_buyer": 16384.28,
+        "tester": 16341.48
+      },
+      "commit": "e43d5106c8a201eb41a0b16e69c36a55b9d276e0"
+    },
+    {
+      "timestamp": "2026-09-15T15:22:53Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16752.92,
+        "random_buyer": 16410.62,
+        "tester": 16390.22
+      },
+      "commit": "36ee4c34ddbda96d91466327c43fac5712c0bbe7"
+    },
+    {
+      "timestamp": "2026-09-15T19:24:45Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16690.77,
+        "random_buyer": 16292.31,
+        "tester": 16275.46
+      },
+      "commit": "09fb14c29bab5ab41c6694c023f58c2b24535551"
+    },
+    {
+      "timestamp": "2026-09-15T22:36:46Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16804.69,
+        "random_buyer": 16342.59,
+        "tester": 16317.99
+      },
+      "commit": "209dfc73262b68a7e2989e0ab693d5294b266e1c"
+    },
+    {
+      "timestamp": "2026-09-16T00:56:51Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16758.7,
+        "random_buyer": 16231.05,
+        "tester": 16213.02
+      },
+      "commit": "f3bb079e14cc989d3c8404dabfb9e28af9da4d37"
+    },
+    {
+      "timestamp": "2026-09-16T05:38:06Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16693.87,
+        "random_buyer": 16213.38,
+        "tester": 16154.18
+      },
+      "commit": "8ceda39092a8af93dcdfe098a69376b412905b3d"
+    },
+    {
+      "timestamp": "2026-09-16T10:37:35Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16835.61,
+        "random_buyer": 16333.31,
+        "tester": 16287.48
+      },
+      "commit": "ffc4c24ed256a3483eb6559933439b2be828294a"
+    },
+    {
+      "timestamp": "2026-09-16T15:15:35Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17054.6,
+        "random_buyer": 16558.09,
+        "tester": 16512.27
+      },
+      "commit": "8f860c55c3a1dbe5b017ad1ddc94f372d504ddad"
+    },
+    {
+      "timestamp": "2026-09-16T19:16:20Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17282.41,
+        "random_buyer": 16822.56,
+        "tester": 16732.51
+      },
+      "commit": "64da80b11e3936cccc8404f3a3db522fe898a67e"
+    },
+    {
+      "timestamp": "2026-09-16T22:32:33Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17194.06,
+        "random_buyer": 16764.6,
+        "tester": 16669.83
+      },
+      "commit": "ea0a2e2ef3a443b99b293419629322c192ee03a2"
+    },
+    {
+      "timestamp": "2026-09-17T01:00:18Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17175.2,
+        "random_buyer": 16757.03,
+        "tester": 16682.66
+      },
+      "commit": "eab87ea2208bcfb17c20365147d35722e78fcb31"
+    },
+    {
+      "timestamp": "2026-09-17T06:59:24Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17262.01,
+        "random_buyer": 17005.52,
+        "tester": 16887.37
+      },
+      "commit": "27bc44a219e5d460a6c8ad1f255dbaa14a2a9774"
+    },
+    {
+      "timestamp": "2026-09-17T12:30:07Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17312.3,
+        "random_buyer": 17111.51,
+        "tester": 17017.14
+      },
+      "commit": "02a94197889c0d4e2c3b63c19a478ec7be8e958d"
+    },
+    {
+      "timestamp": "2026-09-17T17:24:03Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17611.64,
+        "random_buyer": 17561.58,
+        "tester": 17420.54
+      },
+      "commit": "3c82e05cd66d7d32555f9fe997efb74502d523a2"
+    },
+    {
+      "timestamp": "2026-09-17T20:49:19Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_buyer": 17780.33,
+        "random_trader": 17645.9,
+        "tester": 17631.54
+      },
+      "commit": "408c18c9ee4ea20052145ab72ccdbb90a24611c6"
+    },
+    {
+      "timestamp": "2026-09-17T23:18:30Z",
+      "values": {
+        "random_buyer": 18013.85,
+        "random_seller": 18005.8,
+        "tester": 17847.52,
+        "random_trader": 17807.63
+      },
+      "commit": "08d1c3f50ae6f74dc6165bbbfa78d2ac05a43aa5"
+    },
+    {
+      "timestamp": "2026-09-18T02:36:58Z",
+      "values": {
+        "random_buyer": 18025.69,
+        "random_seller": 18005.8,
+        "tester": 17883.62,
+        "random_trader": 17730.47
+      },
+      "commit": "d0cb329988da82ca216872463a834f16e6446119"
+    },
+    {
+      "timestamp": "2026-09-18T07:50:39Z",
+      "values": {
+        "random_buyer": 18063.47,
+        "random_seller": 18005.8,
+        "tester": 17947.64,
+        "random_trader": 17771.33
+      },
+      "commit": "b1fba30ff0ce0d1a0ef697d0c608943467f4be3d"
+    },
+    {
+      "timestamp": "2026-09-18T12:34:34Z",
+      "values": {
+        "random_buyer": 18238.25,
+        "tester": 18127.91,
+        "random_seller": 18005.8,
+        "random_trader": 17917.56
+      },
+      "commit": "612259e6070a307417d80a3f9f0bf79e83229f04"
+    },
+    {
+      "timestamp": "2026-09-18T16:51:46Z",
+      "values": {
+        "random_buyer": 18149.26,
+        "tester": 18059.87,
+        "random_seller": 18005.8,
+        "random_trader": 17857.46
+      },
+      "commit": "6e26674a8e5689dcdb8c56976be87d0594d3505f"
+    },
+    {
+      "timestamp": "2026-09-18T19:21:53Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_buyer": 17866.08,
+        "tester": 17818.02,
+        "random_trader": 17630.19
+      },
+      "commit": "eada2afac14df817a9e0547f0ad86c61bc1b2ad7"
+    },
+    {
+      "timestamp": "2026-09-18T22:08:47Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_buyer": 17670.07,
+        "tester": 17647.34,
+        "random_trader": 17590.29
+      },
+      "commit": "f107849b6d1abb76304d125ad4b41abc9608adb8"
+    },
+    {
+      "timestamp": "2026-09-19T00:51:51Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_buyer": 17782.22,
+        "random_trader": 17776.25,
+        "tester": 17759.88
+      },
+      "commit": "07095d7d8f4103b3dcc4d83486a0a1a290788737"
+    },
+    {
+      "timestamp": "2026-09-19T05:23:13Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17826.23,
+        "random_buyer": 17670.58,
+        "tester": 17660.63
+      },
+      "commit": "05205c19aac36175d578b762a483091884f4a030"
+    },
+    {
+      "timestamp": "2026-09-19T10:05:46Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17624.68,
+        "tester": 17353.65,
+        "random_buyer": 17327.86
+      },
+      "commit": "374f5138851558dfaeebe249f77f5aa3de4b3b04"
+    },
+    {
+      "timestamp": "2026-09-19T14:05:47Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17414.19,
+        "tester": 17075.06,
+        "random_buyer": 16988.32
+      },
+      "commit": "06df6f9666d6e34fa2ab7e6614dfe0aa10f92544"
+    },
+    {
+      "timestamp": "2026-09-19T17:39:26Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17465.54,
+        "tester": 17034.75,
+        "random_buyer": 16952.36
+      },
+      "commit": "73c96f656bf9fd92d29451d32ae060d8f4c78cfa"
+    },
+    {
+      "timestamp": "2026-09-19T19:51:53Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17386.22,
+        "tester": 16829.73,
+        "random_buyer": 16729.52
+      },
+      "commit": "0863594b5bbd1415ca214dd1c0c5be009a003786"
+    },
+    {
+      "timestamp": "2026-09-19T22:00:25Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17263.14,
+        "tester": 16602.51,
+        "random_buyer": 16477.08
+      },
+      "commit": "d3b4647ce5e4daa8b56d360def68eb523e88a5e8"
+    },
+    {
+      "timestamp": "2026-09-20T00:32:11Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17240.54,
+        "tester": 16542.67,
+        "random_buyer": 16414.4
+      },
+      "commit": "4d3cbd120238b4985c707a6197c18560ba4cbd5a"
+    },
+    {
+      "timestamp": "2026-09-20T05:35:40Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17075.28,
+        "tester": 16350.1,
+        "random_buyer": 16188.82
+      },
+      "commit": "cec1b64206ff4a31065fdd23282266995dcda516"
+    },
+    {
+      "timestamp": "2026-09-20T10:24:12Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17151.92,
+        "tester": 16411.82,
+        "random_buyer": 16288.07
+      },
+      "commit": "7bf2817cbc850ab3e26796d4f58e764c815b29a8"
+    },
+    {
+      "timestamp": "2026-09-20T14:24:06Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17042.83,
+        "tester": 16296.69,
+        "random_buyer": 16152.08
+      },
+      "commit": "547307763b9b9e79224b6b3f2d7be151b2d8f9c0"
+    },
+    {
+      "timestamp": "2026-09-20T17:50:46Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17216.09,
+        "tester": 16513.76,
+        "random_buyer": 16397.0
+      },
+      "commit": "fc29cb2d592a735a2ec97c31a693014f4c5ef467"
+    },
+    {
+      "timestamp": "2026-09-20T20:06:57Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17350.78,
+        "tester": 16714.44,
+        "random_buyer": 16644.69
+      },
+      "commit": "ee5fd67e4231c5c9080f765418429828f3d712c7"
+    },
+    {
+      "timestamp": "2026-09-20T22:51:53Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17582.66,
+        "tester": 16994.94,
+        "random_buyer": 16973.12
+      },
+      "commit": "e0aa58dfec1cd97f8b6338b56eb41947aa6413d6"
+    },
+    {
+      "timestamp": "2026-09-21T00:44:05Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17407.11,
+        "tester": 16896.56,
+        "random_buyer": 16836.34
+      },
+      "commit": "5adba8d393caa1ef5d6b7d07f05a5eb8f001a1c2"
+    },
+    {
+      "timestamp": "2026-09-21T05:45:28Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17684.38,
+        "random_buyer": 17297.15,
+        "tester": 17278.92
+      },
+      "commit": "25e9d9b6583be82d850b9e8ab389a8a9477cdd27"
+    },
+    {
+      "timestamp": "2026-09-21T11:40:09Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17841.18,
+        "random_buyer": 17548.11,
+        "tester": 17522.66
+      },
+      "commit": "401f6bf25d98ba3328c601dc421b363883320ca4"
+    },
+    {
+      "timestamp": "2026-09-21T17:36:56Z",
+      "values": {
+        "random_trader": 18089.27,
+        "random_seller": 18005.8,
+        "random_buyer": 17925.16,
+        "tester": 17818.17
+      },
+      "commit": "1a9790cda4e3fb4c44f926d50bf5b36193590223"
+    },
+    {
+      "timestamp": "2026-09-21T21:32:07Z",
+      "values": {
+        "random_trader": 18353.49,
+        "random_buyer": 18314.59,
+        "tester": 18165.45,
+        "random_seller": 18005.8
+      },
+      "commit": "07090ea582b92b48786bc308594206a6fb8fdbd9"
+    },
+    {
+      "timestamp": "2026-09-22T00:28:36Z",
+      "values": {
+        "random_buyer": 18293.98,
+        "random_trader": 18272.26,
+        "tester": 18164.98,
+        "random_seller": 18005.8
+      },
+      "commit": "4df5cc104defa09ed1549d2a19d442f561db0d6c"
+    },
+    {
+      "timestamp": "2026-09-22T05:42:48Z",
+      "values": {
+        "random_buyer": 18355.15,
+        "random_trader": 18251.48,
+        "tester": 18238.38,
+        "random_seller": 18005.8
+      },
+      "commit": "5bda121c6b5b57566b2fb388b232505699d161f8"
+    },
+    {
+      "timestamp": "2026-09-22T10:44:05Z",
+      "values": {
+        "random_buyer": 18304.86,
+        "random_trader": 18269.38,
+        "tester": 18190.94,
+        "random_seller": 18005.8
+      },
+      "commit": "dcd470fcfcab9e73c2b35f68ee22cd91a76709c7"
+    },
+    {
+      "timestamp": "2026-09-22T15:19:34Z",
+      "values": {
+        "random_buyer": 18544.16,
+        "random_trader": 18464.81,
+        "tester": 18383.0,
+        "random_seller": 18005.8
+      },
+      "commit": "0f6f779084281f44b61427de03f6e1a45ceeebfd"
+    },
+    {
+      "timestamp": "2026-09-22T19:29:03Z",
+      "values": {
+        "random_buyer": 18620.72,
+        "random_trader": 18591.5,
+        "tester": 18430.5,
+        "random_seller": 18005.8
+      },
+      "commit": "4a13dc659ec1a6437cfb4c9744a0c67ac1e7bb8c"
+    },
+    {
+      "timestamp": "2026-09-22T22:36:42Z",
+      "values": {
+        "random_buyer": 18778.73,
+        "random_trader": 18759.9,
+        "tester": 18563.63,
+        "random_seller": 18005.8
+      },
+      "commit": "8ed28d0b166dbddf638069e389a208750bc8dd5e"
+    },
+    {
+      "timestamp": "2026-09-23T01:08:04Z",
+      "values": {
+        "random_trader": 18566.38,
+        "random_buyer": 18464.45,
+        "tester": 18297.92,
+        "random_seller": 18005.8
+      },
+      "commit": "8b347f3c0ad2ebe43c61289a19e349e7be784e7d"
+    },
+    {
+      "timestamp": "2026-09-23T07:07:18Z",
+      "values": {
+        "random_trader": 18542.13,
+        "random_buyer": 18415.52,
+        "tester": 18271.23,
+        "random_seller": 18005.8
+      },
+      "commit": "53e343ac14a8baec63e581d99f18fec062e90670"
+    },
+    {
+      "timestamp": "2026-09-23T13:12:30Z",
+      "values": {
+        "random_trader": 18751.65,
+        "random_buyer": 18523.14,
+        "tester": 18329.5,
+        "random_seller": 18005.8
+      },
+      "commit": "0bd55b8e3e08ca31f832b4d5eb885b3b7c04fbf4"
+    },
+    {
+      "timestamp": "2026-09-23T18:08:05Z",
+      "values": {
+        "random_trader": 19030.94,
+        "random_buyer": 18740.63,
+        "tester": 18471.55,
+        "random_seller": 18005.8
+      },
+      "commit": "834360c471df06d45b616a45b7c686d7d9a4369e"
+    },
+    {
+      "timestamp": "2026-09-23T21:56:30Z",
+      "values": {
+        "random_trader": 18975.92,
+        "random_buyer": 18612.9,
+        "tester": 18349.78,
+        "random_seller": 18005.8
+      },
+      "commit": "30bb6c4c57563b0e21d4d985268aa051d490cb2b"
+    },
+    {
+      "timestamp": "2026-09-24T00:12:55Z",
+      "values": {
+        "random_trader": 18933.38,
+        "random_buyer": 18517.64,
+        "tester": 18265.63,
+        "random_seller": 18005.8
+      },
+      "commit": "23f3da15520706f3de02cc68df4a684e00d9aa39"
+    },
+    {
+      "timestamp": "2026-09-24T05:43:51Z",
+      "values": {
+        "random_trader": 18650.12,
+        "random_buyer": 18209.45,
+        "tester": 18039.08,
+        "random_seller": 18005.8
+      },
+      "commit": "d37a0d2fa35072f39fa7e29a6da5e5310b6a17d2"
+    },
+    {
+      "timestamp": "2026-09-24T10:54:08Z",
+      "values": {
+        "random_trader": 18898.42,
+        "random_buyer": 18397.96,
+        "tester": 18146.44,
+        "random_seller": 18005.8
+      },
+      "commit": "b313c9ede1798c10bc850f59870da6d939715443"
+    },
+    {
+      "timestamp": "2026-09-24T15:39:22Z",
+      "values": {
+        "random_trader": 18979.43,
+        "random_buyer": 18462.62,
+        "tester": 18187.57,
+        "random_seller": 18005.8
+      },
+      "commit": "5f8a01ad81500d8874a8d8e98d6c0a4ce231115c"
+    },
+    {
+      "timestamp": "2026-09-24T19:41:40Z",
+      "values": {
+        "random_trader": 18732.93,
+        "random_buyer": 18268.6,
+        "tester": 18072.7,
+        "random_seller": 18005.8
+      },
+      "commit": "5b391437fc1cd8e6498e454628238dd0e25fb2e7"
+    },
+    {
+      "timestamp": "2026-09-24T22:54:41Z",
+      "values": {
+        "random_trader": 18982.86,
+        "random_buyer": 18553.64,
+        "tester": 18294.31,
+        "random_seller": 18005.8
+      },
+      "commit": "e94d1fc184ce5b6e6489b319a12d9cafee39fa2c"
+    },
+    {
+      "timestamp": "2026-09-25T01:04:45Z",
+      "values": {
+        "random_trader": 19134.64,
+        "random_buyer": 18779.96,
+        "tester": 18485.62,
+        "random_seller": 18005.8
+      },
+      "commit": "0a65898a6eeb2754df83a5df78e299f50338992f"
+    },
+    {
+      "timestamp": "2026-09-25T06:57:27Z",
+      "values": {
+        "random_trader": 18895.18,
+        "random_buyer": 18579.11,
+        "tester": 18375.76,
+        "random_seller": 18005.8
+      },
+      "commit": "6b0dfc340360fe1232e0925f97fa3c6e4d3ac0f2"
+    },
+    {
+      "timestamp": "2026-09-25T12:34:41Z",
+      "values": {
+        "random_trader": 18993.86,
+        "random_buyer": 18759.98,
+        "tester": 18542.72,
+        "random_seller": 18005.8
+      },
+      "commit": "ca7837e9688030280d961d436b76dfbd2c5e1b91"
+    },
+    {
+      "timestamp": "2026-09-25T17:41:53Z",
+      "values": {
+        "random_trader": 19141.73,
+        "random_buyer": 19055.24,
+        "tester": 18805.03,
+        "random_seller": 18005.8
+      },
+      "commit": "706abb6c0d71414fc78aeea4846806af18744885"
+    },
+    {
+      "timestamp": "2026-09-25T20:58:02Z",
+      "values": {
+        "random_buyer": 19396.29,
+        "random_trader": 19395.44,
+        "tester": 19094.67,
+        "random_seller": 18005.8
+      },
+      "commit": "37382fd5a4efa25394ee45da01bbc2a68bf27aca"
+    },
+    {
+      "timestamp": "2026-09-25T23:52:20Z",
+      "values": {
+        "random_buyer": 19313.68,
+        "random_trader": 19259.65,
+        "tester": 19059.74,
+        "random_seller": 18005.8
+      },
+      "commit": "1f71084fccba7de65f1ed4db03fc3cfd8f8be5e8"
+    },
+    {
+      "timestamp": "2026-09-26T02:56:43Z",
+      "values": {
+        "random_buyer": 19441.08,
+        "random_trader": 19316.73,
+        "tester": 19177.87,
+        "random_seller": 18005.8
+      },
+      "commit": "15e783208f30a7d48d85485d53a9375922f36710"
+    },
+    {
+      "timestamp": "2026-09-26T08:18:13Z",
+      "values": {
+        "random_buyer": 19271.94,
+        "random_trader": 19101.49,
+        "tester": 19075.55,
+        "random_seller": 18005.8
+      },
+      "commit": "989839d8edb1f8b04348c9310db02308a3ddc853"
+    },
+    {
+      "timestamp": "2026-09-26T13:33:31Z",
+      "values": {
+        "random_buyer": 18897.52,
+        "tester": 18804.23,
+        "random_trader": 18729.4,
+        "random_seller": 18005.8
+      },
+      "commit": "1e18cf749ab7f8b249e5e2582233fafd8d72a48a"
+    },
+    {
+      "timestamp": "2026-09-26T17:33:03Z",
+      "values": {
+        "random_buyer": 19220.24,
+        "tester": 19058.73,
+        "random_trader": 18954.22,
+        "random_seller": 18005.8
+      },
+      "commit": "791b3789585f6593eb2537aa3257fbc60f74e0b2"
+    },
+    {
+      "timestamp": "2026-09-26T20:29:40Z",
+      "values": {
+        "random_buyer": 18795.18,
+        "tester": 18726.06,
+        "random_trader": 18621.85,
+        "random_seller": 18005.8
+      },
+      "commit": "f5295456e3874e6ed57e6c63f37a9e605dfd5947"
+    },
+    {
+      "timestamp": "2026-09-26T23:18:37Z",
+      "values": {
+        "random_buyer": 18679.0,
+        "tester": 18614.6,
+        "random_trader": 18585.5,
+        "random_seller": 18005.8
+      },
+      "commit": "8a1cc49385791658ed8d0432668fc1e3ff143579"
+    },
+    {
+      "timestamp": "2026-09-27T02:59:45Z",
+      "values": {
+        "random_buyer": 18417.41,
+        "tester": 18408.76,
+        "random_trader": 18332.53,
+        "random_seller": 18005.8
+      },
+      "commit": "e150bd8034f225dddc9af011ac8b84737c430647"
+    },
+    {
+      "timestamp": "2026-09-27T09:06:26Z",
+      "values": {
+        "tester": 18029.78,
+        "random_trader": 18022.14,
+        "random_seller": 18005.8,
+        "random_buyer": 17967.51
+      },
+      "commit": "9b5cc67b1c14e0aebf26b74e395a8ad860a740fb"
+    },
+    {
+      "timestamp": "2026-09-27T14:55:34Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 18005.42,
+        "tester": 17913.34,
+        "random_buyer": 17857.79
+      },
+      "commit": "13b7c36d635577b48926dc6ba75de2b08678d723"
+    },
+    {
+      "timestamp": "2026-09-27T18:50:50Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17699.0,
+        "tester": 17577.67,
+        "random_buyer": 17456.42
+      },
+      "commit": "05057cfdc9fbc9f01d999ba21ce01d7d084e28fb"
+    },
+    {
+      "timestamp": "2026-09-27T21:47:17Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17584.65,
+        "tester": 17418.84,
+        "random_buyer": 17293.55
+      },
+      "commit": "00703dcc0d2b8833258d833404c920c73f787268"
+    },
+    {
+      "timestamp": "2026-09-28T00:12:47Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17413.27,
+        "tester": 17206.72,
+        "random_buyer": 17056.36
+      },
+      "commit": "3b7f33af7e4665759c723a5f38cf3c562b8cec68"
+    },
+    {
+      "timestamp": "2026-09-28T06:12:16Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17009.61,
+        "tester": 16839.41,
+        "random_buyer": 16632.45
+      },
+      "commit": "079961cc5778d879482f1932a2ac3bfa5ae53a9b"
+    },
+    {
+      "timestamp": "2026-09-28T14:49:38Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16864.66,
+        "tester": 16692.51,
+        "random_buyer": 16465.91
+      },
+      "commit": "bccc8598e06442415919233380c91f8af04fb919"
+    },
+    {
+      "timestamp": "2026-09-28T20:59:17Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16664.03,
+        "tester": 16524.54,
+        "random_buyer": 16270.09
+      },
+      "commit": "46629c67eab018f6354a913f035f1281271238dd"
+    },
+    {
+      "timestamp": "2026-09-29T00:52:56Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16442.33,
+        "tester": 16340.15,
+        "random_buyer": 16047.09
+      },
+      "commit": "68070710fbd8d21f1337453b0b3dd5b152aed957"
+    },
+    {
+      "timestamp": "2026-09-29T06:29:35Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16235.56,
+        "tester": 16192.93,
+        "random_buyer": 15870.97
+      },
+      "commit": "34e98806eacd146f9fd5040ea9f1a577232d8186"
+    },
+    {
+      "timestamp": "2026-09-29T13:38:38Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 16189.29,
+        "random_trader": 16187.01,
+        "random_buyer": 15845.9
+      },
+      "commit": "9778f46f0607e8a862fc0c9893eaac3078961091"
+    },
+    {
+      "timestamp": "2026-09-29T19:03:12Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 16111.37,
+        "random_trader": 16012.04,
+        "random_buyer": 15737.02
+      },
+      "commit": "dd817843868a4de6d1388fd945f293b73fba0f1c"
+    },
+    {
+      "timestamp": "2026-09-29T23:19:46Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 16302.67,
+        "random_trader": 16139.5,
+        "random_buyer": 15940.99
+      },
+      "commit": "0b683faba55c5c3d777e606267f5dce9ce032a38"
+    },
+    {
+      "timestamp": "2026-09-30T03:25:33Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 16468.68,
+        "random_trader": 16208.97,
+        "random_buyer": 16110.02
+      },
+      "commit": "08a50c2d3f740a96ba116312bb0c083029de8eca"
+    },
+    {
+      "timestamp": "2026-09-30T10:10:47Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 16589.3,
+        "random_trader": 16228.87,
+        "random_buyer": 16226.61
+      },
+      "commit": "07cdb9a4723c06e96b3f2d08cb195909acfdf2a9"
+    },
+    {
+      "timestamp": "2026-09-30T16:36:00Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 16687.84,
+        "random_buyer": 16325.83,
+        "random_trader": 16253.36
+      },
+      "commit": "c56b2416c8c541172dbc4a319ec9033da402c479"
+    },
+    {
+      "timestamp": "2026-09-30T21:08:40Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 16851.72,
+        "random_buyer": 16494.6,
+        "random_trader": 16351.59
+      },
+      "commit": "ea66f208de524e06f5ed8adc1db990ae609124b5"
+    },
+    {
+      "timestamp": "2026-10-01T00:58:58Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17062.96,
+        "random_buyer": 16722.4,
+        "random_trader": 16477.56
+      },
+      "commit": "00b6064aa866043e00a4040878073a9b2ba02e5c"
+    },
+    {
+      "timestamp": "2026-10-01T06:59:52Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17078.68,
+        "random_buyer": 16722.88,
+        "random_trader": 16403.34
+      },
+      "commit": "fb6df03134a4bdeb74ebeb575affb13753a220b1"
+    },
+    {
+      "timestamp": "2026-10-01T14:21:47Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17028.83,
+        "random_buyer": 16664.56,
+        "random_trader": 16365.41
+      },
+      "commit": "9183e411b7684cb4300b6c8c168c8dfd8ed2e097"
+    },
+    {
+      "timestamp": "2026-10-01T20:02:34Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17160.79,
+        "random_buyer": 16825.8,
+        "random_trader": 16597.21
+      },
+      "commit": "8ff3704393b40d4b00e3ee55e53c4b85cb81002e"
+    },
+    {
+      "timestamp": "2026-10-02T00:24:14Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17121.88,
+        "random_buyer": 16790.12,
+        "random_trader": 16629.15
+      },
+      "commit": "371091bff0d58b1a86a8dccecadde0c9e497c057"
+    },
+    {
+      "timestamp": "2026-10-02T06:32:02Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17200.32,
+        "random_buyer": 16885.85,
+        "random_trader": 16799.95
+      },
+      "commit": "7d547d9f3fd0ff5549f8599f3c3ed60590246931"
+    },
+    {
+      "timestamp": "2026-10-02T13:25:47Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17059.06,
+        "random_buyer": 16735.41,
+        "random_trader": 16710.1
+      },
+      "commit": "e6e66ffa3574d5a759f71aff7b989e2bafd0d4b7"
+    },
+    {
+      "timestamp": "2026-10-02T18:51:58Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17081.51,
+        "random_trader": 16924.36,
+        "random_buyer": 16779.97
+      },
+      "commit": "1394eb1a5f83314afabf9d3f5d8bf43d5fc8b8e5"
+    },
+    {
+      "timestamp": "2026-10-02T22:44:09Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 16996.55,
+        "random_trader": 16979.94,
+        "random_buyer": 16701.68
+      },
+      "commit": "b680aacaf551b1f3c87a0b0be32b60985bb85ede"
+    },
+    {
+      "timestamp": "2026-10-03T01:37:14Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17052.94,
+        "tester": 16956.73,
+        "random_buyer": 16670.08
+      },
+      "commit": "21529aff220b0232c7d5b52220e1424e49603c74"
+    },
+    {
+      "timestamp": "2026-10-03T07:24:43Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17184.24,
+        "tester": 16919.8,
+        "random_buyer": 16652.82
+      },
+      "commit": "3814049eba619885064a2021b664cb4825da06ad"
+    },
+    {
+      "timestamp": "2026-10-03T12:55:21Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17317.88,
+        "tester": 16931.16,
+        "random_buyer": 16684.72
+      },
+      "commit": "17b2cc950fe3a3bf16212aaf081351750f6e91e3"
+    },
+    {
+      "timestamp": "2026-10-03T16:55:36Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17321.29,
+        "tester": 16804.41,
+        "random_buyer": 16570.82
+      },
+      "commit": "4d1f19665d1668d81df69dc9d965d524b907c9d0"
+    },
+    {
+      "timestamp": "2026-10-03T19:39:03Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17404.26,
+        "tester": 16792.55,
+        "random_buyer": 16569.07
+      },
+      "commit": "48e578ffebbb81b1c9a520886f4459f684edd3e5"
+    },
+    {
+      "timestamp": "2026-10-03T22:35:18Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17264.92,
+        "tester": 16641.91,
+        "random_buyer": 16404.23
+      },
+      "commit": "c5b14223521bd3cf83b4525877fe797bc3eb16f0"
+    },
+    {
+      "timestamp": "2026-10-04T02:18:28Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17703.08,
+        "tester": 17026.99,
+        "random_buyer": 16874.65
+      },
+      "commit": "666ef0fd33ef01b14f7be2f5d3c6e00e5d480dab"
+    },
+    {
+      "timestamp": "2026-10-04T09:12:33Z",
+      "values": {
+        "random_trader": 18138.9,
+        "random_seller": 18005.8,
+        "tester": 17352.33,
+        "random_buyer": 17282.91
+      },
+      "commit": "08a6557b16fc9dc45dd0cc144c1c88710b476bdc"
+    },
+    {
+      "timestamp": "2026-10-04T15:04:12Z",
+      "values": {
+        "random_trader": 18107.15,
+        "random_seller": 18005.8,
+        "tester": 17347.16,
+        "random_buyer": 17264.5
+      },
+      "commit": "27e4129fd8edc24cbd112c7638811f46eb81bd7a"
+    },
+    {
+      "timestamp": "2026-10-04T18:55:27Z",
+      "values": {
+        "random_trader": 18097.71,
+        "random_seller": 18005.8,
+        "tester": 17403.56,
+        "random_buyer": 17314.84
+      },
+      "commit": "0a83544e5dc74893bbad43efafcd9c91f47e2868"
+    },
+    {
+      "timestamp": "2026-10-04T22:09:15Z",
+      "values": {
+        "random_trader": 18213.29,
+        "random_seller": 18005.8,
+        "tester": 17606.57,
+        "random_buyer": 17509.68
+      },
+      "commit": "20d0a84c16dc902d77654f384a7368e1236be559"
+    },
+    {
+      "timestamp": "2026-10-05T01:28:05Z",
+      "values": {
+        "random_trader": 18466.36,
+        "random_seller": 18005.8,
+        "tester": 17881.43,
+        "random_buyer": 17814.35
+      },
+      "commit": "68f7710cdc93724e7dfc5c52422cc7287308c939"
+    },
+    {
+      "timestamp": "2026-10-05T08:03:51Z",
+      "values": {
+        "random_trader": 18382.51,
+        "random_seller": 18005.8,
+        "tester": 17956.97,
+        "random_buyer": 17858.18
+      },
+      "commit": "c80d0ca45a662d4ee8ca4ae1c4bde752cb22bc3a"
+    },
+    {
+      "timestamp": "2026-10-05T17:40:49Z",
+      "values": {
+        "random_trader": 18586.03,
+        "tester": 18206.5,
+        "random_buyer": 18141.04,
+        "random_seller": 18005.8
+      },
+      "commit": "ac38b076db23d9c6312c680abea49339ab068ce1"
+    },
+    {
+      "timestamp": "2026-10-05T23:33:40Z",
+      "values": {
+        "random_trader": 18569.31,
+        "tester": 18345.68,
+        "random_buyer": 18257.76,
+        "random_seller": 18005.8
+      },
+      "commit": "e9fcc3f87510868a2e8b7aabfeca0961fd0c56a6"
+    },
+    {
+      "timestamp": "2026-10-06T04:14:48Z",
+      "values": {
+        "random_trader": 18433.99,
+        "tester": 18369.59,
+        "random_buyer": 18231.0,
+        "random_seller": 18005.8
+      },
+      "commit": "abcbb211154d8dd2bd54013cb2431907f68ed905"
+    },
+    {
+      "timestamp": "2026-10-06T11:39:18Z",
+      "values": {
+        "random_trader": 18461.0,
+        "tester": 18411.87,
+        "random_buyer": 18278.7,
+        "random_seller": 18005.8
+      },
+      "commit": "f2cc5b305bf85259c2ff1be5dc3fb45cef1bdb9a"
+    },
+    {
+      "timestamp": "2026-10-06T17:43:08Z",
+      "values": {
+        "random_trader": 18596.83,
+        "tester": 18525.75,
+        "random_buyer": 18422.21,
+        "random_seller": 18005.8
+      },
+      "commit": "948340f906d939ce74bb625aecc3d656c3c3931b"
+    },
+    {
+      "timestamp": "2026-10-06T22:07:01Z",
+      "values": {
+        "random_trader": 18581.92,
+        "tester": 18515.68,
+        "random_buyer": 18401.33,
+        "random_seller": 18005.8
+      },
+      "commit": "b3712a4102617fad00a94637e68c63dac0ad010f"
+    },
+    {
+      "timestamp": "2026-10-07T01:56:55Z",
+      "values": {
+        "random_trader": 18485.34,
+        "tester": 18395.4,
+        "random_buyer": 18257.28,
+        "random_seller": 18005.8
+      },
+      "commit": "bb41ab1311e56562524a34e12fdf27a6c9e48dc2"
+    },
+    {
+      "timestamp": "2026-10-07T08:09:03Z",
+      "values": {
+        "random_trader": 18419.54,
+        "tester": 18317.14,
+        "random_buyer": 18164.35,
+        "random_seller": 18005.8
+      },
+      "commit": "b6cbebf04986c2d417d886a6d21f2acd58656926"
+    },
+    {
+      "timestamp": "2026-10-07T15:58:09Z",
+      "values": {
+        "random_trader": 18586.25,
+        "tester": 18315.82,
+        "random_buyer": 18229.4,
+        "random_seller": 18005.8
+      },
+      "commit": "bad13f391a03d4c998e3a32b661972ac9664875e"
+    },
+    {
+      "timestamp": "2026-10-07T21:03:23Z",
+      "values": {
+        "random_trader": 18424.65,
+        "tester": 18142.88,
+        "random_buyer": 18026.96,
+        "random_seller": 18005.8
+      },
+      "commit": "60d716f30c62252cc9a898525704ca63df7b1329"
+    },
+    {
+      "timestamp": "2026-10-08T01:28:23Z",
+      "values": {
+        "random_trader": 18269.41,
+        "random_seller": 18005.8,
+        "tester": 17911.12,
+        "random_buyer": 17769.23
+      },
+      "commit": "39782afb3a14ace26ff573c26e0ad61109a295be"
+    },
+    {
+      "timestamp": "2026-10-08T08:15:07Z",
+      "values": {
+        "random_trader": 18061.01,
+        "random_seller": 18005.8,
+        "tester": 17677.34,
+        "random_buyer": 17477.78
+      },
+      "commit": "92fd5eafda029a031d8772628b9cefd874d1fcb5"
+    },
+    {
+      "timestamp": "2026-10-08T16:00:36Z",
+      "values": {
+        "random_trader": 18090.09,
+        "random_seller": 18005.8,
+        "tester": 17593.28,
+        "random_buyer": 17436.0
+      },
+      "commit": "d667eb423e6f5125939437d271be3fc95f7f6b29"
+    },
+    {
+      "timestamp": "2026-10-08T21:41:49Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17843.46,
+        "tester": 17319.71,
+        "random_buyer": 17123.45
+      },
+      "commit": "2f2ea29ff5ddb72e4d31f6e0ef02cda3f9227c53"
+    },
+    {
+      "timestamp": "2026-10-09T01:37:02Z",
+      "values": {
+        "random_trader": 18104.81,
+        "random_seller": 18005.8,
+        "tester": 17400.82,
+        "random_buyer": 17326.55
+      },
+      "commit": "552282bdaca4e74558ea1dc6a9f7821da34878eb"
+    },
+    {
+      "timestamp": "2026-10-09T08:16:47Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17955.68,
+        "tester": 17263.36,
+        "random_buyer": 17158.36
+      },
+      "commit": "acbe435e5541d17490039e49534c8aa147f7d27b"
+    },
+    {
+      "timestamp": "2026-10-09T15:42:28Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17688.69,
+        "tester": 17075.22,
+        "random_buyer": 16900.4
+      },
+      "commit": "2c0e489a5e4fbec85a17112abdb200c52387794d"
+    },
+    {
+      "timestamp": "2026-10-09T20:26:08Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17779.65,
+        "tester": 17132.6,
+        "random_buyer": 17014.92
+      },
+      "commit": "2303259df4d6f8dcbd37fcb466aafbe5dbad094c"
+    },
+    {
+      "timestamp": "2026-10-10T00:24:47Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17767.82,
+        "tester": 17139.92,
+        "random_buyer": 17033.23
+      },
+      "commit": "880f4baa4ef640248e98b4a94bddba2dbee4c602"
+    },
+    {
+      "timestamp": "2026-10-10T06:34:57Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17973.1,
+        "tester": 17299.59,
+        "random_buyer": 17264.27
+      },
+      "commit": "40d9625feb3eb2a4c203e26fbe15ca94bc6e79b2"
+    },
+    {
+      "timestamp": "2026-10-10T13:11:42Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17774.42,
+        "tester": 17218.53,
+        "random_buyer": 17124.23
+      },
+      "commit": "f0a076fc7960d986389f76852be01c9e0eaf2492"
+    },
+    {
+      "timestamp": "2026-10-10T18:08:59Z",
+      "values": {
+        "random_trader": 18047.82,
+        "random_seller": 18005.8,
+        "tester": 17479.99,
+        "random_buyer": 17476.37
+      },
+      "commit": "929129358f8ca10500d98994ba3c3d91b1904d00"
+    },
+    {
+      "timestamp": "2026-10-10T22:08:09Z",
+      "values": {
+        "random_trader": 18088.82,
+        "random_seller": 18005.8,
+        "random_buyer": 17599.25,
+        "tester": 17584.0
+      },
+      "commit": "bb09bb1d6e3980f9c860c357d2d386f3ebaa297a"
+    },
+    {
+      "timestamp": "2026-10-11T01:27:04Z",
+      "values": {
+        "random_trader": 18330.86,
+        "random_seller": 18005.8,
+        "random_buyer": 17880.67,
+        "tester": 17852.39
+      },
+      "commit": "fca572c9410cca0a4659c93786494039d2b164d2"
+    },
+    {
+      "timestamp": "2026-10-11T08:06:46Z",
+      "values": {
+        "random_trader": 18394.94,
+        "random_seller": 18005.8,
+        "random_buyer": 17986.92,
+        "tester": 17970.86
+      },
+      "commit": "ccf362615d530335a1e3eaa900efcb2f30098e6d"
+    },
+    {
+      "timestamp": "2026-10-11T15:14:19Z",
+      "values": {
+        "random_trader": 18436.74,
+        "random_buyer": 18095.96,
+        "tester": 18042.85,
+        "random_seller": 18005.8
+      },
+      "commit": "fef7b672e10651395593886152b8c2511182a198"
+    },
+    {
+      "timestamp": "2026-10-11T19:49:57Z",
+      "values": {
+        "random_trader": 18497.98,
+        "random_buyer": 18172.99,
+        "tester": 18150.56,
+        "random_seller": 18005.8
+      },
+      "commit": "93bbf3b97cf9f977cc3f82af9948577e5ea8da99"
+    },
+    {
+      "timestamp": "2026-10-11T23:21:00Z",
+      "values": {
+        "random_trader": 18635.14,
+        "random_buyer": 18363.66,
+        "tester": 18295.44,
+        "random_seller": 18005.8
+      },
+      "commit": "5e360da248809ce5853be0151730ba370a68fd37"
+    },
+    {
+      "timestamp": "2026-10-12T03:42:12Z",
+      "values": {
+        "random_trader": 19140.35,
+        "random_buyer": 18825.7,
+        "tester": 18622.76,
+        "random_seller": 18005.8
+      },
+      "commit": "875f7891be70ad131630ee20d10fda3a66b67a58"
+    },
+    {
+      "timestamp": "2026-10-12T11:32:04Z",
+      "values": {
+        "random_trader": 19201.24,
+        "random_buyer": 18900.51,
+        "tester": 18658.55,
+        "random_seller": 18005.8
+      },
+      "commit": "d422118b986728ea28dc74968792ed945944cc36"
+    },
+    {
+      "timestamp": "2026-10-12T20:42:11Z",
+      "values": {
+        "random_trader": 19373.53,
+        "random_buyer": 19043.03,
+        "tester": 18734.85,
+        "random_seller": 18005.8
+      },
+      "commit": "a0f25a55ab41ef8792f4a9d3c69711f2d192e042"
+    },
+    {
+      "timestamp": "2026-10-13T02:20:23Z",
+      "values": {
+        "random_trader": 19365.56,
+        "random_buyer": 18982.88,
+        "tester": 18709.38,
+        "random_seller": 18005.8
+      },
+      "commit": "905a2283075fd2f739df34d91b2a86292f89a551"
+    },
+    {
+      "timestamp": "2026-10-13T09:56:51Z",
+      "values": {
+        "random_trader": 19452.01,
+        "random_buyer": 18958.23,
+        "tester": 18698.51,
+        "random_seller": 18005.8
+      },
+      "commit": "c2d4094022043fa847b66c9135747ffcc8b1735a"
+    },
+    {
+      "timestamp": "2026-10-13T17:21:08Z",
+      "values": {
+        "random_trader": 19479.32,
+        "random_buyer": 18930.39,
+        "tester": 18623.66,
+        "random_seller": 18005.8
+      },
+      "commit": "5199b9d8ea6ae4a3f90063bdc1a73c2b2142ab2d"
+    },
+    {
+      "timestamp": "2026-10-13T22:09:18Z",
+      "values": {
+        "random_trader": 19699.74,
+        "random_buyer": 19107.32,
+        "tester": 18704.66,
+        "random_seller": 18005.8
+      },
+      "commit": "466d1a1c381c992c2ffbca967951662f759dfdd2"
+    },
+    {
+      "timestamp": "2026-10-14T01:30:44Z",
+      "values": {
+        "random_trader": 19780.41,
+        "random_buyer": 19100.58,
+        "tester": 18648.12,
+        "random_seller": 18005.8
+      },
+      "commit": "350d762a513a388ae8b3e21da7462f289f3b21f1"
+    },
+    {
+      "timestamp": "2026-10-14T06:57:53Z",
+      "values": {
+        "random_trader": 19684.95,
+        "random_buyer": 18948.79,
+        "tester": 18513.65,
+        "random_seller": 18005.8
+      },
+      "commit": "6c63e741ae7c95b5f60b5d2ac6a5fcfa8c267387"
+    },
+    {
+      "timestamp": "2026-10-14T12:40:59Z",
+      "values": {
+        "random_trader": 19955.94,
+        "random_buyer": 19143.16,
+        "tester": 18604.63,
+        "random_seller": 18005.8
+      },
+      "commit": "8802320ffc1e2367f9edf3aaf970b5b9cef27e1c"
+    },
+    {
+      "timestamp": "2026-10-14T17:42:54Z",
+      "values": {
+        "random_trader": 19977.45,
+        "random_buyer": 19145.26,
+        "tester": 18548.28,
+        "random_seller": 18005.8
+      },
+      "commit": "a2b39572c5c2794f205540c69e6b39df44651631"
+    },
+    {
+      "timestamp": "2026-10-14T21:10:23Z",
+      "values": {
+        "random_trader": 19756.03,
+        "random_buyer": 18838.45,
+        "tester": 18368.99,
+        "random_seller": 18005.8
+      },
+      "commit": "222e56db6191bd441272400af8f6d536c9b717dc"
+    },
+    {
+      "timestamp": "2026-10-15T00:13:28Z",
+      "values": {
+        "random_trader": 20040.84,
+        "random_buyer": 19083.15,
+        "tester": 18505.9,
+        "random_seller": 18005.8
+      },
+      "commit": "68210cc068907d26103a8659e2de5b77e35b0f3f"
+    },
+    {
+      "timestamp": "2026-10-15T05:26:53Z",
+      "values": {
+        "random_trader": 20012.11,
+        "random_buyer": 18987.76,
+        "tester": 18463.56,
+        "random_seller": 18005.8
+      },
+      "commit": "b65753de0f81c8ee6e7becc92bd245a01c5dc1f0"
+    },
+    {
+      "timestamp": "2026-10-15T10:40:14Z",
+      "values": {
+        "random_trader": 20087.11,
+        "random_buyer": 18973.24,
+        "tester": 18482.57,
+        "random_seller": 18005.8
+      },
+      "commit": "bc2ea47bf4de47b70a6e9102e12114b153609fbc"
+    },
+    {
+      "timestamp": "2026-10-15T15:26:02Z",
+      "values": {
+        "random_trader": 19959.21,
+        "random_buyer": 18954.2,
+        "tester": 18486.46,
+        "random_seller": 18005.8
+      },
+      "commit": "3ff03bd28f9a9514b48debd92186f1b305c190b5"
+    },
+    {
+      "timestamp": "2026-10-15T19:36:35Z",
+      "values": {
+        "random_trader": 20138.85,
+        "random_buyer": 19275.77,
+        "tester": 18694.69,
+        "random_seller": 18005.8
+      },
+      "commit": "be196722f29e3cb88516a6564c6dc0c79e8bf52c"
+    },
+    {
+      "timestamp": "2026-10-15T22:49:17Z",
+      "values": {
+        "random_trader": 20092.44,
+        "random_buyer": 19181.14,
+        "tester": 18699.2,
+        "random_seller": 18005.8
+      },
+      "commit": "b84a4faa8e30aaecac6b11e9be97f8a1c4218d46"
+    },
+    {
+      "timestamp": "2026-10-16T00:55:58Z",
+      "values": {
+        "random_trader": 20453.61,
+        "random_buyer": 19577.44,
+        "tester": 18973.97,
+        "random_seller": 18005.8
+      },
+      "commit": "6f7335b637c4e953eec336ccf46a9a740e8fbba8"
+    },
+    {
+      "timestamp": "2026-10-16T05:22:03Z",
+      "values": {
+        "random_trader": 20420.21,
+        "random_buyer": 19574.83,
+        "tester": 19053.77,
+        "random_seller": 18005.8
+      },
+      "commit": "e8b0a8ab5d97be929d3acb941228d74a0d4f040e"
+    },
+    {
+      "timestamp": "2026-10-16T10:27:20Z",
+      "values": {
+        "random_trader": 20455.65,
+        "random_buyer": 19607.49,
+        "tester": 19132.86,
+        "random_seller": 18005.8
+      },
+      "commit": "0be787981a17b126d004c6bbca0dd7bd6dfa5908"
+    },
+    {
+      "timestamp": "2026-10-16T15:05:57Z",
+      "values": {
+        "random_trader": 20062.78,
+        "random_buyer": 19184.74,
+        "tester": 18947.87,
+        "random_seller": 18005.8
+      },
+      "commit": "8d39fdc2f133f20d95734aacd4c594206a103a33"
+    },
+    {
+      "timestamp": "2026-10-16T19:10:32Z",
+      "values": {
+        "random_trader": 20492.15,
+        "random_buyer": 19640.48,
+        "tester": 19218.8,
+        "random_seller": 18005.8
+      },
+      "commit": "493cc7a9439f616171547230f342624152beb1ec"
+    },
+    {
+      "timestamp": "2026-10-16T22:22:58Z",
+      "values": {
+        "random_trader": 20474.3,
+        "random_buyer": 19632.87,
+        "tester": 19252.75,
+        "random_seller": 18005.8
+      },
+      "commit": "b4d2a81e9da6290a3480113588810078d51bc793"
+    },
+    {
+      "timestamp": "2026-10-17T00:56:41Z",
+      "values": {
+        "random_trader": 20348.25,
+        "random_buyer": 19529.6,
+        "tester": 19180.89,
+        "random_seller": 18005.8
+      },
+      "commit": "6348172d601b0f619aeeaab30958692bc39da14d"
+    },
+    {
+      "timestamp": "2026-10-17T05:18:39Z",
+      "values": {
+        "random_trader": 20023.18,
+        "random_buyer": 19190.67,
+        "tester": 18966.43,
+        "random_seller": 18005.8
+      },
+      "commit": "2f4f3b567bde39bcd6f583ec203d8755b27d37fa"
+    },
+    {
+      "timestamp": "2026-10-17T09:58:16Z",
+      "values": {
+        "random_trader": 20063.4,
+        "random_buyer": 19241.04,
+        "tester": 19010.44,
+        "random_seller": 18005.8
+      },
+      "commit": "7608eea97d83fbe2215d6829c5b2f56d4da683e1"
+    },
+    {
+      "timestamp": "2026-10-17T13:30:02Z",
+      "values": {
+        "random_trader": 19663.18,
+        "random_buyer": 18843.24,
+        "tester": 18748.71,
+        "random_seller": 18005.8
+      },
+      "commit": "46cf7217716a344621fc00297b4b91c913f12f53"
+    },
+    {
+      "timestamp": "2026-10-17T16:46:30Z",
+      "values": {
+        "random_trader": 19280.23,
+        "tester": 18430.6,
+        "random_buyer": 18384.42,
+        "random_seller": 18005.8
+      },
+      "commit": "cc1783047df80d0d111bc1fdc995f1a496f45a2c"
+    },
+    {
+      "timestamp": "2026-10-17T18:58:36Z",
+      "values": {
+        "random_trader": 19424.04,
+        "random_buyer": 18609.55,
+        "tester": 18520.68,
+        "random_seller": 18005.8
+      },
+      "commit": "97f8644d3077c9f78e8352bc64fcd6275e3bb508"
+    },
+    {
+      "timestamp": "2026-10-17T21:19:25Z",
+      "values": {
+        "random_trader": 19094.41,
+        "random_buyer": 18283.25,
+        "tester": 18256.12,
+        "random_seller": 18005.8
+      },
+      "commit": "419876e35842e879e646aabdcbf5b441744492a0"
+    },
+    {
+      "timestamp": "2026-10-17T23:41:08Z",
+      "values": {
+        "random_trader": 18699.59,
+        "random_seller": 18005.8,
+        "tester": 17998.03,
+        "random_buyer": 17944.39
+      },
+      "commit": "fff05dff112f4cbe877d9bdf568919592d60793d"
+    },
+    {
+      "timestamp": "2026-10-18T02:30:25Z",
+      "values": {
+        "random_trader": 18474.73,
+        "random_seller": 18005.8,
+        "tester": 17803.45,
+        "random_buyer": 17747.99
+      },
+      "commit": "45fedfaa97a0fee44fea108686d0ca112cb267a6"
+    },
+    {
+      "timestamp": "2026-10-18T07:39:00Z",
+      "values": {
+        "random_trader": 18225.15,
+        "random_seller": 18005.8,
+        "tester": 17593.93,
+        "random_buyer": 17477.13
+      },
+      "commit": "320842c5221acf85a0a23dd59710a6238dc2195f"
+    },
+    {
+      "timestamp": "2026-10-18T12:21:51Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17968.22,
+        "tester": 17397.77,
+        "random_buyer": 17246.68
+      },
+      "commit": "c1932562cf0d6d4f5f335bd500c88c78adcac845"
+    },
+    {
+      "timestamp": "2026-10-18T16:17:48Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17920.66,
+        "tester": 17366.0,
+        "random_buyer": 17229.52
+      },
+      "commit": "97a0bf599a31fc83913bec75fc8db99502108b68"
+    },
+    {
+      "timestamp": "2026-10-18T19:09:43Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17295.91,
+        "tester": 16919.05,
+        "random_buyer": 16620.14
+      },
+      "commit": "9272841157de718ac3e41e768f0899f3f871676b"
+    },
+    {
+      "timestamp": "2026-10-18T22:08:41Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16982.16,
+        "tester": 16681.45,
+        "random_buyer": 16302.18
+      },
+      "commit": "a2ae8ec2022a1cd75f9d7d6d58b9875ea69b126f"
+    },
+    {
+      "timestamp": "2026-10-19T00:40:40Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16728.23,
+        "tester": 16494.5,
+        "random_buyer": 16030.02
+      },
+      "commit": "bc6a5c7741a359afbb62e6c6f12c324f089b4fb6"
+    },
+    {
+      "timestamp": "2026-10-19T05:34:03Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 16999.23,
+        "tester": 16727.11,
+        "random_buyer": 16327.99
+      },
+      "commit": "4314663e74336fb7fdfab09674350ce9c6cd347f"
+    },
+    {
+      "timestamp": "2026-10-19T11:46:46Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17175.27,
+        "tester": 16908.15,
+        "random_buyer": 16537.57
+      },
+      "commit": "05001c9a0aae4bb7275b228b9d13189114bf121c"
+    },
+    {
+      "timestamp": "2026-10-19T18:07:01Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17037.72,
+        "tester": 16822.14,
+        "random_buyer": 16387.2
+      },
+      "commit": "836afec13222340050716e4a72ddf3ac01b0eef5"
+    },
+    {
+      "timestamp": "2026-10-19T22:44:01Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17076.49,
+        "tester": 16868.88,
+        "random_buyer": 16415.57
+      },
+      "commit": "69ae4f944317c80761bfc078af234f14f4c01c5e"
+    },
+    {
+      "timestamp": "2026-10-20T01:25:48Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17109.9,
+        "tester": 16845.29,
+        "random_buyer": 16321.2
+      },
+      "commit": "15a08b601f7a13f0c830aa579f15c2a14c552eb3"
+    },
+    {
+      "timestamp": "2026-10-20T06:58:22Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17348.8,
+        "tester": 17046.7,
+        "random_buyer": 16533.53
+      },
+      "commit": "70a7097c7271fc1e6bcbec27e80b3cde99ae10d8"
+    },
+    {
+      "timestamp": "2026-10-20T12:35:09Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17332.54,
+        "tester": 16989.36,
+        "random_buyer": 16409.22
+      },
+      "commit": "6840f746a9964e5167ffd28d9aea631d422785cc"
+    },
+    {
+      "timestamp": "2026-10-20T17:42:01Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17684.02,
+        "tester": 17365.74,
+        "random_buyer": 16877.97
+      },
+      "commit": "cccf615f5e768163d8cb774cee0dcd88eafc59bd"
+    },
+    {
+      "timestamp": "2026-10-20T21:06:22Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17804.69,
+        "tester": 17450.25,
+        "random_buyer": 16953.58
+      },
+      "commit": "604cbe8ad67837961424c9d1776f8989a2b0528e"
+    },
+    {
+      "timestamp": "2026-10-21T00:17:57Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17978.74,
+        "tester": 17636.57,
+        "random_buyer": 17180.92
+      },
+      "commit": "a87456dbb4ec7150f7c54bf70eedbc5635f927e6"
+    },
+    {
+      "timestamp": "2026-10-21T05:37:31Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17962.12,
+        "tester": 17602.01,
+        "random_buyer": 17138.28
+      },
+      "commit": "ccbe37ea9429b7ca2ac8c030b131cbfaeff13578"
+    },
+    {
+      "timestamp": "2026-10-21T10:58:00Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17927.73,
+        "tester": 17596.77,
+        "random_buyer": 17160.67
+      },
+      "commit": "4e1aaa607239e377ff728cff039e2b15a8e11b6a"
+    },
+    {
+      "timestamp": "2026-10-21T15:51:09Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17847.38,
+        "tester": 17473.43,
+        "random_buyer": 16992.99
+      },
+      "commit": "19d896daa84677393a483db21ed7e5ef4c3dd5ba"
+    },
+    {
+      "timestamp": "2026-10-21T19:51:17Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17915.0,
+        "tester": 17511.67,
+        "random_buyer": 17048.92
+      },
+      "commit": "b9f420f6c15624a36154efbf8e9cdbdecbc5f8e8"
+    },
+    {
+      "timestamp": "2026-10-21T22:57:19Z",
+      "values": {
+        "random_trader": 18038.44,
+        "random_seller": 18005.8,
+        "tester": 17722.46,
+        "random_buyer": 17364.34
+      },
+      "commit": "3c86d11d8534d20822ddf50a4855b8ae4b80bf8b"
+    },
+    {
+      "timestamp": "2026-10-22T01:14:33Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17740.72,
+        "tester": 17408.52,
+        "random_buyer": 16987.27
+      },
+      "commit": "a6113c785a81e42a2a66cc1c87d9e4b0d716cf1e"
+    },
+    {
+      "timestamp": "2026-10-22T06:56:21Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17660.38,
+        "tester": 17299.07,
+        "random_buyer": 16858.33
+      },
+      "commit": "949b05da66b82af4dd1c69fcaa6371f052b1ca14"
+    },
+    {
+      "timestamp": "2026-10-22T12:45:06Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17676.95,
+        "tester": 17355.16,
+        "random_buyer": 16976.45
+      },
+      "commit": "913160a1ed72626fe2a88442d01b5ed01e2f899e"
+    },
+    {
+      "timestamp": "2026-10-22T17:48:05Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17670.1,
+        "tester": 17407.64,
+        "random_buyer": 17092.64
+      },
+      "commit": "81a6fa58f883b429f77accb8aba0d271d3ad436a"
+    },
+    {
+      "timestamp": "2026-10-22T21:04:12Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17661.64,
+        "tester": 17403.08,
+        "random_buyer": 17120.61
+      },
+      "commit": "011616eea62a7b27130044d47ecaa3f1e5b026e7"
+    },
+    {
+      "timestamp": "2026-10-23T00:19:26Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17572.0,
+        "tester": 17306.78,
+        "random_buyer": 17021.02
+      },
+      "commit": "6160a720f420ff75a2d9944e9b28e070ed4b7ceb"
+    },
+    {
+      "timestamp": "2026-10-23T05:38:21Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17738.57,
+        "tester": 17453.72,
+        "random_buyer": 17228.76
+      },
+      "commit": "2ffe51c547d216309cf99af842f1b649cc281e5a"
+    },
+    {
+      "timestamp": "2026-10-23T10:50:00Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17736.04,
+        "tester": 17418.5,
+        "random_buyer": 17183.8
+      },
+      "commit": "d314b7f385d73a02c072e8abdf00a50944125301"
+    },
+    {
+      "timestamp": "2026-10-23T15:34:54Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17779.56,
+        "tester": 17448.8,
+        "random_buyer": 17219.24
+      },
+      "commit": "fa8193259a6610f176687cb7d142db4d956f6dce"
+    },
+    {
+      "timestamp": "2026-10-23T19:41:56Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17838.63,
+        "tester": 17542.92,
+        "random_buyer": 17306.22
+      },
+      "commit": "a92f0d686472a0decd24a62205111d04f471dd7d"
+    },
+    {
+      "timestamp": "2026-10-23T22:48:43Z",
+      "values": {
+        "random_trader": 18239.96,
+        "random_seller": 18005.8,
+        "tester": 17950.86,
+        "random_buyer": 17814.52
+      },
+      "commit": "6d3b76d592c28b55df4bc0daf0140c06f3d11af6"
+    },
+    {
+      "timestamp": "2026-10-24T01:17:57Z",
+      "values": {
+        "random_trader": 18243.82,
+        "random_seller": 18005.8,
+        "tester": 17997.6,
+        "random_buyer": 17835.61
+      },
+      "commit": "f9628b07f0c084f587beda46ee3c2e880ad29556"
+    },
+    {
+      "timestamp": "2026-10-24T06:45:04Z",
+      "values": {
+        "random_trader": 18393.43,
+        "tester": 18074.04,
+        "random_seller": 18005.8,
+        "random_buyer": 17912.14
+      },
+      "commit": "ec1a3ab6fc83c23ae2134ea61cf96496111cd293"
+    },
+    {
+      "timestamp": "2026-10-24T11:46:25Z",
+      "values": {
+        "random_trader": 18729.9,
+        "tester": 18519.6,
+        "random_buyer": 18460.6,
+        "random_seller": 18005.8
+      },
+      "commit": "55b8089945736607ee3bd0322fe9f01a324428d3"
+    },
+    {
+      "timestamp": "2026-10-24T15:11:33Z",
+      "values": {
+        "random_trader": 18845.85,
+        "tester": 18655.32,
+        "random_buyer": 18601.18,
+        "random_seller": 18005.8
+      },
+      "commit": "3b53e7af80ed2f5aa296b168581c86e2b71379d9"
+    },
+    {
+      "timestamp": "2026-10-24T18:30:18Z",
+      "values": {
+        "random_trader": 19006.91,
+        "tester": 18786.87,
+        "random_buyer": 18755.24,
+        "random_seller": 18005.8
+      },
+      "commit": "811f3856a96152878607c4e511012f93af320f9c"
+    },
+    {
+      "timestamp": "2026-10-24T21:21:43Z",
+      "values": {
+        "random_trader": 18996.38,
+        "tester": 18780.24,
+        "random_buyer": 18690.73,
+        "random_seller": 18005.8
+      },
+      "commit": "dcf8e225ca84542b26ebe08fe509739b74c1c94f"
+    },
+    {
+      "timestamp": "2026-10-24T23:54:32Z",
+      "values": {
+        "random_trader": 18898.72,
+        "tester": 18704.0,
+        "random_buyer": 18569.38,
+        "random_seller": 18005.8
+      },
+      "commit": "263b5609906e5f019276fd77531d6d8338c27e1c"
+    },
+    {
+      "timestamp": "2026-10-25T02:40:34Z",
+      "values": {
+        "random_trader": 18973.08,
+        "tester": 18797.13,
+        "random_buyer": 18694.39,
+        "random_seller": 18005.8
+      },
+      "commit": "775d614386801a3f354a9a1a3431afad51158f6e"
+    },
+    {
+      "timestamp": "2026-10-25T07:59:36Z",
+      "values": {
+        "random_trader": 18882.1,
+        "tester": 18714.92,
+        "random_buyer": 18579.33,
+        "random_seller": 18005.8
+      },
+      "commit": "4df0cf5060b738ffff9f8d1a53e4632aa6ce8527"
+    },
+    {
+      "timestamp": "2026-10-25T13:05:26Z",
+      "values": {
+        "random_trader": 18855.99,
+        "tester": 18715.72,
+        "random_buyer": 18650.55,
+        "random_seller": 18005.8
+      },
+      "commit": "0be25dc7e493d0da35b7c436eef3a48c1c2f7b9e"
+    },
+    {
+      "timestamp": "2026-10-25T17:20:34Z",
+      "values": {
+        "random_trader": 18702.48,
+        "tester": 18589.09,
+        "random_buyer": 18491.59,
+        "random_seller": 18005.8
+      },
+      "commit": "4e77de31fda14211c11eeac9dbba55e63acc708c"
+    },
+    {
+      "timestamp": "2026-10-25T20:14:45Z",
+      "values": {
+        "random_trader": 18458.36,
+        "tester": 18373.83,
+        "random_buyer": 18228.97,
+        "random_seller": 18005.8
+      },
+      "commit": "97e45193dce0e2eed30d124d6d1d942e8991518d"
+    },
+    {
+      "timestamp": "2026-10-25T22:58:06Z",
+      "values": {
+        "random_trader": 18345.24,
+        "tester": 18268.84,
+        "random_buyer": 18145.53,
+        "random_seller": 18005.8
+      },
+      "commit": "1e9b100cbfd7d6436c12267dc180a7ec2790cb96"
+    },
+    {
+      "timestamp": "2026-10-26T01:01:05Z",
+      "values": {
+        "random_trader": 18119.87,
+        "tester": 18068.73,
+        "random_seller": 18005.8,
+        "random_buyer": 17939.84
+      },
+      "commit": "4c6cf31f067c7c5f23ad164aae2ea16381ad6d5c"
+    },
+    {
+      "timestamp": "2026-10-26T07:17:20Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17885.62,
+        "random_trader": 17854.76,
+        "random_buyer": 17754.24
+      },
+      "commit": "5455deacd89d1c7406d4a512ea6fc0960f021dcf"
+    },
+    {
+      "timestamp": "2026-10-26T14:44:17Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17920.59,
+        "random_buyer": 17895.83,
+        "random_trader": 17821.2
+      },
+      "commit": "1003d0cf6678427450418992a7ac3624852df064"
+    },
+    {
+      "timestamp": "2026-10-26T20:14:47Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17745.55,
+        "random_trader": 17674.81,
+        "random_buyer": 17660.35
+      },
+      "commit": "1d09bb90a6dcbfce16111910edbcf5012c8d6319"
+    },
+    {
+      "timestamp": "2026-10-27T00:09:16Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17724.35,
+        "random_buyer": 17690.9,
+        "random_trader": 17650.45
+      },
+      "commit": "a2258d4cdd0643b1d1020c307b4eb42ad77664bc"
+    },
+    {
+      "timestamp": "2026-10-27T05:50:50Z",
+      "values": {
+        "random_seller": 18005.8,
+        "tester": 17512.13,
+        "random_trader": 17452.42,
+        "random_buyer": 17420.28
+      },
+      "commit": "44dd8a7353e186b9a7c76f364896f1be0afcb32d"
+    },
+    {
+      "timestamp": "2026-10-27T11:22:42Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_buyer": 17687.72,
+        "tester": 17631.16,
+        "random_trader": 17483.53
+      },
+      "commit": "68d5c585bcca7326a329cbac462cbcd0e3f87dd8"
+    },
+    {
+      "timestamp": "2026-10-27T17:10:59Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_buyer": 17692.3,
+        "tester": 17591.92,
+        "random_trader": 17422.52
+      },
+      "commit": "b423e292b7b4fa13f709cad1ed7f168ed5a45dfd"
+    },
+    {
+      "timestamp": "2026-10-27T21:40:08Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_buyer": 17815.56,
+        "tester": 17686.42,
+        "random_trader": 17500.37
+      },
+      "commit": "47a08448b14ce0e2e503ec6c0cf5e2a3ee55f4b9"
+    },
+    {
+      "timestamp": "2026-10-28T00:51:46Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_buyer": 17985.6,
+        "tester": 17801.15,
+        "random_trader": 17586.75
+      },
+      "commit": "05732ed69b1cd22887d69f6fbe871da4b0e868a5"
+    },
+    {
+      "timestamp": "2026-10-28T06:30:02Z",
+      "values": {
+        "random_buyer": 18101.63,
+        "random_seller": 18005.8,
+        "tester": 17892.66,
+        "random_trader": 17645.65
+      },
+      "commit": "c9a4f8eaec8cf4c3b993749ebeb890c53cc85376"
+    },
+    {
+      "timestamp": "2026-10-28T13:42:38Z",
+      "values": {
+        "random_buyer": 18146.26,
+        "random_seller": 18005.8,
+        "tester": 17925.73,
+        "random_trader": 17636.46
+      },
+      "commit": "15d149929fc0ba55f18f7fc4df192dcee9df1848"
+    },
+    {
+      "timestamp": "2026-10-28T19:13:36Z",
+      "values": {
+        "random_buyer": 18298.35,
+        "tester": 18070.85,
+        "random_seller": 18005.8,
+        "random_trader": 17769.64
+      },
+      "commit": "88f8233c4b3284733840a0602e3bd4bd6aef7e98"
+    },
+    {
+      "timestamp": "2026-10-28T23:46:21Z",
+      "values": {
+        "random_buyer": 18326.08,
+        "tester": 18158.47,
+        "random_seller": 18005.8,
+        "random_trader": 17885.09
+      },
+      "commit": "99a22282c254506befe3c0d56502bdc6df54fea2"
+    },
+    {
+      "timestamp": "2026-10-29T03:50:19Z",
+      "values": {
+        "random_buyer": 18263.86,
+        "tester": 18174.36,
+        "random_seller": 18005.8,
+        "random_trader": 17851.16
+      },
+      "commit": "eb5ff1da39eab828c88fd2c7f82c24cf53fd4a5a"
+    },
+    {
+      "timestamp": "2026-10-29T10:38:27Z",
+      "values": {
+        "random_buyer": 18577.78,
+        "tester": 18343.15,
+        "random_seller": 18005.8,
+        "random_trader": 17934.14
+      },
+      "commit": "2a7c0f969df13475c5edae18005ec05fefa626c9"
+    },
+    {
+      "timestamp": "2026-10-29T17:14:23Z",
+      "values": {
+        "random_buyer": 19244.71,
+        "tester": 18780.59,
+        "random_trader": 18321.34,
+        "random_seller": 18005.8
+      },
+      "commit": "46dae1c3dd618192fb803e0e331143e0a443ee01"
+    },
+    {
+      "timestamp": "2026-10-29T22:17:15Z",
+      "values": {
+        "random_buyer": 19146.48,
+        "tester": 18758.76,
+        "random_trader": 18292.91,
+        "random_seller": 18005.8
+      },
+      "commit": "f2d0ecfece42728aaab409fa60199cda5b278e60"
+    },
+    {
+      "timestamp": "2026-10-30T02:18:46Z",
+      "values": {
+        "random_buyer": 18916.62,
+        "tester": 18677.68,
+        "random_trader": 18219.09,
+        "random_seller": 18005.8
+      },
+      "commit": "feadc3e43f917db182be9f48b001efe4a32ba68c"
+    },
+    {
+      "timestamp": "2026-10-30T09:23:58Z",
+      "values": {
+        "random_buyer": 18875.48,
+        "tester": 18677.61,
+        "random_trader": 18247.1,
+        "random_seller": 18005.8
+      },
+      "commit": "675dc7f3f54be30f879345ad6c5122d4ac701edb"
+    },
+    {
+      "timestamp": "2026-10-30T16:25:12Z",
+      "values": {
+        "random_buyer": 19261.64,
+        "tester": 18862.06,
+        "random_trader": 18422.92,
+        "random_seller": 18005.8
+      },
+      "commit": "cd1e1a680984494d7f514a3ef2507e60a562f0eb"
+    },
+    {
+      "timestamp": "2026-10-30T21:17:08Z",
+      "values": {
+        "random_buyer": 18986.32,
+        "tester": 18702.68,
+        "random_trader": 18334.52,
+        "random_seller": 18005.8
+      },
+      "commit": "6e0e7dd0a4906f093d08ac2bfb0ff03cc06d4341"
+    },
+    {
+      "timestamp": "2026-10-31T01:19:44Z",
+      "values": {
+        "random_buyer": 19059.6,
+        "tester": 18689.81,
+        "random_trader": 18387.8,
+        "random_seller": 18005.8
+      },
+      "commit": "15a6f3a37a25419a25e22cc99eeef3e4ff0463a0"
+    },
+    {
+      "timestamp": "2026-10-31T07:51:15Z",
+      "values": {
+        "random_buyer": 19413.92,
+        "tester": 18901.47,
+        "random_trader": 18681.14,
+        "random_seller": 18005.8
+      },
+      "commit": "91bf44e9f87caf4922d2ecbf7073f03a92f499fc"
+    },
+    {
+      "timestamp": "2026-10-31T14:10:00Z",
+      "values": {
+        "random_buyer": 19319.86,
+        "tester": 18849.88,
+        "random_trader": 18718.7,
+        "random_seller": 18005.8
+      },
+      "commit": "6be2b216c13961917b45623839c8bda90b7d9b90"
+    },
+    {
+      "timestamp": "2026-10-31T18:58:36Z",
+      "values": {
+        "random_buyer": 19320.68,
+        "tester": 18842.43,
+        "random_trader": 18820.62,
+        "random_seller": 18005.8
+      },
+      "commit": "3753d8b503c075c36559915b6d2acd9e4f619028"
+    },
+    {
+      "timestamp": "2026-10-31T22:18:39Z",
+      "values": {
+        "random_buyer": 19371.15,
+        "random_trader": 18896.94,
+        "tester": 18831.82,
+        "random_seller": 18005.8
+      },
+      "commit": "80ce7fd4eba08c74ad357d46cdce4185bcedfa05"
+    },
+    {
+      "timestamp": "2026-11-01T01:44:59Z",
+      "values": {
+        "random_buyer": 19372.16,
+        "random_trader": 19001.07,
+        "tester": 18819.14,
+        "random_seller": 18005.8
+      },
+      "commit": "acc4deb12260a9c25b6761efccf254a9d67e8ac6"
+    },
+    {
+      "timestamp": "2026-11-01T08:31:31Z",
+      "values": {
+        "random_buyer": 19449.07,
+        "random_trader": 18940.54,
+        "tester": 18791.67,
+        "random_seller": 18005.8
+      },
+      "commit": "0d4631a71eec81bec3d31e045a05e1ea07fe0c2f"
+    },
+    {
+      "timestamp": "2026-11-01T15:39:35Z",
+      "values": {
+        "random_buyer": 19429.3,
+        "random_trader": 19008.74,
+        "tester": 18774.32,
+        "random_seller": 18005.8
+      },
+      "commit": "3db7c704d582a56831753ac14b1a02cc9a878a5b"
+    },
+    {
+      "timestamp": "2026-11-01T20:02:02Z",
+      "values": {
+        "random_buyer": 19749.89,
+        "random_trader": 19005.28,
+        "tester": 18911.12,
+        "random_seller": 18005.8
+      },
+      "commit": "52671dea6e600e44af52ce10b069dd876556d0fe"
+    },
+    {
+      "timestamp": "2026-11-02T00:06:41Z",
+      "values": {
+        "random_buyer": 19739.49,
+        "random_trader": 19246.05,
+        "tester": 18954.28,
+        "random_seller": 18005.8
+      },
+      "commit": "57282090a33003062b92a990ad368b6c7571f010"
+    },
+    {
+      "timestamp": "2026-11-02T07:01:58Z",
+      "values": {
+        "random_buyer": 19711.37,
+        "random_trader": 19280.62,
+        "tester": 18959.54,
+        "random_seller": 18005.8
+      },
+      "commit": "fb2126b77ff093d073653b4de9844883cb9c2b6b"
+    },
+    {
+      "timestamp": "2026-11-02T17:39:45Z",
+      "values": {
+        "random_buyer": 20358.82,
+        "random_trader": 19526.0,
+        "tester": 19296.57,
+        "random_seller": 18005.8
+      },
+      "commit": "ad30adba3aa1758ed45ac460785a2aa42d2c284f"
+    },
+    {
+      "timestamp": "2026-11-03T00:17:12Z",
+      "values": {
+        "random_buyer": 20024.8,
+        "random_trader": 19530.36,
+        "tester": 19193.95,
+        "random_seller": 18005.8
+      },
+      "commit": "328f37f110a3f805000de7d01be0e0940a2f448c"
+    },
+    {
+      "timestamp": "2026-11-03T07:27:07Z",
+      "values": {
+        "random_buyer": 20098.31,
+        "random_trader": 19540.22,
+        "tester": 19302.14,
+        "random_seller": 18005.8
+      },
+      "commit": "ca8ed8b8b017559b50f10c8343d3708fbb1aac02"
+    },
+    {
+      "timestamp": "2026-11-03T15:41:26Z",
+      "values": {
+        "random_buyer": 20019.23,
+        "random_trader": 19596.9,
+        "tester": 19322.22,
+        "random_seller": 18005.8
+      },
+      "commit": "f20df98581697a46dcb71f47bac0197615b789f6"
+    },
+    {
+      "timestamp": "2026-11-03T21:24:12Z",
+      "values": {
+        "random_buyer": 20101.63,
+        "random_trader": 19674.46,
+        "tester": 19408.51,
+        "random_seller": 18005.8
+      },
+      "commit": "41d4666ce9552aff8d3e4c307d29e665ad2ddbeb"
+    },
+    {
+      "timestamp": "2026-11-04T01:47:25Z",
+      "values": {
+        "random_buyer": 20136.17,
+        "random_trader": 19669.97,
+        "tester": 19494.71,
+        "random_seller": 18005.8
+      },
+      "commit": "c438f156acbbac840a0ada883ce7dcde6b17a251"
+    },
+    {
+      "timestamp": "2026-11-04T08:24:55Z",
+      "values": {
+        "random_buyer": 20358.98,
+        "random_trader": 19868.64,
+        "tester": 19655.09,
+        "random_seller": 18005.8
+      },
+      "commit": "7188d108b9c4679752dd5f3f5530aabd5be48ba9"
+    },
+    {
+      "timestamp": "2026-11-04T16:43:46Z",
+      "values": {
+        "random_buyer": 20193.48,
+        "random_trader": 19644.56,
+        "tester": 19613.96,
+        "random_seller": 18005.8
+      },
+      "commit": "5c717cd77f6bbecb949ded08c8e8a4e0db284cb0"
+    },
+    {
+      "timestamp": "2026-11-04T22:19:17Z",
+      "values": {
+        "random_buyer": 19874.7,
+        "random_trader": 19522.43,
+        "tester": 19467.43,
+        "random_seller": 18005.8
+      },
+      "commit": "7f867e241310ff641aab4a712d7080832144eee2"
+    },
+    {
+      "timestamp": "2026-11-05T02:59:55Z",
+      "values": {
+        "random_buyer": 19943.76,
+        "tester": 19524.77,
+        "random_trader": 19492.21,
+        "random_seller": 18005.8
+      },
+      "commit": "89743f54ba2d04367a0a42673affb27d04955dde"
+    },
+    {
+      "timestamp": "2026-11-05T10:37:32Z",
+      "values": {
+        "random_buyer": 19931.55,
+        "tester": 19496.81,
+        "random_trader": 19463.82,
+        "random_seller": 18005.8
+      },
+      "commit": "b300f55b5f6cc68db35ae273145cd97740fe6016"
+    },
+    {
+      "timestamp": "2026-11-05T18:26:12Z",
+      "values": {
+        "random_buyer": 19496.26,
+        "random_trader": 19263.83,
+        "tester": 19261.88,
+        "random_seller": 18005.8
+      },
+      "commit": "3f49d297c066af9f063da3234822dd2b12f1ea99"
+    },
+    {
+      "timestamp": "2026-11-06T04:37:10Z",
+      "values": {
+        "random_buyer": 19238.89,
+        "tester": 19054.87,
+        "random_trader": 18989.53,
+        "random_seller": 18005.8
+      },
+      "commit": "8c5eea9ec490c45a11de0b50492381e8aa0e7db5"
+    },
+    {
+      "timestamp": "2026-11-06T12:38:54Z",
+      "values": {
+        "random_buyer": 19230.98,
+        "tester": 18987.06,
+        "random_trader": 18966.4,
+        "random_seller": 18005.8
+      },
+      "commit": "b5a761b315612dd9fb43c11befca3ce9e5f7280c"
+    },
+    {
+      "timestamp": "2026-11-06T19:47:44Z",
+      "values": {
+        "random_trader": 18813.59,
+        "random_buyer": 18708.0,
+        "tester": 18681.6,
+        "random_seller": 18005.8
+      },
+      "commit": "075fa2b85204e0b861f728362c3e117231f7e4d7"
+    },
+    {
+      "timestamp": "2026-11-06T23:54:01Z",
+      "values": {
+        "random_trader": 18838.67,
+        "random_buyer": 18690.88,
+        "tester": 18598.08,
+        "random_seller": 18005.8
+      },
+      "commit": "d83c93cb596b8c91b285b9687028a59c2cdb1ce6"
+    },
+    {
+      "timestamp": "2026-11-07T04:01:43Z",
+      "values": {
+        "random_trader": 18594.42,
+        "random_buyer": 18439.99,
+        "tester": 18367.43,
+        "random_seller": 18005.8
+      },
+      "commit": "8cc8868ae2bc88e7ed47c56ffb1d9e7ff305c32a"
+    },
+    {
+      "timestamp": "2026-11-07T11:25:48Z",
+      "values": {
+        "random_trader": 18462.95,
+        "random_buyer": 18208.19,
+        "tester": 18191.88,
+        "random_seller": 18005.8
+      },
+      "commit": "51f3e0c7055ba7cac122590feb2c6f5da14d2471"
+    },
+    {
+      "timestamp": "2026-11-07T17:15:31Z",
+      "values": {
+        "random_trader": 18284.47,
+        "random_seller": 18005.8,
+        "tester": 17958.94,
+        "random_buyer": 17910.87
+      },
+      "commit": "93fda9cdb0b36bad305be83bcb9dd4538fc3f678"
+    },
+    {
+      "timestamp": "2026-11-07T21:17:19Z",
+      "values": {
+        "random_trader": 18180.54,
+        "random_seller": 18005.8,
+        "tester": 17671.87,
+        "random_buyer": 17438.13
+      },
+      "commit": "86d045eebac03fe63e3e9f80fa75c796cfa5d115"
+    },
+    {
+      "timestamp": "2026-11-08T00:59:16Z",
+      "values": {
+        "random_trader": 18081.04,
+        "random_seller": 18005.8,
+        "tester": 17555.76,
+        "random_buyer": 17316.76
+      },
+      "commit": "0e0d0e843bcde42f2cc45b05ca6de3531750a233"
+    },
+    {
+      "timestamp": "2026-11-08T07:01:46Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17943.81,
+        "tester": 17612.84,
+        "random_buyer": 17508.05
+      },
+      "commit": "664cd95cb3c34669b07731767440f9f958a5008b"
+    },
+    {
+      "timestamp": "2026-11-08T14:40:52Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17899.17,
+        "tester": 17441.67,
+        "random_buyer": 17209.3
+      },
+      "commit": "aaffa3b4fba7375039715b3d21cf4a48603fdb22"
+    },
+    {
+      "timestamp": "2026-11-08T19:16:24Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17823.41,
+        "tester": 17495.78,
+        "random_buyer": 17340.03
+      },
+      "commit": "54d1176c4236c8ca3f0ba28045c4c806e258bd7c"
+    },
+    {
+      "timestamp": "2026-11-08T23:21:21Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17765.51,
+        "tester": 17455.56,
+        "random_buyer": 17223.91
+      },
+      "commit": "388c90b1593136626af1d4b2cff0411a5199a923"
+    },
+    {
+      "timestamp": "2026-11-09T03:59:20Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17720.0,
+        "tester": 17428.18,
+        "random_buyer": 17114.22
+      },
+      "commit": "42d3f2b9c8e66801337af765de93ac1f86841886"
+    },
+    {
+      "timestamp": "2026-11-09T12:40:30Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17763.92,
+        "tester": 17421.57,
+        "random_buyer": 17021.82
+      },
+      "commit": "dd0ca7eb396c3bf03ee2644c154c43eaf8ca8996"
+    },
+    {
+      "timestamp": "2026-11-09T22:49:24Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17689.5,
+        "tester": 17324.23,
+        "random_buyer": 16746.63
+      },
+      "commit": "cdc683dba37ccbe46e11dfb3618a4e4f79b31a90"
+    },
+    {
+      "timestamp": "2026-11-10T04:27:06Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17736.53,
+        "tester": 17431.15,
+        "random_buyer": 16835.82
+      },
+      "commit": "56e9f89899586fe4977d3e9c7ecddc3008dcc2ee"
+    },
+    {
+      "timestamp": "2026-11-10T13:10:35Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17852.96,
+        "tester": 17701.08,
+        "random_buyer": 17205.7
+      },
+      "commit": "9ee43f4e89073189f0b40413b6d814f9f6ab0782"
+    },
+    {
+      "timestamp": "2026-11-10T20:40:13Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17911.2,
+        "tester": 17798.36,
+        "random_buyer": 17302.33
+      },
+      "commit": "7ac2fb5c606dbd74012326f09ffc7b68689bf3bd"
+    },
+    {
+      "timestamp": "2026-11-11T00:57:57Z",
+      "values": {
+        "random_seller": 18005.8,
+        "random_trader": 17879.53,
+        "tester": 17798.0,
+        "random_buyer": 17252.48
+      },
+      "commit": "b6fe55ceef8c99db20d53ee6e19927af970991f3"
+    },
+    {
+      "timestamp": "2026-11-11T07:31:50Z",
+      "values": {
+        "random_trader": 18113.57,
+        "random_seller": 18005.8,
+        "tester": 17882.76,
+        "random_buyer": 17297.45
+      },
+      "commit": "6abbf09210d06888c1b20b64f0aca9113c63493c"
+    },
+    {
+      "timestamp": "2026-11-11T15:45:19Z",
+      "values": {
+        "random_trader": 18037.99,
+        "random_seller": 18005.8,
+        "tester": 17775.99,
+        "random_buyer": 17126.5
+      },
+      "commit": "15a4f23b030fa5c1c1d6213c6addc1f744e780ac"
+    },
+    {
+      "timestamp": "2026-11-11T22:24:54Z",
+      "values": {
+        "random_trader": 18223.59,
+        "random_seller": 18005.8,
+        "tester": 17877.06,
+        "random_buyer": 17241.7
+      },
+      "commit": "30260f5c7332b115965f5ffc94f25108f3beb51e"
+    },
+    {
+      "timestamp": "2026-11-12T03:31:26Z",
+      "values": {
+        "random_trader": 18216.8,
+        "random_seller": 18005.8,
+        "tester": 17876.49,
+        "random_buyer": 17276.15
+      },
+      "commit": "30b4533e68b3af5151a97e01631694eb744467a8"
+    },
+    {
+      "timestamp": "2026-11-12T12:02:26Z",
+      "values": {
+        "random_trader": 18241.75,
+        "random_seller": 18005.8,
+        "tester": 17871.58,
+        "random_buyer": 17283.28
+      },
+      "commit": "7350451d1773ac447617df044007b234ca309237"
+    },
+    {
+      "timestamp": "2026-11-13T09:17:50Z",
+      "values": {
+        "random_trader": 18418.64,
+        "tester": 18051.39,
+        "random_seller": 18005.8,
+        "gaspard": 17704.79,
+        "taharachedi": 17704.79,
+        "random_buyer": 17587.91
+      },
+      "commit": "72bba9cb866c0e02fd93c2d3901a5e4af247dba8"
+    },
+    {
+      "timestamp": "2026-11-13T16:58:45Z",
+      "values": {
+        "random_trader": 18616.84,
+        "tester": 18046.66,
+        "random_seller": 18005.8,
+        "taharachedi": 17741.7,
+        "gaspard": 17718.01,
+        "random_buyer": 17611.86
+      },
+      "commit": "e22c6e971103087850d4dcc3b0116d2361e11dca"
+    },
+    {
+      "timestamp": "2026-11-13T22:24:57Z",
+      "values": {
+        "random_trader": 18619.43,
+        "random_seller": 18005.8,
+        "tester": 17966.46,
+        "taharachedi": 17702.94,
+        "gaspard": 17657.64,
+        "random_buyer": 17548.59
+      },
+      "commit": "cca8a8008e27a426b6404e151cf2d05228c2b415"
+    },
+    {
+      "timestamp": "2026-11-14T02:50:46Z",
+      "values": {
+        "random_trader": 18857.1,
+        "random_seller": 18005.8,
+        "tester": 17995.37,
+        "taharachedi": 17851.04,
+        "gaspard": 17746.02,
+        "random_buyer": 17650.36
+      },
+      "commit": "b5d96f01d96e72d56b269a7107c39e966d90557b"
+    },
+    {
+      "timestamp": "2026-11-14T09:42:19Z",
+      "values": {
+        "random_trader": 18847.69,
+        "tester": 18010.83,
+        "random_seller": 18005.8,
+        "taharachedi": 17962.11,
+        "gaspard": 17825.89,
+        "random_buyer": 17727.97
+      },
+      "commit": "c1fdb9da313ce01102f69da2f256b7ed3f23499e"
+    },
+    {
+      "timestamp": "2026-11-14T16:17:35Z",
+      "values": {
+        "random_trader": 18960.53,
+        "taharachedi": 18018.68,
+        "random_seller": 18005.8,
+        "tester": 17995.76,
+        "gaspard": 17838.05,
+        "random_buyer": 17745.69
+      },
+      "commit": "82563c0b596d89a4b79eb47b156a177d5c052cc4"
+    },
+    {
+      "timestamp": "2026-11-14T21:03:04Z",
+      "values": {
+        "random_trader": 19140.44,
+        "taharachedi": 18181.54,
+        "tester": 18028.94,
+        "random_seller": 18005.8,
+        "gaspard": 17932.3,
+        "random_buyer": 17850.55
+      },
+      "commit": "76394dcb25c27aee82e5bd9c31a59d004097ea96"
+    },
+    {
+      "timestamp": "2026-11-15T01:28:01Z",
+      "values": {
+        "random_trader": 19009.0,
+        "random_seller": 18005.8,
+        "taharachedi": 18002.17,
+        "tester": 17893.78,
+        "gaspard": 17751.45,
+        "random_buyer": 17658.69
+      },
+      "commit": "fedbc37171d4f8e0f45692f3af153079931cc729"
+    },
+    {
+      "timestamp": "2026-11-15T08:42:33Z",
+      "values": {
+        "random_trader": 19158.59,
+        "taharachedi": 18244.76,
+        "random_seller": 18005.8,
+        "tester": 18004.72,
+        "gaspard": 17944.96,
+        "random_buyer": 17863.22
+      },
+      "commit": "d64166336c0dc770e787cdb3c59f3c8c1263b416"
+    },
+    {
+      "timestamp": "2026-11-15T15:59:47Z",
+      "values": {
+        "random_trader": 19359.41,
+        "taharachedi": 18485.16,
+        "gaspard": 18140.16,
+        "tester": 18122.86,
+        "random_buyer": 18072.17,
+        "random_seller": 18005.8
+      },
+      "commit": "872de1bcb5bdef076ea58fbd6dd4ee324f738c8c"
+    },
+    {
+      "timestamp": "2026-11-15T20:56:06Z",
+      "values": {
+        "random_trader": 19506.65,
+        "taharachedi": 18515.13,
+        "tester": 18158.43,
+        "gaspard": 18157.86,
+        "random_buyer": 18112.65,
+        "random_seller": 18005.8
+      },
+      "commit": "c9d10cb8cf16d20b0d3802582a99fa393b2042d2"
+    },
+    {
+      "timestamp": "2026-11-16T00:40:43Z",
+      "values": {
+        "random_trader": 19579.54,
+        "taharachedi": 18450.87,
+        "tester": 18174.29,
+        "gaspard": 18119.01,
+        "random_buyer": 18090.84,
+        "random_seller": 18005.8
+      },
+      "commit": "946f04bf5fd58b710b8bff08c7b7e9980b6914f2"
+    },
+    {
+      "timestamp": "2026-11-16T07:31:32Z",
+      "values": {
+        "random_trader": 19651.82,
+        "taharachedi": 18638.01,
+        "gaspard": 18354.32,
+        "tester": 18323.23,
+        "random_buyer": 18295.82,
+        "random_seller": 18005.8
+      },
+      "commit": "8ab9834369b7c1d9302d710769a0830e7f2683a6"
+    },
+    {
+      "timestamp": "2026-11-16T17:45:07Z",
+      "values": {
+        "random_trader": 19673.37,
+        "taharachedi": 18728.8,
+        "gaspard": 18509.45,
+        "tester": 18427.0,
+        "random_buyer": 18410.62,
+        "random_seller": 18005.8
+      },
+      "commit": "ae5eaeb81dc81af2856003c5a505b5444c610b95"
+    },
+    {
+      "timestamp": "2026-11-17T01:24:11Z",
+      "values": {
+        "random_trader": 19718.39,
+        "taharachedi": 18793.63,
+        "gaspard": 18624.6,
+        "tester": 18517.87,
+        "random_buyer": 18500.92,
+        "random_seller": 18005.8
+      },
+      "commit": "091110a458eab002a3410c3fdf94671792a378d5"
+    },
+    {
+      "timestamp": "2026-11-17T09:58:28Z",
+      "values": {
+        "random_trader": 19922.78,
+        "taharachedi": 19069.44,
+        "gaspard": 18935.95,
+        "random_buyer": 18811.83,
+        "tester": 18756.71,
+        "random_seller": 18005.8
+      },
+      "commit": "5d6afbc7e6ebfcc5239ad09baf503e641e679d3a"
+    },
+    {
+      "timestamp": "2026-11-17T18:58:53Z",
+      "values": {
+        "random_trader": 19915.99,
+        "taharachedi": 19321.01,
+        "gaspard": 19230.81,
+        "random_buyer": 19008.93,
+        "tester": 18901.87,
+        "random_seller": 18005.8
+      },
+      "commit": "5f9e36a88004d714d1fdb038cd3acc978659d373"
+    },
+    {
+      "timestamp": "2026-11-18T01:31:38Z",
+      "values": {
+        "random_trader": 19879.97,
+        "taharachedi": 19301.79,
+        "gaspard": 19239.65,
+        "random_buyer": 18986.34,
+        "tester": 18916.94,
+        "random_seller": 18005.8
+      },
+      "commit": "d8b64048560fb2538f501406982478ccf87d56a8"
+    },
+    {
+      "timestamp": "2026-11-18T09:35:48Z",
+      "values": {
+        "random_trader": 19902.69,
+        "taharachedi": 19481.12,
+        "gaspard": 19433.91,
+        "random_buyer": 19119.87,
+        "tester": 19042.68,
+        "random_seller": 18005.8
+      },
+      "commit": "3216784d7f4770d23627337e3ec22974242b78ab"
+    },
+    {
+      "timestamp": "2026-11-18T18:34:00Z",
+      "values": {
+        "random_trader": 19696.31,
+        "gaspard": 19308.7,
+        "taharachedi": 19305.64,
+        "tester": 18908.11,
+        "random_buyer": 18900.6,
+        "random_seller": 18005.8
+      },
+      "commit": "4a2fa9a1c3d71130bc138cd3532bdd8c14bcb160"
+    },
+    {
+      "timestamp": "2026-11-19T00:54:08Z",
+      "values": {
+        "random_trader": 19595.48,
+        "gaspard": 19345.0,
+        "taharachedi": 19328.46,
+        "tester": 18882.08,
+        "random_buyer": 18858.64,
+        "random_seller": 18005.8
+      },
+      "commit": "e1654c5b70df8b4104b3cade95ca5622c3608c8e"
+    },
+    {
+      "timestamp": "2026-11-19T08:16:34Z",
+      "values": {
+        "random_trader": 19540.55,
+        "gaspard": 19425.32,
+        "taharachedi": 19422.18,
+        "tester": 18880.52,
+        "random_buyer": 18873.31,
+        "random_seller": 18005.8
+      },
+      "commit": "6bf93df0dc544cbdfef0c225dd10fac5c477368f"
+    },
+    {
+      "timestamp": "2026-11-19T17:53:10Z",
+      "values": {
+        "random_trader": 19446.72,
+        "gaspard": 19357.92,
+        "taharachedi": 19327.76,
+        "tester": 18798.95,
+        "random_buyer": 18764.15,
+        "random_seller": 18005.8
+      },
+      "commit": "08875714598fdef5cb6d375593ceadafe37d55ab"
+    },
+    {
+      "timestamp": "2026-11-20T00:07:29Z",
+      "values": {
+        "taharachedi": 19752.54,
+        "gaspard": 19617.82,
+        "random_trader": 19212.37,
+        "random_buyer": 18802.63,
+        "tester": 18771.6,
+        "random_seller": 18005.8
+      },
+      "commit": "e6ff7b8c845669598843641736fb979b5d0bd50d"
+    },
+    {
+      "timestamp": "2026-11-20T07:57:06Z",
+      "values": {
+        "taharachedi": 19955.32,
+        "gaspard": 19719.78,
+        "random_trader": 19158.11,
+        "random_buyer": 18833.47,
+        "tester": 18738.69,
+        "random_seller": 18005.8
+      },
+      "commit": "467b359a015e0e7bc8e76dc80bf923b43e3d827d"
+    },
+    {
+      "timestamp": "2026-11-20T16:42:51Z",
+      "values": {
+        "gaspard": 19439.47,
+        "taharachedi": 19399.34,
+        "random_trader": 18943.9,
+        "franck": 18541.69,
+        "warren": 18541.69,
+        "joel": 18541.69,
+        "eric-lefebvre": 18541.69,
+        "clement": 18541.69,
+        "tester": 18527.56,
+        "random_buyer": 18458.89,
+        "random_seller": 18005.8
+      },
+      "commit": "c70448d5651c687ae3f1670052b6431fb56bf225"
+    },
+    {
+      "timestamp": "2026-11-20T17:22:22Z",
+      "values": {
+        "taharachedi": 19526.85,
+        "gaspard": 19471.11,
+        "random_trader": 18890.62,
+        "franck": 18533.91,
+        "warren": 18533.91,
+        "joel": 18533.91,
+        "eric-lefebvre": 18533.91,
+        "clement": 18533.91,
+        "paul_transon": 18533.91,
+        "molivier": 18533.91,
+        "salmazaime": 18533.91,
+        "tester": 18461.77,
+        "random_buyer": 18443.55,
+        "random_seller": 18005.8
+      },
+      "commit": "2e642b7bb242ca74cfc1bea376ac5ecb60591d01"
+    },
+    {
+      "timestamp": "2026-11-20T22:54:23Z",
+      "values": {
+        "taharachedi": 19871.29,
+        "gaspard": 19561.75,
+        "random_trader": 18799.91,
+        "franck": 18590.07,
+        "warren": 18590.07,
+        "joel": 18590.07,
+        "eric-lefebvre": 18590.07,
+        "clement": 18590.07,
+        "paul_transon": 18590.07,
+        "molivier": 18590.07,
+        "salmazaime": 18562.69,
+        "random_buyer": 18487.5,
+        "tester": 18404.32,
+        "random_seller": 18005.8
+      },
+      "commit": "04511519a7218d88727d01b4b895f1d6b0a5655a"
+    },
+    {
+      "timestamp": "2026-11-21T03:41:05Z",
+      "values": {
+        "taharachedi": 19925.39,
+        "gaspard": 19525.1,
+        "random_trader": 18536.83,
+        "franck": 18410.98,
+        "warren": 18410.98,
+        "joel": 18410.98,
+        "eric-lefebvre": 18410.98,
+        "clement": 18410.98,
+        "paul_transon": 18410.98,
+        "molivier": 18410.98,
+        "salmazaime": 18351.92,
+        "random_buyer": 18286.27,
+        "tester": 18217.28,
+        "random_seller": 18005.8
+      },
+      "commit": "7344e251145a89496740044a2c478662f44aabd7"
+    },
+    {
+      "timestamp": "2026-11-21T11:57:29Z",
+      "values": {
+        "taharachedi": 20101.86,
+        "gaspard": 19517.37,
+        "random_trader": 18442.32,
+        "franck": 18391.23,
+        "warren": 18391.23,
+        "joel": 18391.23,
+        "eric-lefebvre": 18391.23,
+        "clement": 18391.23,
+        "paul_transon": 18391.23,
+        "molivier": 18386.74,
+        "salmazaime": 18280.08,
+        "random_buyer": 18255.98,
+        "tester": 18135.8,
+        "random_seller": 18005.8
+      },
+      "commit": "f474918dda7bd99fd12d4ddf8e84ce7889c031a0"
+    },
+    {
+      "timestamp": "2026-11-21T18:44:22Z",
+      "values": {
+        "taharachedi": 20260.76,
+        "gaspard": 19499.47,
+        "molivier": 18219.48,
+        "franck": 18201.51,
+        "warren": 18201.51,
+        "joel": 18201.51,
+        "eric-lefebvre": 18201.51,
+        "clement": 18201.51,
+        "paul_transon": 18201.51,
+        "random_trader": 18046.05,
+        "random_buyer": 18036.77,
+        "random_seller": 18005.8,
+        "salmazaime": 17954.75,
+        "tester": 17932.46
+      },
+      "commit": "c03514b79d416a8276874383633824c1f09c6e2f"
+    },
+    {
+      "timestamp": "2026-11-21T23:39:59Z",
+      "values": {
+        "taharachedi": 20139.13,
+        "gaspard": 19455.52,
+        "molivier": 18180.38,
+        "franck": 18160.67,
+        "warren": 18160.67,
+        "joel": 18160.67,
+        "eric-lefebvre": 18160.67,
+        "clement": 18160.67,
+        "paul_transon": 18160.67,
+        "random_trader": 18084.25,
+        "random_seller": 18005.8,
+        "random_buyer": 17999.14,
+        "salmazaime": 17972.76,
+        "tester": 17912.99
+      },
+      "commit": "3147bf6663969bedfde9832f1d39b0c067bee973"
+    },
+    {
+      "timestamp": "2026-11-22T04:30:49Z",
+      "values": {
+        "taharachedi": 20664.15,
+        "gaspard": 19462.44,
+        "franck": 18356.96,
+        "warren": 18356.96,
+        "joel": 18356.96,
+        "eric-lefebvre": 18356.96,
+        "clement": 18356.96,
+        "paul_transon": 18356.96,
+        "molivier": 18268.66,
+        "random_buyer": 18189.19,
+        "random_trader": 18097.02,
+        "random_seller": 18005.8,
+        "tester": 17941.78,
+        "salmazaime": 17925.61
+      },
+      "commit": "a108726fa850ab7e4f2710bc8564e0f93b4067f7"
+    },
+    {
+      "timestamp": "2026-11-22T12:58:50Z",
+      "values": {
+        "taharachedi": 20744.94,
+        "gaspard": 19446.59,
+        "franck": 18352.13,
+        "warren": 18352.13,
+        "joel": 18352.13,
+        "eric-lefebvre": 18352.13,
+        "clement": 18352.13,
+        "paul_transon": 18352.13,
+        "molivier": 18246.76,
+        "random_buyer": 18179.47,
+        "random_trader": 18041.15,
+        "random_seller": 18005.8,
+        "tester": 17914.99,
+        "salmazaime": 17853.82
+      },
+      "commit": "967b08acb672024cc3f2e9e61c3e8790bbe32644"
+    },
+    {
+      "timestamp": "2026-11-22T20:11:55Z",
+      "values": {
+        "taharachedi": 20905.75,
+        "gaspard": 19474.78,
+        "franck": 18438.51,
+        "warren": 18438.51,
+        "joel": 18438.51,
+        "eric-lefebvre": 18438.51,
+        "clement": 18438.51,
+        "paul_transon": 18438.51,
+        "molivier": 18298.5,
+        "random_buyer": 18265.8,
+        "random_trader": 18046.78,
+        "random_seller": 18005.8,
+        "tester": 17958.26,
+        "salmazaime": 17851.68
+      },
+      "commit": "8a06dab596fd4753612c6ea9141ff11d130dffd5"
+    },
+    {
+      "timestamp": "2026-11-23T01:19:09Z",
+      "values": {
+        "taharachedi": 20564.53,
+        "gaspard": 19478.39,
+        "molivier": 18211.12,
+        "franck": 18184.04,
+        "warren": 18184.04,
+        "joel": 18184.04,
+        "eric-lefebvre": 18184.04,
+        "clement": 18184.04,
+        "paul_transon": 18184.04,
+        "random_seller": 18005.8,
+        "random_buyer": 18000.0,
+        "tester": 17848.32,
+        "random_trader": 17823.15,
+        "salmazaime": 17717.67
+      },
+      "commit": "35095aab9996714d270dba77d1f578601b159a19"
+    },
+    {
+      "timestamp": "2026-11-23T10:06:02Z",
+      "values": {
+        "taharachedi": 21223.69,
+        "gaspard": 19510.47,
+        "franck": 18521.61,
+        "warren": 18521.61,
+        "joel": 18521.61,
+        "eric-lefebvre": 18521.61,
+        "clement": 18521.61,
+        "paul_transon": 18521.61,
+        "random_buyer": 18337.88,
+        "molivier": 18295.58,
+        "random_seller": 18005.8,
+        "tester": 17968.98,
+        "random_trader": 17857.74,
+        "salmazaime": 17613.23
+      },
+      "commit": "b31e24837c3bc9a226aa66d13fe58b8e54f14ea1"
+    },
+    {
+      "timestamp": "2026-11-23T22:22:24Z",
+      "values": {
+        "taharachedi": 21624.84,
+        "gaspard": 19568.4,
+        "franck": 18792.84,
+        "warren": 18792.84,
+        "joel": 18792.84,
+        "eric-lefebvre": 18792.84,
+        "clement": 18792.84,
+        "paul_transon": 18792.84,
+        "random_buyer": 18616.83,
+        "molivier": 18386.36,
+        "tester": 18100.0,
+        "random_seller": 18005.8,
+        "random_trader": 17975.22,
+        "salmazaime": 17683.68
+      },
+      "commit": "d60b16907bf877e17192e66ed3a8c9372d0520fa"
+    },
+    {
+      "timestamp": "2026-11-24T06:39:28Z",
+      "values": {
+        "taharachedi": 21737.12,
+        "gaspard": 19646.5,
+        "franck": 18923.09,
+        "warren": 18923.09,
+        "joel": 18923.09,
+        "eric-lefebvre": 18923.09,
+        "clement": 18923.09,
+        "paul_transon": 18923.09,
+        "random_buyer": 18754.56,
+        "molivier": 18490.39,
+        "tester": 18194.34,
+        "random_trader": 18072.1,
+        "random_seller": 18005.8,
+        "salmazaime": 17815.01
+      },
+      "commit": "3c44e754220d6139ab05f4088d9a3bc928592350"
+    },
+    {
+      "timestamp": "2026-11-24T13:09:38Z",
+      "values": {
+        "taharachedi": 21771.59,
+        "gaspard": 19823.3,
+        "clement": 19102.98,
+        "franck": 19102.09,
+        "warren": 19102.09,
+        "joel": 19102.09,
+        "eric-lefebvre": 19102.09,
+        "paul_transon": 19102.09,
+        "aziz": 19102.09,
+        "random_buyer": 18950.05,
+        "molivier": 18700.9,
+        "tester": 18366.15,
+        "random_trader": 18293.01,
+        "salmazaime": 18156.55,
+        "random_seller": 18005.8
+      },
+      "commit": "a69ff9c388df2cd42cfcc86bac181b8f7f53d47e"
+    },
+    {
+      "timestamp": "2026-11-24T13:12:20Z",
+      "values": {
+        "taharachedi": 21608.27,
+        "gaspard": 19966.16,
+        "clement": 19130.84,
+        "franck": 19129.27,
+        "warren": 19129.27,
+        "joel": 19129.27,
+        "eric-lefebvre": 19129.27,
+        "paul_transon": 19129.27,
+        "aziz": 19129.27,
+        "random_buyer": 18987.72,
+        "molivier": 18831.7,
+        "tester": 18465.7,
+        "salmazaime": 18428.16,
+        "random_trader": 18422.14,
+        "random_seller": 18005.8
+      },
+      "commit": "851941a22c74a10cc404707845347554b3c9b681"
+    },
+    {
+      "timestamp": "2026-11-24T13:15:05Z",
+      "values": {
+        "taharachedi": 21488.64,
+        "gaspard": 20130.5,
+        "clement": 19182.46,
+        "franck": 19180.49,
+        "warren": 19180.49,
+        "joel": 19180.49,
+        "eric-lefebvre": 19180.49,
+        "paul_transon": 19180.49,
+        "ismail_achibat": 19180.49,
+        "aziz": 19180.49,
+        "random_buyer": 19048.79,
+        "molivier": 18974.05,
+        "salmazaime": 18694.87,
+        "tester": 18585.01,
+        "random_trader": 18512.97,
+        "random_seller": 18005.8
+      },
+      "commit": "711c3a8d3cee5d9ea892da99d3740a092dcb1ee8"
+    },
+    {
+      "timestamp": "2026-11-24T18:32:16Z",
+      "values": {
+        "taharachedi": 21845.82,
+        "gaspard": 20232.4,
+        "clement": 19471.98,
+        "franck": 19469.5,
+        "warren": 19469.5,
+        "joel": 19469.5,
+        "eric-lefebvre": 19469.5,
+        "paul_transon": 19469.5,
+        "ismail_achibat": 19469.5,
+        "aziz": 19469.5,
+        "random_buyer": 19350.31,
+        "molivier": 19143.45,
+        "salmazaime": 18893.17,
+        "random_trader": 18720.41,
+        "tester": 18718.84,
+        "random_seller": 18005.8
+      },
+      "commit": "2340ff541cb62c348dedb096435499fffb34b175"
+    },
+    {
+      "timestamp": "2026-11-25T02:53:10Z",
+      "values": {
+        "taharachedi": 21810.42,
+        "gaspard": 20392.63,
+        "joel": 19578.03,
+        "clement": 19576.63,
+        "warren": 19574.2,
+        "franck": 19573.42,
+        "eric-lefebvre": 19573.42,
+        "paul_transon": 19573.42,
+        "aziz": 19573.42,
+        "ismail_achibat": 19570.92,
+        "random_buyer": 19466.53,
+        "molivier": 19304.28,
+        "salmazaime": 19191.0,
+        "random_trader": 18871.04,
+        "tester": 18842.29,
+        "random_seller": 18005.8
+      },
+      "commit": "da399780f1e4eb57cac97aa09c1a7fc8c01941bc"
+    },
+    {
+      "timestamp": "2026-11-25T11:57:57Z",
+      "values": {
+        "taharachedi": 21827.75,
+        "gaspard": 20325.29,
+        "clement": 19534.66,
+        "joel": 19532.57,
+        "franck": 19531.77,
+        "eric-lefebvre": 19531.77,
+        "paul_transon": 19531.77,
+        "aziz": 19531.77,
+        "warren": 19531.62,
+        "ismail_achibat": 19531.33,
+        "random_buyer": 19419.74,
+        "molivier": 19239.6,
+        "salmazaime": 19067.19,
+        "random_trader": 18804.34,
+        "tester": 18791.87,
+        "random_seller": 18005.8
+      },
+      "commit": "65e616f9eb46240cd0b250286e08b2cf3f27a813"
+    },
+    {
+      "timestamp": "2026-11-25T21:11:53Z",
+      "values": {
+        "taharachedi": 21510.73,
+        "gaspard": 20372.79,
+        "clement": 19380.58,
+        "joel": 19378.08,
+        "warren": 19377.4,
+        "franck": 19377.36,
+        "eric-lefebvre": 19377.36,
+        "paul_transon": 19377.36,
+        "aziz": 19377.36,
+        "ismail_achibat": 19366.74,
+        "random_buyer": 19265.68,
+        "molivier": 19231.19,
+        "salmazaime": 19159.49,
+        "tester": 18775.87,
+        "random_trader": 18773.07,
+        "random_seller": 18005.8
+      },
+      "commit": "076dfb93546ad323975a8330ba1318d966bf2fd6"
+    },
+    {
+      "timestamp": "2026-11-26T03:52:50Z",
+      "values": {
+        "taharachedi": 21640.53,
+        "gaspard": 20458.05,
+        "joel": 19521.9,
+        "clement": 19509.45,
+        "ismail_achibat": 19508.6,
+        "franck": 19505.49,
+        "eric-lefebvre": 19505.49,
+        "paul_transon": 19505.49,
+        "aziz": 19505.49,
+        "warren": 19503.55,
+        "random_buyer": 19402.35,
+        "molivier": 19342.84,
+        "salmazaime": 19325.26,
+        "random_trader": 18933.64,
+        "tester": 18832.4,
+        "random_seller": 18005.8
+      },
+      "commit": "f057467976ad2a6cba8fcf7455640855d7b53f27"
+    },
+    {
+      "timestamp": "2026-11-26T13:02:04Z",
+      "values": {
+        "taharachedi": 22111.02,
+        "gaspard": 20551.01,
+        "joel": 19876.16,
+        "ismail_achibat": 19874.41,
+        "clement": 19831.82,
+        "franck": 19826.92,
+        "eric-lefebvre": 19826.92,
+        "paul_transon": 19826.92,
+        "lodesthard": 19826.92,
+        "mayahamdy": 19826.92,
+        "hendzormati": 19826.92,
+        "aziz": 19826.92,
+        "warren": 19818.38,
+        "random_buyer": 19736.24,
+        "molivier": 19524.82,
+        "salmazaime": 19496.58,
+        "random_trader": 19215.16,
+        "tester": 18917.99,
+        "random_seller": 18005.8
+      },
+      "commit": "8107fb5285fc9f971eb125f5cd148cb928da0ef2"
+    },
+    {
+      "timestamp": "2026-11-26T13:26:37Z",
+      "values": {
+        "taharachedi": 21751.75,
+        "gaspard": 20571.03,
+        "joel": 19655.18,
+        "ismail_achibat": 19637.38,
+        "clement": 19590.33,
+        "franck": 19584.94,
+        "eric-lefebvre": 19584.94,
+        "paul_transon": 19584.94,
+        "lodesthard": 19584.94,
+        "mayahamdy": 19584.94,
+        "hendzormati": 19584.94,
+        "aziz": 19584.94,
+        "warren": 19566.58,
+        "salmazaime": 19529.56,
+        "random_buyer": 19490.57,
+        "molivier": 19481.51,
+        "random_trader": 19140.74,
+        "tester": 18824.42,
+        "random_seller": 18005.8
+      },
+      "commit": "4149bfe7b6c8c4ea74167b1aac0ba42af1f26eaa"
+    },
+    {
+      "timestamp": "2026-11-26T13:46:31Z",
+      "values": {
+        "taharachedi": 21852.94,
+        "gaspard": 20594.37,
+        "joel": 19729.68,
+        "ismail_achibat": 19713.51,
+        "clement": 19636.41,
+        "hendzormati": 19630.73,
+        "franck": 19630.62,
+        "eric-lefebvre": 19630.62,
+        "paul_transon": 19630.62,
+        "lodesthard": 19630.62,
+        "e2606220": 19630.62,
+        "aziz": 19630.62,
+        "mayahamdy": 19627.79,
+        "warren": 19602.74,
+        "salmazaime": 19556.98,
+        "random_buyer": 19537.92,
+        "molivier": 19525.99,
+        "random_trader": 19204.69,
+        "tester": 18806.91,
+        "random_seller": 18005.8
+      },
+      "commit": "e6a0664ff6bd660dcc95178e11594c1cfa56db19"
+    },
+    {
+      "timestamp": "2026-11-26T22:44:14Z",
+      "values": {
+        "taharachedi": 22080.87,
+        "gaspard": 20984.4,
+        "salmazaime": 20105.43,
+        "joel": 20105.37,
+        "ismail_achibat": 20052.29,
+        "clement": 19916.13,
+        "mayahamdy": 19913.07,
+        "hendzormati": 19909.17,
+        "franck": 19907.68,
+        "eric-lefebvre": 19907.68,
+        "paul_transon": 19907.68,
+        "lodesthard": 19907.68,
+        "e2606220": 19907.68,
+        "aziz": 19907.68,
+        "molivier": 19898.82,
+        "warren": 19868.13,
+        "random_buyer": 19841.91,
+        "random_trader": 19661.91,
+        "tester": 18959.8,
+        "random_seller": 18005.8
+      },
+      "commit": "e4eb4fb3398477f1b6ff77938d88e0cdc9151532"
+    },
+    {
+      "timestamp": "2026-11-27T04:41:52Z",
+      "values": {
+        "taharachedi": 21790.85,
+        "gaspard": 21014.65,
+        "salmazaime": 20119.15,
+        "joel": 19921.36,
+        "molivier": 19874.45,
+        "ismail_achibat": 19841.0,
+        "eric-lefebvre": 19708.58,
+        "e2606220": 19703.97,
+        "clement": 19685.15,
+        "hendzormati": 19678.79,
+        "franck": 19676.23,
+        "lodesthard": 19676.23,
+        "aziz": 19676.23,
+        "mayahamdy": 19672.62,
+        "paul_transon": 19663.31,
+        "warren": 19622.41,
+        "random_buyer": 19606.08,
+        "random_trader": 19588.16,
+        "tester": 18855.97,
+        "random_seller": 18005.8
+      },
+      "commit": "15c6d1532235f9da58fd2fc938bd337e1872f866"
+    },
+    {
+      "timestamp": "2026-11-27T14:34:35Z",
+      "values": {
+        "taharachedi": 22217.0,
+        "gaspard": 21235.61,
+        "salmazaime": 20384.93,
+        "joel": 20331.15,
+        "ismail_achibat": 20238.72,
+        "molivier": 20144.78,
+        "mayahamdy": 20031.91,
+        "clement": 20024.0,
+        "hendzormati": 20019.25,
+        "eric-lefebvre": 20018.12,
+        "paul_transon": 20017.83,
+        "franck": 20013.6,
+        "lodesthard": 20013.6,
+        "aziz": 20013.6,
+        "e2606220": 20003.45,
+        "random_buyer": 19961.57,
+        "warren": 19958.79,
+        "random_trader": 19939.72,
+        "tester": 18971.49,
+        "random_seller": 18005.8
+      },
+      "commit": "02db61f5dfbdfde3b835a2366a7b19be63f3b164"
+    },
+    {
+      "timestamp": "2026-11-27T23:07:28Z",
+      "values": {
+        "taharachedi": 22153.79,
+        "gaspard": 21119.59,
+        "joel": 20224.49,
+        "salmazaime": 20197.87,
+        "ismail_achibat": 20140.73,
+        "molivier": 20061.86,
+        "e2606220": 19895.41,
+        "eric-lefebvre": 19892.19,
+        "mayahamdy": 19890.38,
+        "clement": 19887.59,
+        "hendzormati": 19884.33,
+        "paul_transon": 19881.08,
+        "franck": 19877.63,
+        "aziz": 19877.63,
+        "lodesthard": 19874.08,
+        "random_buyer": 19814.59,
+        "warren": 19803.44,
+        "random_trader": 19800.63,
+        "tester": 18845.54,
+        "random_seller": 18005.8
+      },
+      "commit": "5ac0cd2e628a693e4e3142ee2860ffe2fcbe5860"
+    },
+    {
+      "timestamp": "2026-11-28T05:49:20Z",
+      "values": {
+        "taharachedi": 22301.16,
+        "gaspard": 21268.26,
+        "joel": 20419.6,
+        "salmazaime": 20351.73,
+        "ismail_achibat": 20292.99,
+        "molivier": 20243.65,
+        "mayahamdy": 20012.13,
+        "e2606220": 20007.86,
+        "hendzormati": 19997.13,
+        "clement": 19995.77,
+        "random_trader": 19985.98,
+        "franck": 19984.59,
+        "aziz": 19984.59,
+        "paul_transon": 19983.23,
+        "eric-lefebvre": 19980.78,
+        "lodesthard": 19955.34,
+        "random_buyer": 19931.77,
+        "warren": 19913.2,
+        "tester": 18869.75,
+        "random_seller": 18005.8
+      },
+      "commit": "bdd5d395da7697f50b2261bfc74a9ff523ba54b9"
+    },
+    {
+      "timestamp": "2026-11-28T14:52:34Z",
+      "values": {
+        "taharachedi": 22080.37,
+        "gaspard": 21273.38,
+        "salmazaime": 20343.27,
+        "joel": 20269.18,
+        "molivier": 20213.95,
+        "ismail_achibat": 20091.13,
+        "e2606220": 19919.99,
+        "random_trader": 19916.3,
+        "eric-lefebvre": 19874.99,
+        "mayahamdy": 19814.27,
+        "hendzormati": 19805.23,
+        "clement": 19802.09,
+        "aziz": 19792.77,
+        "franck": 19790.74,
+        "paul_transon": 19769.03,
+        "lodesthard": 19750.51,
+        "random_buyer": 19734.27,
+        "warren": 19716.97,
+        "tester": 18802.76,
+        "random_seller": 18005.8
+      },
+      "commit": "6da35774c2ba61a127bdd906ab84367ea46786e4"
+    },
+    {
+      "timestamp": "2026-11-28T21:58:52Z",
+      "values": {
+        "taharachedi": 22107.72,
+        "gaspard": 21336.91,
+        "salmazaime": 20412.26,
+        "joel": 20333.5,
+        "molivier": 20290.08,
+        "ismail_achibat": 20122.44,
+        "random_trader": 19993.79,
+        "e2606220": 19962.45,
+        "eric-lefebvre": 19890.99,
+        "mayahamdy": 19842.77,
+        "hendzormati": 19831.08,
+        "clement": 19825.08,
+        "aziz": 19821.35,
+        "franck": 19813.16,
+        "paul_transon": 19779.54,
+        "random_buyer": 19761.41,
+        "lodesthard": 19750.23,
+        "warren": 19743.86,
+        "tester": 18814.28,
+        "random_seller": 18005.8
+      },
+      "commit": "f9e7490299453d3d6b6f2ef3c1a0d6e7eed07184"
+    }
+  ]
+}

@@ -31,14 +31,14 @@
       <p id="market-time" class="footnote"></p>
     </section>
     <section class="panel" aria-labelledby="performance-title">
-      <h2 id="performance-title">Performance et références officielles</h2>
-      <p class="muted">Les courbes sont ramenées à 100 au début du suivi commun, pour comparer leur évolution.</p>
+      <h2 id="performance-title">Évolution des portefeuilles</h2>
+      <p class="muted">Valeur réelle des portefeuilles : cash et produits valorisés aux prix du marché. Coche les participants ou les baselines dans le classement pour comparer leurs courbes.</p>
       <div id="performance-chart" class="chart"></div>
       <div class="chart-nav" role="group" aria-label="Navigation du graphique de performance"><button id="performance-chart-prev" type="button" aria-label="Performance : période précédente">←</button><button id="performance-chart-out" type="button" aria-label="Performance : dézoomer">−</button><span id="performance-chart-view" aria-live="polite"></span><button id="performance-chart-in" type="button" aria-label="Performance : zoomer">+</button><button id="performance-chart-next" type="button" aria-label="Performance : période suivante">→</button><button id="performance-chart-reset" type="button">Vue complète</button></div>
       <div id="performance-legend" class="legend"></div>
       <p id="performance-note" class="footnote"></p>
       <h2>Classement officiel complet</h2>
-      <div class="table-wrap"><table><caption class="sr-only">Classement officiel de tous les participants</caption><thead><tr><th>Rang</th><th>Participant</th><th>Valeur officielle</th><th>Type</th></tr></thead><tbody id="comparison"></tbody></table></div>
+      <div class="table-wrap"><table><caption class="sr-only">Classement officiel et sélection des portefeuilles affichés dans le graphique</caption><thead><tr><th class="comparison-select" scope="col">Graphique</th><th scope="col">Rang</th><th scope="col">Participant</th><th scope="col">Valeur officielle</th><th scope="col">Type</th></tr></thead><tbody id="comparison"></tbody></table></div>
     </section>
     <div class="two-columns">
       <section class="panel" aria-labelledby="risk-title"><h2 id="risk-title">Risque : baisse depuis un sommet</h2><p class="muted">0 % correspond à un sommet. Une valeur plus élevée indique une perte plus importante depuis ce sommet.</p><div id="risk-chart" class="chart compact"></div><div class="chart-nav" role="group" aria-label="Navigation du graphique de risque"><button id="risk-chart-prev" type="button" aria-label="Risque : période précédente">←</button><button id="risk-chart-out" type="button" aria-label="Risque : dézoomer">−</button><span id="risk-chart-view" aria-live="polite"></span><button id="risk-chart-in" type="button" aria-label="Risque : zoomer">+</button><button id="risk-chart-next" type="button" aria-label="Risque : période suivante">→</button><button id="risk-chart-reset" type="button">Vue complète</button></div><p id="risk-note" class="footnote"></p></section>
@@ -53,7 +53,7 @@
       <div class="table-wrap"><table id="decision-table" class="decision-table"><caption class="sr-only">Demandes et raisons par produit pour chaque date de calcul</caption><thead id="decision-head"></thead><tbody id="decisions"></tbody></table></div>
       <nav class="journal-pagination" aria-label="Pages du journal des décisions"><button id="decision-prev" type="button">Précédent</button><span id="decision-page" aria-live="polite"></span><button id="decision-next" type="button">Suivant</button></nav>
     </section>
-    <footer><p>Données publiques de l’organisateur. Actualisation automatique toutes les 5 minutes, tant que cette page est ouverte.</p><p><a id="market-source" target="_blank" rel="noopener">Prix du marché</a> · <a id="holdings-source" target="_blank" rel="noopener">Portefeuille</a> · <a id="ranking-source" target="_blank" rel="noopener">Classement officiel</a></p><p>Le suivi historique commence avec les enregistrements de ton algorithme. Aucune donnée de portefeuille n’est simulée dans ce dashboard.</p></footer>
+    <footer><p>Données publiques de l’organisateur. Actualisation automatique toutes les 5 minutes, tant que cette page est ouverte.</p><p><a id="market-source" target="_blank" rel="noopener">Prix du marché</a> · <a id="holdings-source" target="_blank" rel="noopener">Portefeuille</a> · <a id="ranking-source" target="_blank" rel="noopener">Classement officiel</a></p><p>L’historique comparatif provient des classements officiels retrouvés dans les commits du dépôt de l’organisateur, puis des nouveaux classements enregistrés. Aucune donnée de portefeuille n’est simulée.</p></footer>
   </main>
 </body>
 </html>

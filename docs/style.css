@@ -53,8 +53,14 @@ table { width: 100%; border-collapse: collapse; text-align: left; font-size: .86
 th { color: #596774; font-weight: 550; background: #f7f8f9; white-space: nowrap; }
 td, th { padding: 12px 10px; border-bottom: 1px solid #e6e9ec; font-variant-numeric: tabular-nums; }
 tbody tr:last-child td { border-bottom: 0; }
+tbody tr { background: #fff; }
+tbody tr:nth-child(even) { background: #edf1f4; }
+tbody td, tbody th { background: transparent; }
 tr.ranking-self { font-weight: 700; }
-tr.ranking-baseline { background: #f0f1f2; }
+.comparison-select { width: 80px; text-align: center; }
+.comparison-select input { width: 17px; height: 17px; margin: 0; padding: 0; vertical-align: middle; cursor: pointer; }
+.participant-label { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.participant-label i { flex: 0 0 9px; width: 9px; height: 9px; border-radius: 50%; }
 .footnote { font-size: .79rem; margin-top: 14px; }
 .journal-controls, .journal-pagination { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 16px 0; font-size: .85rem; }
 .journal-controls label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
@@ -68,7 +74,7 @@ tr.ranking-baseline { background: #f0f1f2; }
 .decision-table .decision-group-start { border-left: 2px solid #dce1e5; }
 .decision-table .decision-date { white-space: nowrap; }
 .decision-table thead .decision-date { vertical-align: middle; border-bottom: 2px solid #bfc9d1; }
-.decision-table tbody .decision-date { background: white; color: #24313d; font-weight: 400; }
+.decision-table tbody .decision-date { background: transparent; color: #24313d; font-weight: 400; }
 .decision-table tbody tr:last-child th { border-bottom: 0; }
 .decision-table time span { display: block; }
 .decision-table .decision-demand { text-align: center; font-weight: 600; white-space: nowrap; }

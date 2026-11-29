@@ -10,6 +10,7 @@ const URLS = {
   market: ROOT + "docs/data/market.json",
   holdings: ROOT + "traders/molivier/holdings.json",
   ranking: ROOT + "docs/data/leaderboard.json",
+  rankingHistory: TRACKING_ROOT + "ranking_history.json",
   history: TRACKING_ROOT + "portfolio_history.json",
   decisions: TRACKING_ROOT + "decision_log.json",
   config: TRACKING_ROOT + "strategy.json",
@@ -42,7 +43,34 @@ let selectedProduct = "A";
 let decisionPage = 1;
 const DECISIONS_PER_PAGE = 15;
 const DECISION_PRODUCTS = ["A", "B", "C"];
+const PERFORMANCE_SELECTION_KEY = "ensim-performance-participants";
+let selectedParticipants = loadPerformanceSelection();
 const chartViews = Object.fromEntries(["price-chart", "performance-chart", "risk-chart"].map(id => [id, { span: 1, end: 1 }]));
+
+function loadPerformanceSelection() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(PERFORMANCE_SELECTION_KEY));
+    if (Array.isArray(saved) && saved.every(id => typeof id === "string")) return new Set(saved);
+  } catch (_) { /* Storage can be unavailable in private browsing. */ }
+  return new Set(["molivier", ...BASELINES.map(item => item.key)]);
+}
+
+function savePerformanceSelection() {
+  try { localStorage.setItem(PERFORMANCE_SELECTION_KEY, JSON.stringify([...selectedParticipants])); }
+  catch (_) { /* Selection remains usable without persistent storage. */ }
+}
+
+function participantLabel(participant) {
+  return BASELINES.find(item => item.key === participant.id)?.label || participant.name || participant.id;
+}
+
+function participantColor(id) {
+  if (id === "molivier") return "#315c86";
+  const baseline = BASELINES.find(item => item.key === id);
+  if (baseline) return baseline.color;
+  const hash = [...id].reduce((value, letter) => (value * 31 + letter.charCodeAt(0)) >>> 0, 0);
+  return `hsl(${Math.round(hash * 137.508 % 360)}, 55%, 37%)`;
+}
 
 function chartControls(id, start, end, total) {
   const count = end - start;
@@ -492,6 +520,89 @@ function renderPrices() {
   $("market-time").textContent = `Dernier prix : ${date(market.history.at(-1)?.timestamp)} (heure de Paris). ${market.history.length} observations. La zone de prix seule ne détermine pas la quantité à demander : celle-ci dépend du portefeuille.`;
 }
 
+function renderRanking() {
+  $("comparison").replaceChildren();
+  const participants = state.ranking?.leaderboard;
+  if (!participants?.length) {
+    emptyTable("comparison", 5, "Classement officiel indisponible ou vide.");
+    return;
+  }
+  const active = new Set(participants.map(row => row.id));
+  const removed = [...selectedParticipants].filter(id => !active.has(id));
+  removed.forEach(id => selectedParticipants.delete(id));
+  if (removed.length) savePerformanceSelection();
+  participants.forEach((participant, index) => {
+    const name = participantLabel(participant), color = participantColor(participant.id);
+    const type = participant.id === "molivier" ? "Mon portefeuille" : participant.baseline ? "Référence" : "Participant";
+    const row = tableRow($("comparison"), [String(index + 1), name, number(participant.total_value), type]);
+    row.dataset.participant = participant.id;
+    const choice = element("td", undefined, "comparison-select");
+    const checkbox = element("input");
+    checkbox.type = "checkbox";
+    checkbox.id = `performance-choice-${index}`;
+    checkbox.dataset.participant = participant.id;
+    checkbox.checked = selectedParticipants.has(participant.id);
+    checkbox.style.accentColor = color;
+    checkbox.setAttribute("aria-label", `Afficher ${name} dans le graphique`);
+    choice.append(checkbox);
+    row.prepend(choice);
+    const label = element("label", undefined, "participant-label");
+    label.htmlFor = checkbox.id;
+    const swatch = element("i");
+    swatch.style.background = color;
+    label.append(swatch, document.createTextNode(name));
+    row.cells[2].replaceChildren(label);
+    if (participant.id === "molivier") row.classList.add("ranking-self");
+    if (participant.baseline) row.classList.add("ranking-baseline");
+  });
+}
+
+function renderPerformance() {
+  const participants = state.ranking?.leaderboard;
+  if (!participants) {
+    emptyChart("performance-chart", "Le classement officiel est nécessaire pour sélectionner les participants.");
+    $("performance-legend").replaceChildren();
+    $("performance-note").textContent = "Classement temporairement indisponible.";
+    return;
+  }
+  const series = participants.filter(row => selectedParticipants.has(row.id)).map(row => ({
+    id: row.id, key: `participant:${row.id}`, label: participantLabel(row), color: participantColor(row.id),
+  }));
+  legend("performance-legend", series);
+  if (!series.length) {
+    emptyChart("performance-chart", "Coche un participant ou une baseline dans le classement pour afficher son portefeuille.");
+    $("performance-note").textContent = "Les courbes affichent les valeurs réelles des portefeuilles, sans mise à l’échelle.";
+    return;
+  }
+  const timeline = new Map();
+  function record(timestamp, values = {}) {
+    const instant = Date.parse(timestamp);
+    if (!Number.isFinite(instant)) return;
+    const point = timeline.get(instant) || { timestamp: new Date(instant).toISOString() };
+    series.forEach(item => {
+      if (Number.isFinite(values[item.id]) && values[item.id] >= 0) point[item.key] = values[item.id];
+    });
+    timeline.set(instant, point);
+  }
+  (state.rankingHistory?.snapshots ?? []).forEach(row => record(row.timestamp, row.values));
+  // Preserve explicit gaps if an official market tick has no recorded ranking.
+  (state.market?.history ?? []).forEach(row => record(row.timestamp));
+  record(state.ranking.generated_at, Object.fromEntries(participants.map(row => [row.id, row.total_value])));
+  const all = [...timeline.values()].sort((a, b) => Date.parse(a.timestamp) - Date.parse(b.timestamp));
+  const observed = point => series.some(item => Number.isFinite(point[item.key]));
+  const start = all.findIndex(observed), end = all.findLastIndex(observed);
+  const points = start >= 0 ? all.slice(start, end + 1) : [];
+  const observations = points.filter(observed);
+  if (observations.length < 2) {
+    emptyChart("performance-chart", "Deux classements enregistrés sont nécessaires pour tracer les portefeuilles sélectionnés.");
+  } else {
+    chart("performance-chart", points, series, "Évolution de la valeur réelle des portefeuilles sélectionnés");
+  }
+  $("performance-note").textContent = observations.length
+    ? `Valeurs officielles du ${date(observations[0].timestamp)} au ${date(observations.at(-1).timestamp)} : ${observations.length} dates pour la sélection. Chaque portefeuille commence à sa première présence au classement. Les données absentes restent des interruptions de courbe.`
+    : "Historique officiel des portefeuilles temporairement indisponible.";
+}
+
 function renderPortfolio() {
   const lastPrices = state.market?.history.at(-1);
   const holdings = state.holdings;
@@ -509,16 +620,7 @@ function renderPortfolio() {
     tableRow($("holdings"), ["Cash", "—", number(holdings.money), currentValue > 0 ? percent(holdings.money / currentValue * 100) : "—"]);
   } else emptyTable("holdings", 4, "En attente du portefeuille et des prix officiels.");
 
-  $("comparison").replaceChildren();
-  if (!state.ranking?.leaderboard?.length) {
-    emptyTable("comparison", 4, "Classement officiel indisponible ou vide.");
-  } else state.ranking.leaderboard.forEach((row, index) => {
-    const name = row.name || row.id || "Participant sans nom";
-    const type = row.id === "molivier" ? "Mon portefeuille" : row.baseline ? "Référence" : "Participant";
-    const element = tableRow($("comparison"), [String(index + 1), name, number(row.total_value), type]);
-    if (row.id === "molivier") element.classList.add("ranking-self");
-    if (row.baseline) element.classList.add("ranking-baseline");
-  });
+  renderRanking();
 
   const snapshots = state.history?.snapshots ?? [];
   $("return").textContent = "—";
@@ -538,21 +640,7 @@ function renderPortfolio() {
     $("risk-note").textContent = `Suivi enregistré du ${date(snapshots[0].market_timestamp)} au ${date(snapshots.at(-1).market_timestamp)} : ${snapshots.length} observations. Rendement et risque portent sur ce suivi, pas sur la période entière du marché.`;
   }
 
-  // Start all four curves on the same first observation with complete values.
-  const commonStart = snapshots.findIndex(row => row.total_value > 0 && BASELINES.every(b => row.baselines?.[b.key] > 0));
-  const common = commonStart >= 0 ? snapshots.slice(commonStart) : [];
-  const series = [{ key: "portfolio", label: "Mon portefeuille", color: "#315c86" }, ...BASELINES];
-  if (common.length < 2) {
-    emptyChart("performance-chart", "Les courbes apparaîtront après deux enregistrements réels avec les trois références officielles.");
-    $("performance-legend").replaceChildren();
-  } else {
-    const first = common[0];
-    const points = common.map(row => ({ timestamp: row.market_timestamp, portfolio: row.total_value / first.total_value * 100,
-      ...Object.fromEntries(BASELINES.map(b => [b.key, Number.isFinite(row.baselines?.[b.key]) ? row.baselines[b.key] / first.baselines[b.key] * 100 : null])) }));
-    chart("performance-chart", points, series, "Performance comparée du portefeuille et des trois références, base 100");
-    legend("performance-legend", series);
-  }
-  $("performance-note").textContent = `Classement officiel : ${date(state.ranking?.generated_at)}. L’historique est enregistré par le script et GitHub Actions, même lorsque cette page est fermée. Les valeurs manquantes ne sont pas interpolées.`;
+  renderPerformance();
 }
 
 function renderDecisions() {
@@ -661,7 +749,8 @@ async function refresh() {
     state.holdings = null;
     messages.push(failed("holdings").reason?.status === 404 ? "Ton portefeuille n’est pas encore disponible (404). Les prix et le classement restent consultables." : "Portefeuille indisponible : vérifier le flux officiel ou réessayer.");
   }
-  if (!Array.isArray(state.ranking?.leaderboard) || state.ranking.leaderboard.some(row => !row || typeof row !== "object")) { state.ranking = null; messages.push("Classement officiel indisponible."); }
+  if (!Array.isArray(state.ranking?.leaderboard) || !Number.isFinite(Date.parse(state.ranking?.generated_at)) || state.ranking.leaderboard.some(row => !row || typeof row.id !== "string" || !row.id || !Number.isFinite(row.total_value) || row.total_value < 0) || new Set(state.ranking.leaderboard.map(row => row.id)).size !== state.ranking.leaderboard.length) { state.ranking = null; messages.push("Classement officiel indisponible."); }
+  if (!Array.isArray(state.rankingHistory?.snapshots) || state.rankingHistory.snapshots.some(row => !row || !Number.isFinite(Date.parse(row.timestamp)) || !row.values || typeof row.values !== "object" || Object.values(row.values).some(value => !Number.isFinite(value) || value < 0))) { state.rankingHistory = null; messages.push("Historique des participants indisponible."); }
   if (!Array.isArray(state.history?.snapshots) || state.history.snapshots.some(row => !row || !Number.isFinite(row.total_value) || row.total_value < 0 || !Number.isFinite(Date.parse(row.market_timestamp)))) { state.history = null; messages.push("Historique de suivi indisponible ou invalide."); }
   if (!Array.isArray(state.decisions?.decisions) || state.decisions.decisions.some(row => !row || !row.signals || Object.values(row.signals).some(value => !Number.isFinite(value)))) { state.decisions = null; messages.push("Journal des décisions indisponible."); }
   const fixedThresholds = Number.isFinite(state.config?.a_entry_price) && Number.isFinite(state.config?.a_exit_price) && state.config.a_entry_price > 0 && state.config.a_entry_price < state.config.a_exit_price;
@@ -688,6 +777,16 @@ $("decision-product").addEventListener("change", () => { decisionPage = 1; rende
 $("decision-sort").addEventListener("change", () => { decisionPage = 1; renderDecisions(); });
 $("decision-prev").addEventListener("click", () => { decisionPage--; renderDecisions(); });
 $("decision-next").addEventListener("click", () => { decisionPage++; renderDecisions(); });
+$("comparison").addEventListener("change", event => {
+  const checkbox = event.target;
+  if (checkbox.type !== "checkbox" || !checkbox.dataset.participant) return;
+  if (checkbox.checked) selectedParticipants.add(checkbox.dataset.participant);
+  else selectedParticipants.delete(checkbox.dataset.participant);
+  savePerformanceSelection();
+  chartViews["performance-chart"].span = 1;
+  chartViews["performance-chart"].end = 1;
+  renderPerformance();
+});
 refresh();
 setInterval(refresh, 5 * 60 * 1000);
 let resizeTimer;

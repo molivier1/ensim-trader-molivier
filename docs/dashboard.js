@@ -167,7 +167,6 @@ function chart(id, points, series, title, unit = "") {
   const x = timestamp => end === start ? (left + right) / 2 : left + (Date.parse(timestamp) - start) / (end - start) * (right - left);
   const y = value => bottom - (value - low) / (high - low) * (bottom - top);
   const svg = svgNode("svg", { viewBox: `0 0 ${width} ${height}`, role: "img", "aria-label": title });
-  svg.append(svgNode("title", {}, title));
   for (let i = 0; i <= 4; i++) {
     const value = low + (high - low) * i / 4;
     svg.append(svgNode("line", { x1: left, x2: right, y1: y(value), y2: y(value), stroke: "#e4e9ed" }));
@@ -183,7 +182,6 @@ function chart(id, points, series, title, unit = "") {
       active = true;
     });
     const line = svgNode("path", { d: path, fill: "none", stroke: item.color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-dasharray": item.dashed ? "6 4" : "none" });
-    line.append(svgNode("title", {}, item.label));
     svg.append(line);
     const last = valid.at(-1);
     if (Number.isFinite(last[item.key])) svg.append(svgNode("circle", { cx: x(last.timestamp), cy: y(last[item.key]), r: 3, fill: item.color }));
@@ -312,7 +310,6 @@ function priceChart(points, projection, series, title, thresholdModel = null) {
   low = Math.max(0, low - padding); high += padding;
   const y = value => bottom - (value - low) / (high - low) * (bottom - top);
   const svg = svgNode("svg", { viewBox: `0 0 ${width} ${height}`, role: "img", "aria-label": title });
-  svg.append(svgNode("title", {}, title));
   const boundaryIndex = historic.length - 1;
   if (projection && end - 1 > boundaryIndex) {
     const startShade = x(Math.max(start, boundaryIndex));

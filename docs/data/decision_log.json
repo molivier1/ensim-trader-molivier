@@ -531,6 +531,20 @@
         "B": "B : zone haute (seuil 12.4852), vendre progressivement toute la position.",
         "C": "C : zone basse (seuil 0.9597), acheter jusqu’à 500 unités."
       }
+    },
+    {
+      "updated_at": "2026-11-29T12:24:24Z",
+      "market_timestamp": "2026-11-29T11:20:30Z",
+      "signals": {
+        "A": -1.0,
+        "B": -1.0,
+        "C": 1.0
+      },
+      "reasons": {
+        "A": "A : pic estimé dans 4 ticks, vente progressive.",
+        "B": "B : zone haute (seuil 12.4972), vendre progressivement toute la position.",
+        "C": "C : zone basse (seuil 0.9556), acheter jusqu’à 500 unités."
+      }
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-11-29T03:11:59Z",
-  "latest_timestamp": "2026-11-29T02:53:57Z",
+  "generated_at": "2026-11-29T12:24:25Z",
+  "latest_timestamp": "2026-11-29T11:20:30Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -15,18 +15,8 @@
       "baseline": false
     },
     {
-      "id": "salmazaime",
-      "name": "Salma Zaime",
-      "baseline": false
-    },
-    {
       "id": "joel",
       "name": "Joel Tchinda Tapa",
-      "baseline": false
-    },
-    {
-      "id": "molivier",
-      "name": "Mateo Olivier",
       "baseline": false
     },
     {
@@ -35,13 +25,23 @@
       "baseline": false
     },
     {
-      "id": "random_trader",
-      "name": "random_trader",
-      "baseline": true
+      "id": "salmazaime",
+      "name": "Salma Zaime",
+      "baseline": false
     },
     {
-      "id": "e2606220",
-      "name": "Oumayma Brahmi",
+      "id": "molivier",
+      "name": "Mateo Olivier",
+      "baseline": false
+    },
+    {
+      "id": "paul_transon",
+      "name": "Paul Transon",
+      "baseline": false
+    },
+    {
+      "id": "hendzormati",
+      "name": "Hend Zormati",
       "baseline": false
     },
     {
@@ -50,13 +50,8 @@
       "baseline": false
     },
     {
-      "id": "eric-lefebvre",
-      "name": "Eric Lefebvre",
-      "baseline": false
-    },
-    {
-      "id": "hendzormati",
-      "name": "Hend Zormati",
+      "id": "franck",
+      "name": "Franck Nana Talom",
       "baseline": false
     },
     {
@@ -70,9 +65,14 @@
       "baseline": false
     },
     {
-      "id": "franck",
-      "name": "Franck Nana Talom",
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
       "baseline": false
+    },
+    {
+      "id": "random_trader",
+      "name": "random_trader",
+      "baseline": true
     },
     {
       "id": "random_buyer",
@@ -80,18 +80,18 @@
       "baseline": true
     },
     {
-      "id": "paul_transon",
-      "name": "Paul Transon",
-      "baseline": false
-    },
-    {
       "id": "warren",
       "name": "Warren Samir Betchem Ngon",
       "baseline": false
     },
     {
-      "id": "lodesthard",
-      "name": "Gabriel Brault",
+      "id": "e2606220",
+      "name": "Oumayma Brahmi",
+      "baseline": false
+    },
+    {
+      "id": "eric-lefebvre",
+      "name": "Eric Lefebvre",
       "baseline": false
     },
     {
@@ -4869,6 +4869,32 @@
         "random_seller": 18005.8
       },
       "tick": 392
+    },
+    {
+      "timestamp": "2026-11-29T11:20:30Z",
+      "values": {
+        "taharachedi": 22463.99,
+        "gaspard": 21328.55,
+        "joel": 20570.81,
+        "ismail_achibat": 20522.69,
+        "salmazaime": 20408.92,
+        "molivier": 20329.87,
+        "paul_transon": 20178.89,
+        "hendzormati": 20174.04,
+        "mayahamdy": 20169.38,
+        "franck": 20159.69,
+        "aziz": 20154.52,
+        "clement": 20135.37,
+        "lodesthard": 20133.93,
+        "random_trader": 20133.37,
+        "random_buyer": 20112.69,
+        "warren": 20088.04,
+        "e2606220": 20047.47,
+        "eric-lefebvre": 19996.22,
+        "tester": 18907.83,
+        "random_seller": 18005.8
+      },
+      "tick": 393
     }
   ]
 }

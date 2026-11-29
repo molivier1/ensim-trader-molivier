@@ -182,8 +182,10 @@ function solveSystem(matrix, vector) {
 
 // Fit a sinusoid plus a linear trend in tick space, selecting the period
 // that best fits the latest observations. This is not the market's model.
-function fitCycle(prices, window = 240, minObservations = 160) {
-  const recent = prices.slice(-window);
+function fitCycle(prices, window = 240, minObservations = 160, scale = "linear") {
+  const observed = prices.slice(-window);
+  if (scale === "log" && observed.some(price => !Number.isFinite(price) || price <= 0)) return null;
+  const recent = scale === "log" ? observed.map(Math.log) : observed;
   const n = recent.length;
   if (n < minObservations) return null;
   let best = null;
@@ -200,18 +202,20 @@ function fitCycle(prices, window = 240, minObservations = 160) {
     });
     const coefficients = solveSystem(matrix, vector);
     if (!coefficients) continue;
-    const predict = i => features(i).reduce((sum, value, j) => sum + value * coefficients[j], 0);
-    const error = recent.reduce((sum, price, i) => sum + (price - predict(i)) ** 2, 0);
+    const predictLinear = i => features(i).reduce((sum, value, j) => sum + value * coefficients[j], 0);
+    const predict = i => scale === "log" ? Math.exp(predictLinear(i)) : predictLinear(i);
+    const error = recent.reduce((sum, price, i) => sum + (price - predictLinear(i)) ** 2, 0);
     if (!best || error < best.error) best = { period, error, predict, coefficients };
   }
-  return best ? { ...best, observations: n, current: recent.at(-1) } : null;
+  return best ? { ...best, observations: n, current: observed.at(-1), scale } : null;
 }
 
-function cycleProjection(prices, horizon = 20, fitted = null) {
-  const fit = fitted ?? fitCycle(prices);
+function cycleProjection(prices, horizon = 20, fitted = null, scale = "linear") {
+  const fit = fitted ?? fitCycle(prices, 240, 160, scale);
   if (!fit) return null;
   const n = fit.observations, anchor = fit.predict(n - 1);
-  return { period: fit.period, values: Array.from({ length: horizon }, (_, i) => Math.max(0.01, fit.current + fit.predict(n + i) - anchor)) };
+  return { period: fit.period, scale: fit.scale, values: Array.from({ length: horizon }, (_, i) =>
+    fit.scale === "log" ? fit.predict(n + i) : Math.max(0.01, fit.current + fit.predict(n + i) - anchor)) };
 }
 
 function validCycleConfig(product) {
@@ -219,6 +223,7 @@ function validCycleConfig(product) {
   return config?.[`${prefix}_mode`] === "cycle"
     && Number.isInteger(config[`${prefix}_target_units`]) && config[`${prefix}_target_units`] > 0
     && Number.isFinite(config[`${prefix}_threshold_fraction`]) && config[`${prefix}_threshold_fraction`] > 0 && config[`${prefix}_threshold_fraction`] < 1
+    && (config[`${prefix}_cycle_scale`] === undefined || ["linear", "log"].includes(config[`${prefix}_cycle_scale`]))
     && Number.isInteger(config[`${prefix}_cycle_window`]) && Number.isInteger(config[`${prefix}_cycle_min_observations`])
     && config[`${prefix}_cycle_min_observations`] >= 160 && config[`${prefix}_cycle_window`] >= config[`${prefix}_cycle_min_observations`];
 }
@@ -227,14 +232,30 @@ function cycleThresholds(prices, product) {
   const config = state.config;
   if (!validCycleConfig(product)) return null;
   const prefix = product.toLowerCase(), fraction = config[`${prefix}_threshold_fraction`];
-  const fit = fitCycle(prices, config[`${prefix}_cycle_window`], config[`${prefix}_cycle_min_observations`]);
+  const scale = config[`${prefix}_cycle_scale`] ?? "linear";
+  const fit = fitCycle(prices, config[`${prefix}_cycle_window`], config[`${prefix}_cycle_min_observations`], scale);
   if (!fit) return null;
-  const c = fit.coefficients, center = c[0] + c[1], amplitude = Math.hypot(c[2], c[3]);
+  const c = fit.coefficients, rate = c[1] / (fit.observations - 1);
+  let center = c[0] + c[1], amplitude = Math.hypot(c[2], c[3]);
   const mean = prices.slice(-fit.observations).reduce((sum, price) => sum + price, 0) / fit.observations;
-  if (amplitude < Math.max(Math.abs(mean) * 0.0001, 1e-8)) return null;
+  if (amplitude < (scale === "log" ? 0.0001 : Math.max(Math.abs(mean) * 0.0001, 1e-8))) return null;
+  if (scale === "log") {
+    const lower = Math.exp(center - amplitude), upper = Math.exp(center + amplitude);
+    center = (lower + upper) / 2;
+    amplitude = (upper - lower) / 2;
+  }
   return { low: center - fraction * amplitude,
     high: center + fraction * amplitude,
-    slope: c[1] / (fit.observations - 1), observations: fit.observations, fit };
+    slope: scale === "log" ? center * Math.expm1(rate) : rate,
+    rate, scale, observations: fit.observations, fit };
+}
+
+function cycleThresholdAt(model, offset) {
+  if (model.scale === "log") {
+    const factor = Math.exp(model.rate * offset);
+    return { low: model.low * factor, high: model.high * factor };
+  }
+  return { low: model.low + model.slope * offset, high: model.high + model.slope * offset };
 }
 
 // Keep projections on a tick axis: the market does not promise a future time.
@@ -245,10 +266,7 @@ function priceChart(points, projection, series, title, thresholdModel = null) {
   const future = projection ? projection.values.map((forecast, i) => ({
     forecast, futureTick: i + 1, tick: historic.at(-1).tick + i + 1, tickIndex: historic.length + i,
     ...(selectedProduct === "A" && fixedThresholds ? { low: state.config.a_entry_price, high: state.config.a_exit_price } : {}),
-    ...(thresholdModel ? {
-      low: thresholdModel.low + thresholdModel.slope * (i + 1),
-      high: thresholdModel.high + thresholdModel.slope * (i + 1),
-    } : {}),
+    ...(thresholdModel ? cycleThresholdAt(thresholdModel, i + 1) : {}),
   })) : [];
   const all = [...historic, ...future];
   const { visible: pointsInView, start, end } = visiblePoints("price-chart", all);
@@ -261,7 +279,7 @@ function priceChart(points, projection, series, title, thresholdModel = null) {
   if (!allValues.length) { emptyChart("price-chart", "Aucune valeur disponible sur cette période."); return; }
   let low = Math.min(...allValues), high = Math.max(...allValues);
   const padding = (high - low || Math.abs(high) || 1) * 0.1;
-  low -= padding; high += padding;
+  low = Math.max(0, low - padding); high += padding;
   const y = value => bottom - (value - low) / (high - low) * (bottom - top);
   const svg = svgNode("svg", { viewBox: `0 0 ${width} ${height}`, role: "img", "aria-label": title });
   svg.append(svgNode("title", {}, title));
@@ -401,7 +419,7 @@ function indicator(rows, product, index = rows.length - 1, thresholdModels = {})
     if (state.config[`${prefix}_mode`] === "cycle") {
       if (!model || index < rows.length - model.observations) return { price, low: null, high: null, zone: "Cycle non estimable : conserver" };
       const offset = index - (rows.length - 1);
-      const low = model.low + model.slope * offset, high = model.high + model.slope * offset;
+      const { low, high } = cycleThresholdAt(model, offset);
       const zone = price >= high ? "Zone haute : vendre toute la position" : price <= low
         ? `Zone basse : viser ${number(state.config[`${prefix}_target_units`])} unités au maximum` : "Entre les seuils : conserver";
       return { price, low, high, zone };
@@ -462,11 +480,12 @@ function renderPrices() {
   const requestedHorizon = Number($("projection-horizon").value);
   const horizon = Number.isFinite(requestedHorizon) && requestedHorizon >= 1 ? Math.min(200, Math.floor(requestedHorizon)) : 20;
   $("projection-horizon").value = String(horizon);
-  const projection = cycleProjection(market.history.map(row => row[selectedProduct]), horizon, selectedModel?.fit);
+  const scale = state.config?.[`${selectedProduct.toLowerCase()}_cycle_scale`] ?? "linear";
+  const projection = cycleProjection(market.history.map(row => row[selectedProduct]), horizon, selectedModel?.fit, scale);
   priceChart(count ? points.slice(-count) : points, projection, series, "Prix observés et cycle estimé du produit " + selectedProduct, selectedModel);
   legend("price-legend", projection ? [...series, { key: "forecast", label: `Estimation (+${projection.values.length} ticks)`, color: "#a45e35", dashed: true }] : series);
   $("projection-note").textContent = projection
-    ? `Après la ligne verticale : estimation sur ${projection.values.length} ticks, issue d’une sinusoïde et d’une tendance ajustées aux 240 derniers prix au maximum (cycle estimé : ${projection.period} ticks). Les ticks sont régulièrement espacés sur le graphique, sans estimer leur heure réelle. L’évolution et les sommets futurs restent incertains.`
+    ? `Après la ligne verticale : estimation sur ${projection.values.length} ticks. Le modèle ajuste ${projection.scale === "log" ? "un cycle sur les logarithmes des prix, avec une tendance et une amplitude proportionnelles au prix" : "une sinusoïde et une tendance linéaire"} aux 240 derniers prix au maximum (cycle estimé : ${projection.period} ticks). Les ticks sont régulièrement espacés sur le graphique, sans estimer leur heure réelle. L’évolution et les sommets futurs restent incertains.`
     : "La projection nécessite au moins 160 observations. Les ticks sont régulièrement espacés sur le graphique.";
   if (selectedModel) $("projection-note").textContent += ` Les seuils ${selectedProduct} suivent la tendance du modèle actuel, à ±${number(state.config[`${selectedProduct.toLowerCase()}_threshold_fraction`] * 100)} % de son amplitude. Ils sont représentés sur les ${selectedModel.observations} derniers ticks utilisés pour l’ajustement ; leur prolongement futur est estimé.`;
   $("market-time").textContent = `Dernier prix : ${date(market.history.at(-1)?.timestamp)} (heure de Paris). ${market.history.length} observations. La zone de prix seule ne détermine pas la quantité à demander : celle-ci dépend du portefeuille.`;

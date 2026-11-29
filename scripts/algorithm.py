@@ -19,6 +19,7 @@ B_TARGET_UNITS = 1000
 B_THRESHOLD_FRACTION = 0.60
 C_TARGET_UNITS = 500
 C_THRESHOLD_FRACTION = 0.60
+C_CYCLE_SCALE = "log"
 CYCLE_WINDOW = 240
 CYCLE_MIN_OBSERVATIONS = 160
 POST_PEAK_TICKS = 5
@@ -52,12 +53,16 @@ def solve_system(matrix, vector):
                 rows[row][j] -= factor * rows[column][j]
     return [row[4] for row in rows]
 
-def fit_cycle(prices):
+def fit_cycle(prices, scale="linear"):
     """Fit a sinusoid plus linear trend to the latest observed ticks."""
     recent = prices[-CYCLE_WINDOW:]
     n = len(recent)
     if n < CYCLE_MIN_OBSERVATIONS:
         return None
+    if scale == "log":
+        if any(price <= 0 or not math.isfinite(price) for price in recent):
+            return None
+        recent = [math.log(price) for price in recent]
     best = None
     for period in range(12, min(160, int(n * 0.6)) + 1):
         matrix = [[0.0] * 4 for _ in range(4)]
@@ -81,23 +86,32 @@ def fit_cycle(prices):
     if best is None:
         return None
     _, period, c = best
-    if math.hypot(c[2], c[3]) < max(abs(sum(recent) / n) * 0.0001, 1e-8):
+    min_amplitude = 0.0001 if scale == "log" else max(abs(sum(recent) / n) * 0.0001, 1e-8)
+    if math.hypot(c[2], c[3]) < min_amplitude:
         return None
-    return {"period": period, "coefficients": c, "observations": n}
+    return {"period": period, "coefficients": c, "observations": n, "scale": scale}
 
 
-def estimate_cycle_thresholds(prices, threshold_fraction):
-    cycle = fit_cycle(prices)
+def estimate_cycle_thresholds(prices, threshold_fraction, scale="linear"):
+    cycle = fit_cycle(prices, scale)
     if cycle is None:
         return None
     c = cycle["coefficients"]
     center = c[0] + c[1]
     amplitude = math.hypot(c[2], c[3])
-    return {"low": center - threshold_fraction * amplitude,
+    rate = c[1] / (cycle["observations"] - 1)
+    if scale == "log":
+        lower = math.exp(center - amplitude)
+        upper = math.exp(center + amplitude)
+        center, amplitude = (lower + upper) / 2, (upper - lower) / 2
+    result = {"low": center - threshold_fraction * amplitude,
             "high": center + threshold_fraction * amplitude,
             "center": center, "amplitude": amplitude,
-            "slope": c[1] / (cycle["observations"] - 1),
+            "slope": center * math.expm1(rate) if scale == "log" else rate,
             "period": cycle["period"], "observations": cycle["observations"]}
+    if scale == "log":
+        result.update({"scale": scale, "rate": rate})
+    return result
 
 
 def estimate_b_thresholds(prices):
@@ -105,7 +119,7 @@ def estimate_b_thresholds(prices):
 
 
 def estimate_c_thresholds(prices):
-    return estimate_cycle_thresholds(prices, C_THRESHOLD_FRACTION)
+    return estimate_cycle_thresholds(prices, C_THRESHOLD_FRACTION, C_CYCLE_SCALE)
 
 
 def estimate_peak_timing(prices):
@@ -241,6 +255,7 @@ def save_dashboard_data(market, holdings, decision, reasons):
                "b_cycle_window": CYCLE_WINDOW, "b_cycle_min_observations": CYCLE_MIN_OBSERVATIONS,
                "c_mode": "cycle", "c_target_units": C_TARGET_UNITS,
                "c_threshold_fraction": C_THRESHOLD_FRACTION,
+               "c_cycle_scale": C_CYCLE_SCALE,
                "c_cycle_window": CYCLE_WINDOW, "c_cycle_min_observations": CYCLE_MIN_OBSERVATIONS,
                "reserve": MIN_MONEY_RESERVE})
     decisions = read_records("decision_log.json", "decisions")

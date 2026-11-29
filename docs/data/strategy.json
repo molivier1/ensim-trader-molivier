@@ -11,6 +11,7 @@
   "c_mode": "cycle",
   "c_target_units": 500,
   "c_threshold_fraction": 0.6,
+  "c_cycle_scale": "log",
   "c_cycle_window": 240,
   "c_cycle_min_observations": 160,
   "reserve": 50

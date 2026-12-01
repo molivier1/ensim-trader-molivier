@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-01T04:05:24Z",
-  "latest_timestamp": "2026-11-30T23:52:04Z",
+  "generated_at": "2026-12-01T14:15:49Z",
+  "latest_timestamp": "2026-12-01T13:33:32Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -25,23 +25,8 @@
       "baseline": false
     },
     {
-      "id": "ismail_achibat",
-      "name": "Ismail Achibat",
-      "baseline": false
-    },
-    {
-      "id": "lodesthard",
-      "name": "Gabriel Brault",
-      "baseline": false
-    },
-    {
       "id": "molivier",
       "name": "Mateo Olivier",
-      "baseline": false
-    },
-    {
-      "id": "paul_transon",
-      "name": "Paul Transon",
       "baseline": false
     },
     {
@@ -50,38 +35,23 @@
       "baseline": false
     },
     {
-      "id": "random_trader",
-      "name": "random_trader",
-      "baseline": true
+      "id": "eric-lefebvre",
+      "name": "Eric Lefebvre",
+      "baseline": false
+    },
+    {
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
+      "baseline": false
+    },
+    {
+      "id": "paul_transon",
+      "name": "Paul Transon",
+      "baseline": false
     },
     {
       "id": "franck",
       "name": "Franck Nana Talom",
-      "baseline": false
-    },
-    {
-      "id": "hendzormati",
-      "name": "Hend Zormati",
-      "baseline": false
-    },
-    {
-      "id": "omar-elmoujahid",
-      "name": "Omar El-Moujahid",
-      "baseline": false
-    },
-    {
-      "id": "adamhassen",
-      "name": "Adam Hassen",
-      "baseline": false
-    },
-    {
-      "id": "random_buyer",
-      "name": "random_buyer",
-      "baseline": true
-    },
-    {
-      "id": "eric-lefebvre",
-      "name": "Eric Lefebvre",
       "baseline": false
     },
     {
@@ -95,13 +65,43 @@
       "baseline": false
     },
     {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
+      "id": "random_trader",
+      "name": "random_trader",
+      "baseline": true
+    },
+    {
+      "id": "adamhassen",
+      "name": "Adam Hassen",
       "baseline": false
+    },
+    {
+      "id": "omar-elmoujahid",
+      "name": "Omar El-Moujahid",
+      "baseline": false
+    },
+    {
+      "id": "ismail_achibat",
+      "name": "Ismail Achibat",
+      "baseline": false
+    },
+    {
+      "id": "hendzormati",
+      "name": "Hend Zormati",
+      "baseline": false
+    },
+    {
+      "id": "random_buyer",
+      "name": "random_buyer",
+      "baseline": true
     },
     {
       "id": "warren",
       "name": "Warren Samir Betchem Ngon",
+      "baseline": false
+    },
+    {
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
       "baseline": false
     },
     {
@@ -5047,6 +5047,35 @@
         "random_seller": 18005.8
       },
       "tick": 398
+    },
+    {
+      "timestamp": "2026-12-01T13:33:32Z",
+      "values": {
+        "taharachedi": 22451.71,
+        "gaspard": 21780.62,
+        "salmazaime": 21170.92,
+        "joel": 20580.54,
+        "molivier": 20530.0,
+        "mayahamdy": 20484.72,
+        "eric-lefebvre": 20432.85,
+        "lodesthard": 20333.95,
+        "paul_transon": 20279.69,
+        "franck": 20256.22,
+        "baha_affes": 20178.95,
+        "clement": 20163.46,
+        "random_trader": 20087.17,
+        "adamhassen": 20075.22,
+        "omar-elmoujahid": 20074.56,
+        "ismail_achibat": 20057.54,
+        "hendzormati": 20022.99,
+        "random_buyer": 20008.13,
+        "warren": 19976.28,
+        "aziz": 19948.72,
+        "e2606220": 19910.43,
+        "tester": 19231.51,
+        "random_seller": 18005.8
+      },
+      "tick": 400
     }
   ]
 }

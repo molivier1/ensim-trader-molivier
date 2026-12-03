@@ -657,6 +657,20 @@
         "B": "B : zone haute (seuil 12.5824), vendre progressivement toute la position.",
         "C": "C : entre les seuils dynamiques, conserver la position."
       }
+    },
+    {
+      "updated_at": "2026-12-03T19:51:01Z",
+      "market_timestamp": "2026-12-03T15:29:27Z",
+      "signals": {
+        "A": 0.0,
+        "B": -0.0,
+        "C": 0.0
+      },
+      "reasons": {
+        "A": "A : entre les seuils, conserver la position.",
+        "B": "B : zone haute (seuil 12.5933), vendre progressivement toute la position.",
+        "C": "C : entre les seuils dynamiques, conserver la position."
+      }
     }
   ]
 }

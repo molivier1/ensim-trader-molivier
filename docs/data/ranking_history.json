@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-04T19:21:39Z",
-  "latest_timestamp": "2026-12-04T17:37:45Z",
+  "generated_at": "2026-12-05T01:59:41Z",
+  "latest_timestamp": "2026-12-05T00:27:34Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -25,23 +25,18 @@
       "baseline": false
     },
     {
-      "id": "joel",
-      "name": "Joel Tchinda Tapa",
-      "baseline": false
-    },
-    {
       "id": "molivier",
       "name": "Mateo Olivier",
       "baseline": false
     },
     {
-      "id": "eric-lefebvre",
-      "name": "Eric Lefebvre",
+      "id": "joel",
+      "name": "Joel Tchinda Tapa",
       "baseline": false
     },
     {
-      "id": "lodesthard",
-      "name": "Gabriel Brault",
+      "id": "eric-lefebvre",
+      "name": "Eric Lefebvre",
       "baseline": false
     },
     {
@@ -60,13 +55,13 @@
       "baseline": false
     },
     {
-      "id": "clement",
-      "name": "Clement Moquereau",
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
       "baseline": false
     },
     {
-      "id": "adamhassen",
-      "name": "Adam Hassen",
+      "id": "clement",
+      "name": "Clement Moquereau",
       "baseline": false
     },
     {
@@ -75,13 +70,13 @@
       "baseline": false
     },
     {
-      "id": "random_trader",
-      "name": "random_trader",
-      "baseline": true
+      "id": "adamhassen",
+      "name": "Adam Hassen",
+      "baseline": false
     },
     {
-      "id": "random_buyer",
-      "name": "random_buyer",
+      "id": "random_trader",
+      "name": "random_trader",
       "baseline": true
     },
     {
@@ -90,8 +85,8 @@
       "baseline": false
     },
     {
-      "id": "warren",
-      "name": "Warren Samir Betchem Ngon",
+      "id": "e2606220",
+      "name": "Oumayma Brahmi",
       "baseline": false
     },
     {
@@ -100,13 +95,18 @@
       "baseline": false
     },
     {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
+      "id": "random_buyer",
+      "name": "random_buyer",
+      "baseline": true
+    },
+    {
+      "id": "warren",
+      "name": "Warren Samir Betchem Ngon",
       "baseline": false
     },
     {
-      "id": "e2606220",
-      "name": "Oumayma Brahmi",
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
       "baseline": false
     },
     {
@@ -5192,6 +5192,35 @@
         "random_seller": 18005.8
       },
       "tick": 404
+    },
+    {
+      "timestamp": "2026-12-05T00:27:34Z",
+      "values": {
+        "taharachedi": 22494.14,
+        "gaspard": 21794.53,
+        "salmazaime": 21099.56,
+        "mayahamdy": 20544.49,
+        "molivier": 20503.71,
+        "joel": 20479.59,
+        "eric-lefebvre": 20385.88,
+        "paul_transon": 20211.78,
+        "franck": 20154.45,
+        "baha_affes": 20149.95,
+        "lodesthard": 20142.68,
+        "clement": 20003.0,
+        "omar-elmoujahid": 19857.28,
+        "adamhassen": 19848.99,
+        "random_trader": 19777.18,
+        "hendzormati": 19708.47,
+        "e2606220": 19700.31,
+        "ismail_achibat": 19691.88,
+        "random_buyer": 19690.94,
+        "warren": 19658.05,
+        "aziz": 19655.94,
+        "tester": 19150.02,
+        "random_seller": 18005.8
+      },
+      "tick": 405
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-06T09:16:54Z",
-  "latest_timestamp": "2026-12-06T05:14:22Z",
+  "generated_at": "2026-12-06T18:06:04Z",
+  "latest_timestamp": "2026-12-06T14:59:41Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -25,11 +25,6 @@
       "baseline": false
     },
     {
-      "id": "salmazaime",
-      "name": "Salma Zaime",
-      "baseline": false
-    },
-    {
       "id": "joel",
       "name": "Joel Tchinda Tapa",
       "baseline": false
@@ -37,6 +32,11 @@
     {
       "id": "paul_transon",
       "name": "Paul Transon",
+      "baseline": false
+    },
+    {
+      "id": "salmazaime",
+      "name": "Salma Zaime",
       "baseline": false
     },
     {
@@ -75,24 +75,24 @@
       "baseline": false
     },
     {
-      "id": "lodesthard",
-      "name": "Gabriel Brault",
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
       "baseline": false
     },
     {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
+      "id": "ismail_achibat",
+      "name": "Ismail Achibat",
+      "baseline": false
+    },
+    {
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
       "baseline": false
     },
     {
       "id": "random_trader",
       "name": "random_trader",
       "baseline": true
-    },
-    {
-      "id": "ismail_achibat",
-      "name": "Ismail Achibat",
-      "baseline": false
     },
     {
       "id": "hendzormati",
@@ -105,13 +105,13 @@
       "baseline": true
     },
     {
-      "id": "warren",
-      "name": "Warren Samir Betchem Ngon",
+      "id": "tester",
+      "name": "ENSIM tester",
       "baseline": false
     },
     {
-      "id": "tester",
-      "name": "ENSIM tester",
+      "id": "warren",
+      "name": "Warren Samir Betchem Ngon",
       "baseline": false
     },
     {
@@ -5337,6 +5337,35 @@
         "random_seller": 18005.8
       },
       "tick": 409
+    },
+    {
+      "timestamp": "2026-12-06T14:59:41Z",
+      "values": {
+        "taharachedi": 22344.8,
+        "gaspard": 21702.0,
+        "mayahamdy": 20337.47,
+        "molivier": 20277.75,
+        "joel": 20068.88,
+        "paul_transon": 19961.96,
+        "salmazaime": 19929.53,
+        "baha_affes": 19922.39,
+        "eric-lefebvre": 19726.38,
+        "franck": 19531.89,
+        "clement": 19368.57,
+        "e2606220": 19229.64,
+        "omar-elmoujahid": 19107.28,
+        "adamhassen": 18982.38,
+        "aziz": 18703.95,
+        "ismail_achibat": 18696.07,
+        "lodesthard": 18625.77,
+        "random_trader": 18609.18,
+        "hendzormati": 18539.05,
+        "random_buyer": 18412.54,
+        "tester": 18393.05,
+        "warren": 18374.14,
+        "random_seller": 18005.8
+      },
+      "tick": 410
     }
   ]
 }

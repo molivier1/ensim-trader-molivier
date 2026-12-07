@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-06T18:06:04Z",
-  "latest_timestamp": "2026-12-06T14:59:41Z",
+  "generated_at": "2026-12-07T00:30:51Z",
+  "latest_timestamp": "2026-12-06T22:18:07Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -35,13 +35,13 @@
       "baseline": false
     },
     {
-      "id": "salmazaime",
-      "name": "Salma Zaime",
+      "id": "baha_affes",
+      "name": "Baha Eddine Affes",
       "baseline": false
     },
     {
-      "id": "baha_affes",
-      "name": "Baha Eddine Affes",
+      "id": "salmazaime",
+      "name": "Salma Zaime",
       "baseline": false
     },
     {
@@ -55,13 +55,13 @@
       "baseline": false
     },
     {
-      "id": "clement",
-      "name": "Clement Moquereau",
+      "id": "e2606220",
+      "name": "Oumayma Brahmi",
       "baseline": false
     },
     {
-      "id": "e2606220",
-      "name": "Oumayma Brahmi",
+      "id": "clement",
+      "name": "Clement Moquereau",
       "baseline": false
     },
     {
@@ -75,11 +75,6 @@
       "baseline": false
     },
     {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
-      "baseline": false
-    },
-    {
       "id": "ismail_achibat",
       "name": "Ismail Achibat",
       "baseline": false
@@ -90,9 +85,9 @@
       "baseline": false
     },
     {
-      "id": "random_trader",
-      "name": "random_trader",
-      "baseline": true
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
+      "baseline": false
     },
     {
       "id": "hendzormati",
@@ -105,13 +100,18 @@
       "baseline": true
     },
     {
-      "id": "tester",
-      "name": "ENSIM tester",
+      "id": "warren",
+      "name": "Warren Samir Betchem Ngon",
       "baseline": false
     },
     {
-      "id": "warren",
-      "name": "Warren Samir Betchem Ngon",
+      "id": "random_trader",
+      "name": "random_trader",
+      "baseline": true
+    },
+    {
+      "id": "tester",
+      "name": "ENSIM tester",
       "baseline": false
     },
     {
@@ -5366,6 +5366,35 @@
         "random_seller": 18005.8
       },
       "tick": 410
+    },
+    {
+      "timestamp": "2026-12-06T22:18:07Z",
+      "values": {
+        "taharachedi": 22327.86,
+        "gaspard": 21692.77,
+        "mayahamdy": 20307.35,
+        "molivier": 20189.12,
+        "joel": 19949.96,
+        "paul_transon": 19926.55,
+        "baha_affes": 19893.79,
+        "salmazaime": 19730.2,
+        "eric-lefebvre": 19593.33,
+        "franck": 19573.89,
+        "e2606220": 19369.45,
+        "clement": 19362.92,
+        "omar-elmoujahid": 19116.46,
+        "adamhassen": 18962.98,
+        "ismail_achibat": 18829.13,
+        "lodesthard": 18627.37,
+        "aziz": 18578.2,
+        "hendzormati": 18463.95,
+        "random_buyer": 18309.49,
+        "warren": 18260.95,
+        "random_trader": 18224.48,
+        "tester": 18217.18,
+        "random_seller": 18005.8
+      },
+      "tick": 411
     }
   ]
 }

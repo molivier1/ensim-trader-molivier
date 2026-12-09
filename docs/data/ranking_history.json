@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-08T22:01:24Z",
-  "latest_timestamp": "2026-12-08T15:06:08Z",
+  "generated_at": "2026-12-09T06:59:07Z",
+  "latest_timestamp": "2026-12-09T01:34:36Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -45,13 +45,13 @@
       "baseline": false
     },
     {
-      "id": "e2606220",
-      "name": "Oumayma Brahmi",
+      "id": "eric-lefebvre",
+      "name": "Eric Lefebvre",
       "baseline": false
     },
     {
-      "id": "eric-lefebvre",
-      "name": "Eric Lefebvre",
+      "id": "e2606220",
+      "name": "Oumayma Brahmi",
       "baseline": false
     },
     {
@@ -105,14 +105,14 @@
       "baseline": false
     },
     {
-      "id": "random_buyer",
-      "name": "random_buyer",
-      "baseline": true
-    },
-    {
       "id": "warren",
       "name": "Warren Samir Betchem Ngon",
       "baseline": false
+    },
+    {
+      "id": "random_buyer",
+      "name": "random_buyer",
+      "baseline": true
     },
     {
       "id": "random_trader",
@@ -5511,6 +5511,35 @@
         "random_trader": 17399.2
       },
       "tick": 415
+    },
+    {
+      "timestamp": "2026-12-09T01:34:36Z",
+      "values": {
+        "taharachedi": 22318.04,
+        "gaspard": 21628.34,
+        "mayahamdy": 20217.4,
+        "molivier": 20030.48,
+        "baha_affes": 19858.25,
+        "paul_transon": 19825.12,
+        "joel": 19802.45,
+        "franck": 19205.85,
+        "eric-lefebvre": 19144.45,
+        "e2606220": 19134.1,
+        "clement": 19010.06,
+        "salmazaime": 18815.48,
+        "omar-elmoujahid": 18685.27,
+        "adamhassen": 18520.58,
+        "ismail_achibat": 18282.68,
+        "aziz": 18199.38,
+        "random_seller": 18005.8,
+        "lodesthard": 17822.36,
+        "hendzormati": 17743.9,
+        "tester": 17703.39,
+        "warren": 17560.05,
+        "random_buyer": 17558.53,
+        "random_trader": 17312.11
+      },
+      "tick": 416
     }
   ]
 }

@@ -965,6 +965,20 @@
         "B": "B : zone basse (seuil 11.5084), acheter jusqu’à 1 000 unités.",
         "C": "C : entre les seuils dynamiques, conserver la position."
       }
+    },
+    {
+      "updated_at": "2026-12-14T08:09:03Z",
+      "market_timestamp": "2026-12-14T00:34:09Z",
+      "signals": {
+        "A": 0.0,
+        "B": 1.0,
+        "C": 0.0
+      },
+      "reasons": {
+        "A": "A : entre les seuils, conserver la position.",
+        "B": "B : zone basse (seuil 11.5154), acheter jusqu’à 1 000 unités.",
+        "C": "C : entre les seuils dynamiques, conserver la position."
+      }
     }
   ]
 }

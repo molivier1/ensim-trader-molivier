@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-17T02:05:14Z",
-  "latest_timestamp": "2026-12-16T23:41:27Z",
+  "generated_at": "2026-12-17T08:44:33Z",
+  "latest_timestamp": "2026-12-17T04:12:19Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -30,13 +30,13 @@
       "baseline": false
     },
     {
-      "id": "molivier",
-      "name": "Mateo Olivier",
+      "id": "eric-lefebvre",
+      "name": "Eric Lefebvre",
       "baseline": false
     },
     {
-      "id": "eric-lefebvre",
-      "name": "Eric Lefebvre",
+      "id": "molivier",
+      "name": "Mateo Olivier",
       "baseline": false
     },
     {
@@ -80,6 +80,11 @@
       "baseline": false
     },
     {
+      "id": "random_trader",
+      "name": "random_trader",
+      "baseline": true
+    },
+    {
       "id": "tester",
       "name": "ENSIM tester",
       "baseline": false
@@ -93,11 +98,6 @@
       "id": "ismail_achibat",
       "name": "Ismail Achibat",
       "baseline": false
-    },
-    {
-      "id": "random_trader",
-      "name": "random_trader",
-      "baseline": true
     },
     {
       "id": "hendzormati",
@@ -5917,6 +5917,35 @@
         "warren": 17899.18
       },
       "tick": 429
+    },
+    {
+      "timestamp": "2026-12-17T04:12:19Z",
+      "values": {
+        "taharachedi": 22969.65,
+        "gaspard": 22625.74,
+        "mayahamdy": 21151.19,
+        "paul_transon": 20845.44,
+        "baha_affes": 20567.48,
+        "eric-lefebvre": 20496.14,
+        "molivier": 20411.07,
+        "joel": 20352.23,
+        "franck": 20146.68,
+        "salmazaime": 19740.21,
+        "e2606220": 19592.64,
+        "omar-elmoujahid": 19515.74,
+        "clement": 19311.16,
+        "adamhassen": 19070.49,
+        "lodesthard": 18519.23,
+        "random_trader": 18401.6,
+        "tester": 18387.53,
+        "aziz": 18217.82,
+        "ismail_achibat": 18196.12,
+        "hendzormati": 18187.27,
+        "random_buyer": 18096.08,
+        "random_seller": 18005.8,
+        "warren": 17883.62
+      },
+      "tick": 430
     }
   ]
 }

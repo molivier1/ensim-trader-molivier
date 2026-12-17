@@ -991,6 +991,22 @@
         "random_trader": 17859.3,
         "random_buyer": 17859.13
       }
+    },
+    {
+      "market_timestamp": "2026-12-16T23:41:27Z",
+      "observed_at": "2026-12-17T02:05:14Z",
+      "money": 5937.819014962452,
+      "products": {
+        "A": 541.1999999999998,
+        "B": 1000.0,
+        "C": 500.0
+      },
+      "total_value": 20438.55633496245,
+      "baselines": {
+        "random_trader": 18168.53,
+        "random_buyer": 18065.19,
+        "random_seller": 18005.8
+      }
     }
   ]
 }

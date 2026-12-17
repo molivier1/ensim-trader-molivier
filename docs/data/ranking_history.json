@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-17T08:44:33Z",
-  "latest_timestamp": "2026-12-17T04:12:19Z",
+  "generated_at": "2026-12-17T15:39:25Z",
+  "latest_timestamp": "2026-12-17T11:23:51Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -25,13 +25,13 @@
       "baseline": false
     },
     {
-      "id": "baha_affes",
-      "name": "Baha Eddine Affes",
+      "id": "eric-lefebvre",
+      "name": "Eric Lefebvre",
       "baseline": false
     },
     {
-      "id": "eric-lefebvre",
-      "name": "Eric Lefebvre",
+      "id": "baha_affes",
+      "name": "Baha Eddine Affes",
       "baseline": false
     },
     {
@@ -75,11 +75,6 @@
       "baseline": false
     },
     {
-      "id": "lodesthard",
-      "name": "Gabriel Brault",
-      "baseline": false
-    },
-    {
       "id": "random_trader",
       "name": "random_trader",
       "baseline": true
@@ -90,13 +85,8 @@
       "baseline": false
     },
     {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
-      "baseline": false
-    },
-    {
-      "id": "ismail_achibat",
-      "name": "Ismail Achibat",
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
       "baseline": false
     },
     {
@@ -105,9 +95,19 @@
       "baseline": false
     },
     {
+      "id": "ismail_achibat",
+      "name": "Ismail Achibat",
+      "baseline": false
+    },
+    {
       "id": "random_buyer",
       "name": "random_buyer",
       "baseline": true
+    },
+    {
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
+      "baseline": false
     },
     {
       "id": "random_seller",
@@ -5946,6 +5946,35 @@
         "warren": 17883.62
       },
       "tick": 430
+    },
+    {
+      "timestamp": "2026-12-17T11:23:51Z",
+      "values": {
+        "taharachedi": 23123.97,
+        "gaspard": 22800.27,
+        "mayahamdy": 21284.29,
+        "paul_transon": 21016.26,
+        "eric-lefebvre": 20763.63,
+        "baha_affes": 20696.5,
+        "molivier": 20491.18,
+        "joel": 20461.58,
+        "franck": 20282.21,
+        "salmazaime": 19889.68,
+        "e2606220": 19788.29,
+        "omar-elmoujahid": 19704.9,
+        "clement": 19404.27,
+        "adamhassen": 19174.4,
+        "random_trader": 18623.97,
+        "tester": 18467.63,
+        "lodesthard": 18454.35,
+        "hendzormati": 18322.94,
+        "ismail_achibat": 18300.3,
+        "random_buyer": 18226.07,
+        "aziz": 18204.74,
+        "random_seller": 18005.8,
+        "warren": 17955.52
+      },
+      "tick": 431
     }
   ]
 }

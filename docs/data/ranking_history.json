@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-18T16:38:31Z",
-  "latest_timestamp": "2026-12-18T14:35:32Z",
+  "generated_at": "2026-12-18T20:57:31Z",
+  "latest_timestamp": "2026-12-18T19:25:34Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -45,13 +45,13 @@
       "baseline": false
     },
     {
-      "id": "franck",
-      "name": "Franck Nana Talom",
+      "id": "e2606220",
+      "name": "Oumayma Brahmi",
       "baseline": false
     },
     {
-      "id": "e2606220",
-      "name": "Oumayma Brahmi",
+      "id": "franck",
+      "name": "Franck Nana Talom",
       "baseline": false
     },
     {
@@ -70,14 +70,19 @@
       "baseline": false
     },
     {
+      "id": "random_trader",
+      "name": "random_trader",
+      "baseline": true
+    },
+    {
       "id": "adamhassen",
       "name": "Adam Hassen",
       "baseline": false
     },
     {
-      "id": "random_trader",
-      "name": "random_trader",
-      "baseline": true
+      "id": "tester",
+      "name": "ENSIM tester",
+      "baseline": false
     },
     {
       "id": "hendzormati",
@@ -90,19 +95,14 @@
       "baseline": false
     },
     {
-      "id": "tester",
-      "name": "ENSIM tester",
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
       "baseline": false
     },
     {
       "id": "random_buyer",
       "name": "random_buyer",
       "baseline": true
-    },
-    {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
-      "baseline": false
     },
     {
       "id": "random_seller",
@@ -6120,6 +6120,35 @@
         "lodesthard": 17513.45
       },
       "tick": 436
+    },
+    {
+      "timestamp": "2026-12-18T19:25:34Z",
+      "values": {
+        "taharachedi": 23360.67,
+        "gaspard": 23179.39,
+        "mayahamdy": 21639.17,
+        "paul_transon": 21371.08,
+        "eric-lefebvre": 21233.58,
+        "baha_affes": 20965.81,
+        "joel": 20759.1,
+        "molivier": 20364.49,
+        "e2606220": 20142.05,
+        "franck": 20046.03,
+        "omar-elmoujahid": 19896.8,
+        "salmazaime": 19705.15,
+        "clement": 19298.77,
+        "random_trader": 19035.4,
+        "adamhassen": 19003.8,
+        "tester": 18310.3,
+        "hendzormati": 18274.08,
+        "ismail_achibat": 18222.31,
+        "aziz": 18150.21,
+        "random_buyer": 18134.06,
+        "random_seller": 18005.8,
+        "warren": 17776.01,
+        "lodesthard": 17123.14
+      },
+      "tick": 437
     }
   ]
 }

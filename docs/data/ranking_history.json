@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-18T04:24:30Z",
-  "latest_timestamp": "2026-12-18T01:07:55Z",
+  "generated_at": "2026-12-18T10:43:49Z",
+  "latest_timestamp": "2026-12-18T07:36:48Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -55,13 +55,13 @@
       "baseline": false
     },
     {
-      "id": "salmazaime",
-      "name": "Salma Zaime",
+      "id": "omar-elmoujahid",
+      "name": "Omar El-Moujahid",
       "baseline": false
     },
     {
-      "id": "omar-elmoujahid",
-      "name": "Omar El-Moujahid",
+      "id": "salmazaime",
+      "name": "Salma Zaime",
       "baseline": false
     },
     {
@@ -6062,6 +6062,35 @@
         "lodesthard": 17950.1
       },
       "tick": 434
+    },
+    {
+      "timestamp": "2026-12-18T07:36:48Z",
+      "values": {
+        "taharachedi": 23302.48,
+        "gaspard": 23092.31,
+        "mayahamdy": 21512.1,
+        "paul_transon": 21274.13,
+        "eric-lefebvre": 21132.39,
+        "baha_affes": 20877.11,
+        "joel": 20653.3,
+        "molivier": 20465.24,
+        "franck": 20203.87,
+        "e2606220": 20068.12,
+        "omar-elmoujahid": 19887.33,
+        "salmazaime": 19864.45,
+        "clement": 19388.12,
+        "adamhassen": 19112.87,
+        "random_trader": 18907.72,
+        "tester": 18384.37,
+        "hendzormati": 18358.22,
+        "ismail_achibat": 18335.99,
+        "random_buyer": 18219.96,
+        "aziz": 18146.84,
+        "random_seller": 18005.8,
+        "warren": 17870.72,
+        "lodesthard": 17648.19
+      },
+      "tick": 435
     }
   ]
 }

@@ -1175,6 +1175,20 @@
         "B": "B : zone basse, plafond de 1 000 unités déjà atteint.",
         "C": "C : zone basse, plafond de 500 unités déjà atteint."
       }
+    },
+    {
+      "updated_at": "2026-12-19T05:36:32Z",
+      "market_timestamp": "2026-12-19T03:28:04Z",
+      "signals": {
+        "A": -1.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "reasons": {
+        "A": "A : pic estimé dans 6 ticks, vente progressive.",
+        "B": "B : zone basse, plafond de 1 000 unités déjà atteint.",
+        "C": "C : zone basse, plafond de 500 unités déjà atteint."
+      }
     }
   ]
 }

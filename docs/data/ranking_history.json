@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-20T02:10:18Z",
-  "latest_timestamp": "2026-12-20T01:36:37Z",
+  "generated_at": "2026-12-20T08:37:08Z",
+  "latest_timestamp": "2026-12-20T07:28:32Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -40,13 +40,13 @@
       "baseline": false
     },
     {
-      "id": "molivier",
-      "name": "Mateo Olivier",
+      "id": "franck",
+      "name": "Franck Nana Talom",
       "baseline": false
     },
     {
-      "id": "franck",
-      "name": "Franck Nana Talom",
+      "id": "molivier",
+      "name": "Mateo Olivier",
       "baseline": false
     },
     {
@@ -110,14 +110,14 @@
       "baseline": false
     },
     {
-      "id": "random_seller",
-      "name": "random_seller",
-      "baseline": true
-    },
-    {
       "id": "lodesthard",
       "name": "Gabriel Brault",
       "baseline": false
+    },
+    {
+      "id": "random_seller",
+      "name": "random_seller",
+      "baseline": true
     }
   ],
   "snapshots": [
@@ -6351,6 +6351,35 @@
         "random_seller": 18005.8,
         "lodesthard": 17911.87
       }
+    },
+    {
+      "timestamp": "2026-12-20T07:28:32Z",
+      "values": {
+        "taharachedi": 24180.5,
+        "gaspard": 23904.11,
+        "mayahamdy": 22324.93,
+        "paul_transon": 22128.38,
+        "eric-lefebvre": 21982.9,
+        "baha_affes": 21631.87,
+        "joel": 21291.35,
+        "franck": 21024.75,
+        "molivier": 20973.86,
+        "e2606220": 20725.2,
+        "omar-elmoujahid": 20691.59,
+        "salmazaime": 20495.23,
+        "clement": 20058.0,
+        "adamhassen": 19762.9,
+        "random_trader": 19466.97,
+        "hendzormati": 18988.75,
+        "ismail_achibat": 18975.56,
+        "random_buyer": 18834.87,
+        "tester": 18692.06,
+        "warren": 18314.06,
+        "aziz": 18165.55,
+        "lodesthard": 18136.98,
+        "random_seller": 18005.8
+      },
+      "tick": 445
     }
   ]
 }

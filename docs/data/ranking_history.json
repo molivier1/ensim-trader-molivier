@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-20T19:28:17Z",
-  "latest_timestamp": "2026-12-20T18:11:39Z",
+  "generated_at": "2026-12-20T22:43:02Z",
+  "latest_timestamp": "2026-12-20T22:03:09Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -35,13 +35,13 @@
       "baseline": false
     },
     {
-      "id": "joel",
-      "name": "Joel Tchinda Tapa",
+      "id": "franck",
+      "name": "Franck Nana Talom",
       "baseline": false
     },
     {
-      "id": "franck",
-      "name": "Franck Nana Talom",
+      "id": "joel",
+      "name": "Joel Tchinda Tapa",
       "baseline": false
     },
     {
@@ -6438,6 +6438,35 @@
         "random_seller": 18005.8
       },
       "tick": 447
+    },
+    {
+      "timestamp": "2026-12-20T22:03:09Z",
+      "values": {
+        "taharachedi": 24429.85,
+        "gaspard": 24200.5,
+        "mayahamdy": 22572.96,
+        "paul_transon": 22366.61,
+        "eric-lefebvre": 22209.24,
+        "baha_affes": 21785.69,
+        "franck": 21517.96,
+        "joel": 21489.73,
+        "molivier": 21167.74,
+        "omar-elmoujahid": 20998.69,
+        "e2606220": 20846.58,
+        "salmazaime": 20822.26,
+        "clement": 20314.24,
+        "adamhassen": 20124.49,
+        "random_trader": 19591.34,
+        "hendzormati": 19245.25,
+        "ismail_achibat": 19189.9,
+        "random_buyer": 19085.46,
+        "tester": 18881.72,
+        "lodesthard": 18746.67,
+        "warren": 18513.1,
+        "aziz": 18165.82,
+        "random_seller": 18005.8
+      },
+      "tick": 448
     }
   ]
 }

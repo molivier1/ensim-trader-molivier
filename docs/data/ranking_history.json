@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-21T18:41:32Z",
-  "latest_timestamp": "2026-12-21T18:30:29Z",
+  "generated_at": "2026-12-22T01:13:06Z",
+  "latest_timestamp": "2026-12-22T01:08:50Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -85,9 +85,9 @@
       "baseline": false
     },
     {
-      "id": "random_trader",
-      "name": "random_trader",
-      "baseline": true
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
+      "baseline": false
     },
     {
       "id": "random_buyer",
@@ -95,9 +95,9 @@
       "baseline": true
     },
     {
-      "id": "lodesthard",
-      "name": "Gabriel Brault",
-      "baseline": false
+      "id": "random_trader",
+      "name": "random_trader",
+      "baseline": true
     },
     {
       "id": "tester",
@@ -6554,6 +6554,35 @@
         "random_seller": 18005.8
       },
       "tick": 451
+    },
+    {
+      "timestamp": "2026-12-22T01:08:50Z",
+      "values": {
+        "taharachedi": 25124.51,
+        "gaspard": 24960.46,
+        "mayahamdy": 22987.66,
+        "paul_transon": 22978.63,
+        "eric-lefebvre": 22836.68,
+        "franck": 22486.64,
+        "baha_affes": 22298.6,
+        "joel": 21968.74,
+        "molivier": 21766.61,
+        "omar-elmoujahid": 21585.47,
+        "e2606220": 21344.47,
+        "clement": 21086.05,
+        "salmazaime": 21057.86,
+        "adamhassen": 20743.08,
+        "ismail_achibat": 20097.21,
+        "hendzormati": 19675.22,
+        "lodesthard": 19585.14,
+        "random_buyer": 19447.54,
+        "random_trader": 19361.82,
+        "tester": 18882.78,
+        "warren": 18755.25,
+        "aziz": 18099.08,
+        "random_seller": 18005.8
+      },
+      "tick": 452
     }
   ]
 }

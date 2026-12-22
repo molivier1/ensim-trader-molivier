@@ -1371,6 +1371,20 @@
         "B": "B : entre les seuils dynamiques, conserver la position.",
         "C": "C : entre les seuils dynamiques, conserver la position."
       }
+    },
+    {
+      "updated_at": "2026-12-22T07:49:02Z",
+      "market_timestamp": "2026-12-22T01:08:50Z",
+      "signals": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "reasons": {
+        "A": "A : entre les seuils, conserver la position.",
+        "B": "B : entre les seuils dynamiques, conserver la position.",
+        "C": "C : entre les seuils dynamiques, conserver la position."
+      }
     }
   ]
 }

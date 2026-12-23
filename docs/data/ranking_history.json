@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-23T15:56:50Z",
-  "latest_timestamp": "2026-12-23T08:09:38Z",
+  "generated_at": "2026-12-23T21:10:33Z",
+  "latest_timestamp": "2026-12-23T16:12:03Z",
   "participants": [
     {
       "id": "gaspard",
@@ -30,13 +30,13 @@
       "baseline": false
     },
     {
-      "id": "franck",
-      "name": "Franck Nana Talom",
+      "id": "baha_affes",
+      "name": "Baha Eddine Affes",
       "baseline": false
     },
     {
-      "id": "baha_affes",
-      "name": "Baha Eddine Affes",
+      "id": "franck",
+      "name": "Franck Nana Talom",
       "baseline": false
     },
     {
@@ -6699,6 +6699,35 @@
         "aziz": 17845.9
       },
       "tick": 457
+    },
+    {
+      "timestamp": "2026-12-23T16:12:03Z",
+      "values": {
+        "gaspard": 25024.45,
+        "taharachedi": 25014.59,
+        "paul_transon": 22951.83,
+        "mayahamdy": 22763.75,
+        "eric-lefebvre": 22746.71,
+        "baha_affes": 22196.4,
+        "franck": 22132.07,
+        "joel": 21801.26,
+        "molivier": 21757.66,
+        "e2606220": 21421.39,
+        "omar-elmoujahid": 21354.98,
+        "clement": 21064.55,
+        "salmazaime": 20708.96,
+        "adamhassen": 20341.81,
+        "ismail_achibat": 20231.79,
+        "hendzormati": 19300.18,
+        "random_buyer": 18951.41,
+        "lodesthard": 18894.75,
+        "random_trader": 18506.83,
+        "tester": 18347.0,
+        "warren": 18290.99,
+        "random_seller": 18005.8,
+        "aziz": 17855.91
+      },
+      "tick": 458
     }
   ]
 }

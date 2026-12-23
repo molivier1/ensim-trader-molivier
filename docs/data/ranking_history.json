@@ -1,17 +1,17 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-23T01:35:15Z",
-  "latest_timestamp": "2026-12-22T21:46:52Z",
+  "generated_at": "2026-12-23T08:26:51Z",
+  "latest_timestamp": "2026-12-23T08:09:38Z",
   "participants": [
-    {
-      "id": "taharachedi",
-      "name": "Taha Rachedi",
-      "baseline": false
-    },
     {
       "id": "gaspard",
       "name": "Gaspard Bourdas Rougeault",
+      "baseline": false
+    },
+    {
+      "id": "taharachedi",
+      "name": "Taha Rachedi",
       "baseline": false
     },
     {
@@ -50,13 +50,13 @@
       "baseline": false
     },
     {
-      "id": "omar-elmoujahid",
-      "name": "Omar El-Moujahid",
+      "id": "e2606220",
+      "name": "Oumayma Brahmi",
       "baseline": false
     },
     {
-      "id": "e2606220",
-      "name": "Oumayma Brahmi",
+      "id": "omar-elmoujahid",
+      "name": "Omar El-Moujahid",
       "baseline": false
     },
     {
@@ -85,14 +85,14 @@
       "baseline": false
     },
     {
-      "id": "lodesthard",
-      "name": "Gabriel Brault",
-      "baseline": false
-    },
-    {
       "id": "random_buyer",
       "name": "random_buyer",
       "baseline": true
+    },
+    {
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
+      "baseline": false
     },
     {
       "id": "random_trader",
@@ -6670,6 +6670,35 @@
         "aziz": 17925.83
       },
       "tick": 455
+    },
+    {
+      "timestamp": "2026-12-23T08:09:38Z",
+      "values": {
+        "gaspard": 24944.54,
+        "taharachedi": 24913.83,
+        "paul_transon": 22850.21,
+        "mayahamdy": 22689.4,
+        "eric-lefebvre": 22685.54,
+        "franck": 22119.83,
+        "baha_affes": 22108.96,
+        "joel": 21730.75,
+        "molivier": 21711.39,
+        "e2606220": 21367.36,
+        "omar-elmoujahid": 21323.45,
+        "clement": 21006.05,
+        "salmazaime": 20774.3,
+        "adamhassen": 20333.41,
+        "ismail_achibat": 20131.39,
+        "hendzormati": 19299.4,
+        "random_buyer": 18962.54,
+        "lodesthard": 18949.19,
+        "random_trader": 18587.09,
+        "tester": 18418.38,
+        "warren": 18310.33,
+        "random_seller": 18005.8,
+        "aziz": 17845.9
+      },
+      "tick": 457
     }
   ]
 }

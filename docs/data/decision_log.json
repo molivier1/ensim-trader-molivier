@@ -1497,6 +1497,20 @@
         "B": "B : entre les seuils dynamiques, conserver la position.",
         "C": "C : zone basse, plafond de 500 unités déjà atteint."
       }
+    },
+    {
+      "updated_at": "2026-12-24T15:51:25Z",
+      "market_timestamp": "2026-12-24T09:43:27Z",
+      "signals": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "reasons": {
+        "A": "A : entre les seuils, conserver la position.",
+        "B": "B : entre les seuils dynamiques, conserver la position.",
+        "C": "C : zone basse, plafond de 500 unités déjà atteint."
+      }
     }
   ]
 }

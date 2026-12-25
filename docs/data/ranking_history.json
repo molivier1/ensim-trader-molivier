@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-25T08:41:33Z",
-  "latest_timestamp": "2026-12-25T02:02:57Z",
+  "generated_at": "2026-12-25T21:27:22Z",
+  "latest_timestamp": "2026-12-25T16:58:48Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -6902,6 +6902,35 @@
         "random_trader": 17617.77
       },
       "tick": 464
+    },
+    {
+      "timestamp": "2026-12-25T16:58:48Z",
+      "values": {
+        "taharachedi": 26192.41,
+        "gaspard": 25699.22,
+        "paul_transon": 24016.48,
+        "mayahamdy": 23634.99,
+        "baha_affes": 23177.58,
+        "eric-lefebvre": 23085.93,
+        "franck": 22601.21,
+        "joel": 22485.51,
+        "molivier": 22314.15,
+        "e2606220": 21901.71,
+        "clement": 21784.77,
+        "omar-elmoujahid": 21683.9,
+        "ismail_achibat": 21221.72,
+        "adamhassen": 20717.46,
+        "salmazaime": 20089.65,
+        "hendzormati": 19286.05,
+        "lodesthard": 19162.26,
+        "random_buyer": 18870.51,
+        "warren": 18197.34,
+        "aziz": 18088.83,
+        "random_seller": 18005.8,
+        "tester": 17742.12,
+        "random_trader": 17402.43
+      },
+      "tick": 466
     }
   ]
 }

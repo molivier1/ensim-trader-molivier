@@ -1595,6 +1595,20 @@
         "B": "B : entre les seuils dynamiques, conserver la position.",
         "C": "C : zone basse, plafond de 500 unités déjà atteint."
       }
+    },
+    {
+      "updated_at": "2026-12-26T08:17:21Z",
+      "market_timestamp": "2026-12-26T08:15:01Z",
+      "signals": {
+        "A": 1.0,
+        "B": -1.0,
+        "C": 0.0
+      },
+      "reasons": {
+        "A": "A : zone basse, acheter jusqu’à 1 000 unités.",
+        "B": "B : zone haute (seuil 13.2424), vendre progressivement toute la position.",
+        "C": "C : entre les seuils dynamiques, conserver la position."
+      }
     }
   ]
 }

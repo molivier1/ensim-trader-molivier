@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-27T02:44:37Z",
-  "latest_timestamp": "2026-12-26T23:17:20Z",
+  "generated_at": "2026-12-27T09:54:05Z",
+  "latest_timestamp": "2026-12-27T03:48:16Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -25,6 +25,11 @@
       "baseline": false
     },
     {
+      "id": "franck",
+      "name": "Franck Nana Talom",
+      "baseline": false
+    },
+    {
       "id": "baha_affes",
       "name": "Baha Eddine Affes",
       "baseline": false
@@ -32,11 +37,6 @@
     {
       "id": "eric-lefebvre",
       "name": "Eric Lefebvre",
-      "baseline": false
-    },
-    {
-      "id": "franck",
-      "name": "Franck Nana Talom",
       "baseline": false
     },
     {
@@ -50,13 +50,13 @@
       "baseline": false
     },
     {
-      "id": "clement",
-      "name": "Clement Moquereau",
+      "id": "omar-elmoujahid",
+      "name": "Omar El-Moujahid",
       "baseline": false
     },
     {
-      "id": "omar-elmoujahid",
-      "name": "Omar El-Moujahid",
+      "id": "clement",
+      "name": "Clement Moquereau",
       "baseline": false
     },
     {
@@ -7047,6 +7047,35 @@
         "random_trader": 17679.87
       },
       "tick": 472
+    },
+    {
+      "timestamp": "2026-12-27T03:48:16Z",
+      "values": {
+        "taharachedi": 26784.01,
+        "gaspard": 26128.22,
+        "paul_transon": 24599.46,
+        "mayahamdy": 24223.33,
+        "franck": 23702.12,
+        "baha_affes": 23700.12,
+        "eric-lefebvre": 23632.92,
+        "joel": 22966.91,
+        "molivier": 22771.71,
+        "omar-elmoujahid": 22406.58,
+        "clement": 22346.71,
+        "e2606220": 22199.61,
+        "ismail_achibat": 21698.94,
+        "adamhassen": 21555.47,
+        "salmazaime": 20677.0,
+        "lodesthard": 20406.11,
+        "hendzormati": 19851.48,
+        "random_buyer": 19444.63,
+        "warren": 18621.03,
+        "aziz": 18411.85,
+        "tester": 18121.13,
+        "random_seller": 18005.8,
+        "random_trader": 17551.04
+      },
+      "tick": 473
     }
   ]
 }

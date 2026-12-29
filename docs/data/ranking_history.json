@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-28T19:51:28Z",
-  "latest_timestamp": "2026-12-28T09:09:49Z",
+  "generated_at": "2026-12-29T02:49:43Z",
+  "latest_timestamp": "2026-12-28T20:31:18Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -25,13 +25,13 @@
       "baseline": false
     },
     {
-      "id": "baha_affes",
-      "name": "Baha Eddine Affes",
+      "id": "eric-lefebvre",
+      "name": "Eric Lefebvre",
       "baseline": false
     },
     {
-      "id": "eric-lefebvre",
-      "name": "Eric Lefebvre",
+      "id": "baha_affes",
+      "name": "Baha Eddine Affes",
       "baseline": false
     },
     {
@@ -80,13 +80,13 @@
       "baseline": false
     },
     {
-      "id": "lodesthard",
-      "name": "Gabriel Brault",
+      "id": "hendzormati",
+      "name": "Hend Zormati",
       "baseline": false
     },
     {
-      "id": "hendzormati",
-      "name": "Hend Zormati",
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
       "baseline": false
     },
     {
@@ -7192,6 +7192,35 @@
         "random_seller": 18005.8
       },
       "tick": 478
+    },
+    {
+      "timestamp": "2026-12-28T20:31:18Z",
+      "values": {
+        "taharachedi": 27887.64,
+        "gaspard": 26949.64,
+        "paul_transon": 25555.5,
+        "mayahamdy": 25227.78,
+        "eric-lefebvre": 24971.12,
+        "baha_affes": 24615.59,
+        "franck": 24481.87,
+        "joel": 23987.09,
+        "omar-elmoujahid": 23403.15,
+        "molivier": 23348.93,
+        "e2606220": 23346.21,
+        "clement": 23129.22,
+        "ismail_achibat": 22535.42,
+        "adamhassen": 22397.81,
+        "salmazaime": 21426.18,
+        "hendzormati": 20727.85,
+        "lodesthard": 20691.81,
+        "random_buyer": 20393.76,
+        "warren": 19164.64,
+        "aziz": 19064.28,
+        "random_trader": 18853.77,
+        "tester": 18487.92,
+        "random_seller": 18005.8
+      },
+      "tick": 479
     }
   ]
 }

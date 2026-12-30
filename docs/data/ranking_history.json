@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-30T07:00:10Z",
-  "latest_timestamp": "2026-12-30T01:04:56Z",
+  "generated_at": "2026-12-30T14:59:14Z",
+  "latest_timestamp": "2026-12-30T08:53:13Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -15,13 +15,13 @@
       "baseline": false
     },
     {
-      "id": "paul_transon",
-      "name": "Paul Transon",
+      "id": "eric-lefebvre",
+      "name": "Eric Lefebvre",
       "baseline": false
     },
     {
-      "id": "eric-lefebvre",
-      "name": "Eric Lefebvre",
+      "id": "paul_transon",
+      "name": "Paul Transon",
       "baseline": false
     },
     {
@@ -30,13 +30,13 @@
       "baseline": false
     },
     {
-      "id": "baha_affes",
-      "name": "Baha Eddine Affes",
+      "id": "franck",
+      "name": "Franck Nana Talom",
       "baseline": false
     },
     {
-      "id": "franck",
-      "name": "Franck Nana Talom",
+      "id": "baha_affes",
+      "name": "Baha Eddine Affes",
       "baseline": false
     },
     {
@@ -65,13 +65,13 @@
       "baseline": false
     },
     {
-      "id": "ismail_achibat",
-      "name": "Ismail Achibat",
+      "id": "adamhassen",
+      "name": "Adam Hassen",
       "baseline": false
     },
     {
-      "id": "adamhassen",
-      "name": "Adam Hassen",
+      "id": "ismail_achibat",
+      "name": "Ismail Achibat",
       "baseline": false
     },
     {
@@ -90,14 +90,14 @@
       "baseline": true
     },
     {
-      "id": "lodesthard",
-      "name": "Gabriel Brault",
-      "baseline": false
-    },
-    {
       "id": "random_trader",
       "name": "random_trader",
       "baseline": true
+    },
+    {
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
+      "baseline": false
     },
     {
       "id": "warren",
@@ -7337,6 +7337,35 @@
         "random_seller": 18005.8
       },
       "tick": 483
+    },
+    {
+      "timestamp": "2026-12-30T08:53:13Z",
+      "values": {
+        "taharachedi": 28208.4,
+        "gaspard": 27613.84,
+        "eric-lefebvre": 26060.83,
+        "paul_transon": 25671.02,
+        "mayahamdy": 25546.74,
+        "franck": 24742.99,
+        "baha_affes": 24741.42,
+        "joel": 24251.32,
+        "e2606220": 24096.34,
+        "omar-elmoujahid": 23958.96,
+        "molivier": 23588.29,
+        "clement": 23179.7,
+        "adamhassen": 22534.75,
+        "ismail_achibat": 22461.24,
+        "salmazaime": 21835.56,
+        "hendzormati": 20984.87,
+        "random_buyer": 20672.51,
+        "random_trader": 20062.84,
+        "lodesthard": 19898.14,
+        "warren": 19223.22,
+        "aziz": 18966.47,
+        "tester": 18654.06,
+        "random_seller": 18005.8
+      },
+      "tick": 484
     }
   ]
 }

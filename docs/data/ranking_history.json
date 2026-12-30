@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-30T00:12:36Z",
-  "latest_timestamp": "2026-12-29T19:29:50Z",
+  "generated_at": "2026-12-30T07:00:10Z",
+  "latest_timestamp": "2026-12-30T01:04:56Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -20,13 +20,13 @@
       "baseline": false
     },
     {
-      "id": "mayahamdy",
-      "name": "Maya Hamdy",
+      "id": "eric-lefebvre",
+      "name": "Eric Lefebvre",
       "baseline": false
     },
     {
-      "id": "eric-lefebvre",
-      "name": "Eric Lefebvre",
+      "id": "mayahamdy",
+      "name": "Maya Hamdy",
       "baseline": false
     },
     {
@@ -7308,6 +7308,35 @@
         "random_seller": 18005.8
       },
       "tick": 482
+    },
+    {
+      "timestamp": "2026-12-30T01:04:56Z",
+      "values": {
+        "taharachedi": 28321.87,
+        "gaspard": 27422.44,
+        "paul_transon": 25878.55,
+        "eric-lefebvre": 25701.36,
+        "mayahamdy": 25605.84,
+        "baha_affes": 24940.64,
+        "franck": 24590.98,
+        "joel": 24389.79,
+        "e2606220": 23952.74,
+        "omar-elmoujahid": 23786.2,
+        "molivier": 23479.23,
+        "clement": 23317.39,
+        "ismail_achibat": 22778.93,
+        "adamhassen": 22587.49,
+        "salmazaime": 21652.8,
+        "hendzormati": 21014.19,
+        "random_buyer": 20713.17,
+        "lodesthard": 20315.65,
+        "random_trader": 19635.29,
+        "warren": 19300.22,
+        "aziz": 19234.68,
+        "tester": 18552.41,
+        "random_seller": 18005.8
+      },
+      "tick": 483
     }
   ]
 }

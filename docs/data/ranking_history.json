@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-31T17:27:11Z",
-  "latest_timestamp": "2026-12-31T11:49:29Z",
+  "generated_at": "2026-12-31T22:48:11Z",
+  "latest_timestamp": "2026-12-31T19:21:41Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -45,13 +45,13 @@
       "baseline": false
     },
     {
-      "id": "omar-elmoujahid",
-      "name": "Omar El-Moujahid",
+      "id": "joel",
+      "name": "Joel Tchinda Tapa",
       "baseline": false
     },
     {
-      "id": "joel",
-      "name": "Joel Tchinda Tapa",
+      "id": "omar-elmoujahid",
+      "name": "Omar El-Moujahid",
       "baseline": false
     },
     {
@@ -105,13 +105,13 @@
       "baseline": false
     },
     {
-      "id": "tester",
-      "name": "ENSIM tester",
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
       "baseline": false
     },
     {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
+      "id": "tester",
+      "name": "ENSIM tester",
       "baseline": false
     },
     {
@@ -7482,6 +7482,35 @@
         "random_seller": 18005.8
       },
       "tick": 488
+    },
+    {
+      "timestamp": "2026-12-31T19:21:41Z",
+      "values": {
+        "taharachedi": 28021.71,
+        "gaspard": 27613.35,
+        "eric-lefebvre": 26177.87,
+        "mayahamdy": 25447.4,
+        "paul_transon": 25434.4,
+        "franck": 24692.22,
+        "baha_affes": 24511.78,
+        "e2606220": 24032.96,
+        "joel": 24032.71,
+        "omar-elmoujahid": 23956.25,
+        "molivier": 23625.73,
+        "clement": 22990.75,
+        "adamhassen": 22359.29,
+        "ismail_achibat": 22089.61,
+        "salmazaime": 21823.21,
+        "hendzormati": 20820.14,
+        "random_buyer": 20486.22,
+        "random_trader": 20249.71,
+        "lodesthard": 19389.75,
+        "warren": 19066.66,
+        "aziz": 18655.62,
+        "tester": 18654.05,
+        "random_seller": 18005.8
+      },
+      "tick": 489
     }
   ]
 }

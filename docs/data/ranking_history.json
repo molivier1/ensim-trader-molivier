@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-31T09:01:27Z",
-  "latest_timestamp": "2026-12-31T03:18:53Z",
+  "generated_at": "2026-12-31T17:27:11Z",
+  "latest_timestamp": "2026-12-31T11:49:29Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -20,13 +20,13 @@
       "baseline": false
     },
     {
-      "id": "paul_transon",
-      "name": "Paul Transon",
+      "id": "mayahamdy",
+      "name": "Maya Hamdy",
       "baseline": false
     },
     {
-      "id": "mayahamdy",
-      "name": "Maya Hamdy",
+      "id": "paul_transon",
+      "name": "Paul Transon",
       "baseline": false
     },
     {
@@ -40,11 +40,6 @@
       "baseline": false
     },
     {
-      "id": "joel",
-      "name": "Joel Tchinda Tapa",
-      "baseline": false
-    },
-    {
       "id": "e2606220",
       "name": "Oumayma Brahmi",
       "baseline": false
@@ -52,6 +47,11 @@
     {
       "id": "omar-elmoujahid",
       "name": "Omar El-Moujahid",
+      "baseline": false
+    },
+    {
+      "id": "joel",
+      "name": "Joel Tchinda Tapa",
       "baseline": false
     },
     {
@@ -105,13 +105,13 @@
       "baseline": false
     },
     {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
+      "id": "tester",
+      "name": "ENSIM tester",
       "baseline": false
     },
     {
-      "id": "tester",
-      "name": "ENSIM tester",
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
       "baseline": false
     },
     {
@@ -7453,6 +7453,35 @@
         "random_seller": 18005.8
       },
       "tick": 487
+    },
+    {
+      "timestamp": "2026-12-31T11:49:29Z",
+      "values": {
+        "taharachedi": 27885.55,
+        "gaspard": 27530.87,
+        "eric-lefebvre": 26091.37,
+        "mayahamdy": 25351.06,
+        "paul_transon": 25315.04,
+        "franck": 24635.58,
+        "baha_affes": 24373.94,
+        "e2606220": 23896.03,
+        "omar-elmoujahid": 23885.37,
+        "joel": 23882.76,
+        "molivier": 23604.42,
+        "clement": 22887.97,
+        "adamhassen": 22247.86,
+        "ismail_achibat": 21914.51,
+        "salmazaime": 21780.99,
+        "hendzormati": 20694.83,
+        "random_buyer": 20335.44,
+        "random_trader": 20151.41,
+        "lodesthard": 19234.37,
+        "warren": 18955.11,
+        "tester": 18621.22,
+        "aziz": 18508.19,
+        "random_seller": 18005.8
+      },
+      "tick": 488
     }
   ]
 }

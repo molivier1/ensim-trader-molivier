@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2026-12-31T22:48:11Z",
-  "latest_timestamp": "2026-12-31T19:21:41Z",
+  "generated_at": "2027-01-01T03:34:53Z",
+  "latest_timestamp": "2027-01-01T01:05:09Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -20,18 +20,13 @@
       "baseline": false
     },
     {
-      "id": "mayahamdy",
-      "name": "Maya Hamdy",
-      "baseline": false
-    },
-    {
       "id": "paul_transon",
       "name": "Paul Transon",
       "baseline": false
     },
     {
-      "id": "franck",
-      "name": "Franck Nana Talom",
+      "id": "mayahamdy",
+      "name": "Maya Hamdy",
       "baseline": false
     },
     {
@@ -40,13 +35,18 @@
       "baseline": false
     },
     {
-      "id": "e2606220",
-      "name": "Oumayma Brahmi",
+      "id": "franck",
+      "name": "Franck Nana Talom",
       "baseline": false
     },
     {
       "id": "joel",
       "name": "Joel Tchinda Tapa",
+      "baseline": false
+    },
+    {
+      "id": "e2606220",
+      "name": "Oumayma Brahmi",
       "baseline": false
     },
     {
@@ -65,13 +65,13 @@
       "baseline": false
     },
     {
-      "id": "adamhassen",
-      "name": "Adam Hassen",
+      "id": "ismail_achibat",
+      "name": "Ismail Achibat",
       "baseline": false
     },
     {
-      "id": "ismail_achibat",
-      "name": "Ismail Achibat",
+      "id": "adamhassen",
+      "name": "Adam Hassen",
       "baseline": false
     },
     {
@@ -7511,6 +7511,35 @@
         "random_seller": 18005.8
       },
       "tick": 489
+    },
+    {
+      "timestamp": "2027-01-01T01:05:09Z",
+      "values": {
+        "taharachedi": 28432.47,
+        "gaspard": 27849.32,
+        "eric-lefebvre": 26392.24,
+        "paul_transon": 25793.75,
+        "mayahamdy": 25693.04,
+        "baha_affes": 24926.91,
+        "franck": 24834.99,
+        "joel": 24506.72,
+        "e2606220": 24453.13,
+        "omar-elmoujahid": 24126.87,
+        "molivier": 23665.59,
+        "clement": 23342.6,
+        "ismail_achibat": 22720.41,
+        "adamhassen": 22717.33,
+        "salmazaime": 21968.53,
+        "hendzormati": 21230.76,
+        "random_buyer": 20973.43,
+        "random_trader": 20431.44,
+        "lodesthard": 19963.46,
+        "warren": 19431.41,
+        "aziz": 19165.77,
+        "tester": 18733.37,
+        "random_seller": 18005.8
+      },
+      "tick": 490
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2027-01-01T03:34:53Z",
-  "latest_timestamp": "2027-01-01T01:05:09Z",
+  "generated_at": "2027-01-01T12:16:22Z",
+  "latest_timestamp": "2027-01-01T09:07:45Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -20,18 +20,13 @@
       "baseline": false
     },
     {
-      "id": "paul_transon",
-      "name": "Paul Transon",
-      "baseline": false
-    },
-    {
       "id": "mayahamdy",
       "name": "Maya Hamdy",
       "baseline": false
     },
     {
-      "id": "baha_affes",
-      "name": "Baha Eddine Affes",
+      "id": "paul_transon",
+      "name": "Paul Transon",
       "baseline": false
     },
     {
@@ -40,8 +35,13 @@
       "baseline": false
     },
     {
-      "id": "joel",
-      "name": "Joel Tchinda Tapa",
+      "id": "baha_affes",
+      "name": "Baha Eddine Affes",
+      "baseline": false
+    },
+    {
+      "id": "omar-elmoujahid",
+      "name": "Omar El-Moujahid",
       "baseline": false
     },
     {
@@ -50,8 +50,8 @@
       "baseline": false
     },
     {
-      "id": "omar-elmoujahid",
-      "name": "Omar El-Moujahid",
+      "id": "joel",
+      "name": "Joel Tchinda Tapa",
       "baseline": false
     },
     {
@@ -65,11 +65,6 @@
       "baseline": false
     },
     {
-      "id": "ismail_achibat",
-      "name": "Ismail Achibat",
-      "baseline": false
-    },
-    {
       "id": "adamhassen",
       "name": "Adam Hassen",
       "baseline": false
@@ -77,6 +72,11 @@
     {
       "id": "salmazaime",
       "name": "Salma Zaime",
+      "baseline": false
+    },
+    {
+      "id": "ismail_achibat",
+      "name": "Ismail Achibat",
       "baseline": false
     },
     {
@@ -105,13 +105,13 @@
       "baseline": false
     },
     {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
+      "id": "tester",
+      "name": "ENSIM tester",
       "baseline": false
     },
     {
-      "id": "tester",
-      "name": "ENSIM tester",
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
       "baseline": false
     },
     {
@@ -7540,6 +7540,35 @@
         "random_seller": 18005.8
       },
       "tick": 490
+    },
+    {
+      "timestamp": "2027-01-01T09:07:45Z",
+      "values": {
+        "taharachedi": 28080.45,
+        "gaspard": 27713.97,
+        "eric-lefebvre": 26343.76,
+        "mayahamdy": 25587.56,
+        "paul_transon": 25473.37,
+        "franck": 24962.58,
+        "baha_affes": 24559.2,
+        "omar-elmoujahid": 24169.69,
+        "e2606220": 24067.78,
+        "joel": 24046.75,
+        "molivier": 23694.51,
+        "clement": 22979.71,
+        "adamhassen": 22465.97,
+        "salmazaime": 21957.56,
+        "ismail_achibat": 21918.45,
+        "hendzormati": 20871.36,
+        "random_buyer": 20539.8,
+        "random_trader": 20523.04,
+        "lodesthard": 19397.71,
+        "warren": 19102.32,
+        "tester": 18800.87,
+        "aziz": 18547.0,
+        "random_seller": 18005.8
+      },
+      "tick": 491
     }
   ]
 }

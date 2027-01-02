@@ -1959,6 +1959,20 @@
         "B": "B : entre les seuils dynamiques, conserver la position.",
         "C": "C : entre les seuils dynamiques, conserver la position."
       }
+    },
+    {
+      "updated_at": "2027-01-02T20:33:49Z",
+      "market_timestamp": "2027-01-02T17:46:24Z",
+      "signals": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "reasons": {
+        "A": "A : zone haute, aucune unité à vendre.",
+        "B": "B : entre les seuils dynamiques, conserver la position.",
+        "C": "C : entre les seuils dynamiques, conserver la position."
+      }
     }
   ]
 }

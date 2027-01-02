@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/exofri/ensim-trade-center",
   "source_path": "docs/data/leaderboard.json",
-  "generated_at": "2027-01-02T08:20:45Z",
-  "latest_timestamp": "2027-01-02T04:25:41Z",
+  "generated_at": "2027-01-02T15:39:27Z",
+  "latest_timestamp": "2027-01-02T11:53:20Z",
   "participants": [
     {
       "id": "taharachedi",
@@ -50,13 +50,13 @@
       "baseline": false
     },
     {
-      "id": "e2606220",
-      "name": "Oumayma Brahmi",
+      "id": "molivier",
+      "name": "Mateo Olivier",
       "baseline": false
     },
     {
-      "id": "molivier",
-      "name": "Mateo Olivier",
+      "id": "e2606220",
+      "name": "Oumayma Brahmi",
       "baseline": false
     },
     {
@@ -100,13 +100,13 @@
       "baseline": false
     },
     {
-      "id": "warren",
-      "name": "Warren Samir Betchem Ngon",
+      "id": "tester",
+      "name": "ENSIM tester",
       "baseline": false
     },
     {
-      "id": "tester",
-      "name": "ENSIM tester",
+      "id": "warren",
+      "name": "Warren Samir Betchem Ngon",
       "baseline": false
     },
     {
@@ -7656,6 +7656,35 @@
         "random_seller": 18005.8
       },
       "tick": 494
+    },
+    {
+      "timestamp": "2027-01-02T11:53:20Z",
+      "values": {
+        "taharachedi": 27943.12,
+        "gaspard": 27658.9,
+        "eric-lefebvre": 26180.55,
+        "mayahamdy": 25607.28,
+        "paul_transon": 25471.33,
+        "franck": 25287.68,
+        "baha_affes": 24453.92,
+        "omar-elmoujahid": 24259.73,
+        "joel": 23782.96,
+        "molivier": 23748.9,
+        "e2606220": 23738.72,
+        "clement": 22860.84,
+        "adamhassen": 22447.89,
+        "salmazaime": 22104.57,
+        "ismail_achibat": 21471.52,
+        "hendzormati": 20658.93,
+        "random_buyer": 20220.45,
+        "random_trader": 20190.88,
+        "lodesthard": 19428.92,
+        "tester": 18843.72,
+        "warren": 18839.75,
+        "aziz": 18204.52,
+        "random_seller": 18005.8
+      },
+      "tick": 495
     }
   ]
 }

@@ -1917,6 +1917,20 @@
         "B": "B : zone haute, aucune unité à vendre.",
         "C": "C : zone basse, plafond de 500 unités déjà atteint."
       }
+    },
+    {
+      "updated_at": "2027-01-02T01:27:58Z",
+      "market_timestamp": "2027-01-01T23:06:09Z",
+      "signals": {
+        "A": -1.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "reasons": {
+        "A": "A : pic estimé dans 0 ticks, vente progressive.",
+        "B": "B : entre les seuils dynamiques, conserver la position.",
+        "C": "C : zone basse, plafond de 500 unités déjà atteint."
+      }
     }
   ]
 }
